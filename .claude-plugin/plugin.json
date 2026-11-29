@@ -1,7 +1,7 @@
 {
   "name": "jobs-on-demand-flywheel-kit",
-  "version": "1.2.0",
-  "description": "Install five agents in your GoHighLevel account: booking, follow-up, reviews, ads and data. Your AI builds them with you, in draft, step by step.",
+  "version": "1.3.0",
+  "description": "The Jobs-On-Demand Flywheel Kit: install The Data Agent, The Reviews Agent, The Booking Agent, The Follow-Up Agent and The Ads Agent in your own GoHighLevel account. Your AI helper (ChatGPT or Claude) builds them with you, in draft, step by step.",
   "author": {
     "name": "St. Pierre"
   },

@@ -3,13 +3,13 @@
   "owner": {
     "name": "St. Pierre"
   },
-  "description": "The Jobs-On-Demand Flywheel Kit for home service businesses on GoHighLevel.",
+  "description": "The Jobs-On-Demand Flywheel Kit for home service businesses doing over $1 million a year.",
   "plugins": [
     {
       "name": "jobs-on-demand-flywheel-kit",
       "source": "./",
-      "description": "The Jobs-On-Demand Flywheel Kit: five agents for your GoHighLevel account, installed by your AI.",
-      "version": "1.2.0"
+      "description": "The Jobs-On-Demand Flywheel Kit: The Data Agent, The Reviews Agent, The Booking Agent, The Follow-Up Agent and The Ads Agent, installed by your AI helper (ChatGPT or Claude).",
+      "version": "1.3.0"
     }
   ]
 }

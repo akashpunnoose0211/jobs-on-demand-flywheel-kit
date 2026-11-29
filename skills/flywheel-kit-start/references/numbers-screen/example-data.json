@@ -1,0 +1,632 @@
+{
+ "EXAMPLE": "These are made-up numbers so the screen opens with no setup. They are not any real business.",
+ "example": true,
+ "business_name": "Example Home Services",
+ "updated_at": "2026-11-26T18:00:00-05:00",
+ "week_starts_on": "Monday",
+ "sources": [
+  {
+   "key": "paid_social",
+   "name": "Facebook and Instagram ads",
+   "short": "Facebook",
+   "paid": true
+  },
+  {
+   "key": "google_ads",
+   "name": "Google search ads",
+   "short": "Google ads",
+   "paid": true
+  },
+  {
+   "key": "google_listing",
+   "name": "Google listing and free search",
+   "short": "Listing",
+   "paid": false
+  },
+  {
+   "key": "referral",
+   "name": "Referrals and past customers",
+   "short": "Referrals",
+   "paid": false
+  }
+ ],
+ "targets_per_week": {
+  "spend": 2000,
+  "clicks": 580,
+  "leads": 34,
+  "qualified": 29,
+  "booked": 21,
+  "showed": 18,
+  "quoted": 17,
+  "signed": 6,
+  "average_job": 9500,
+  "cash_collected": 45000,
+  "cost_per_lead": 60,
+  "cost_per_booked": 95,
+  "revenue_per_dollar": 25,
+  "minutes_to_first_reply": 5,
+  "lead_rate": 0.05
+ },
+ "weeks": [
+  {
+   "week_start": "2026-09-21",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1110,
+     "clicks": 427,
+     "leads": 17,
+     "qualified": 14,
+     "booked": 9,
+     "showed": 7,
+     "quoted": 7,
+     "signed": 2,
+     "signed_value": 19100,
+     "cash_collected": 9300,
+     "minutes_to_first_reply": 7.5
+    },
+    "google_ads": {
+     "spend": 840,
+     "clicks": 136,
+     "leads": 10,
+     "qualified": 8,
+     "booked": 6,
+     "showed": 5,
+     "quoted": 5,
+     "signed": 2,
+     "signed_value": 22350,
+     "cash_collected": 11650,
+     "minutes_to_first_reply": 3.6
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 4,
+     "qualified": 3,
+     "booked": 3,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 2,
+     "signed_value": 18900,
+     "cash_collected": 7000,
+     "minutes_to_first_reply": 7.3
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 10100,
+     "cash_collected": 5350,
+     "minutes_to_first_reply": 18.5
+    }
+   }
+  },
+  {
+   "week_start": "2026-09-28",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1180,
+     "clicks": 445,
+     "leads": 19,
+     "qualified": 15,
+     "booked": 10,
+     "showed": 8,
+     "quoted": 8,
+     "signed": 3,
+     "signed_value": 26350,
+     "cash_collected": 15250,
+     "minutes_to_first_reply": 5.0
+    },
+    "google_ads": {
+     "spend": 790,
+     "clicks": 132,
+     "leads": 10,
+     "qualified": 9,
+     "booked": 6,
+     "showed": 5,
+     "quoted": 5,
+     "signed": 1,
+     "signed_value": 10850,
+     "cash_collected": 6200,
+     "minutes_to_first_reply": 2.1
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 5,
+     "qualified": 4,
+     "booked": 3,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 9300,
+     "cash_collected": 4350,
+     "minutes_to_first_reply": 11.5
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 3,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 2,
+     "signed_value": 23600,
+     "cash_collected": 11100,
+     "minutes_to_first_reply": 27.9
+    }
+   }
+  },
+  {
+   "week_start": "2026-10-05",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1180,
+     "clicks": 435,
+     "leads": 17,
+     "qualified": 13,
+     "booked": 9,
+     "showed": 7,
+     "quoted": 7,
+     "signed": 2,
+     "signed_value": 17550,
+     "cash_collected": 10200,
+     "minutes_to_first_reply": 5.0
+    },
+    "google_ads": {
+     "spend": 800,
+     "clicks": 123,
+     "leads": 10,
+     "qualified": 9,
+     "booked": 7,
+     "showed": 6,
+     "quoted": 6,
+     "signed": 2,
+     "signed_value": 22950,
+     "cash_collected": 8600,
+     "minutes_to_first_reply": 3.7
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 6,
+     "qualified": 5,
+     "booked": 4,
+     "showed": 4,
+     "quoted": 4,
+     "signed": 2,
+     "signed_value": 18700,
+     "cash_collected": 6850,
+     "minutes_to_first_reply": 6.7
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 3,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 1,
+     "signed_value": 10050,
+     "cash_collected": 5000,
+     "minutes_to_first_reply": 28.8
+    }
+   }
+  },
+  {
+   "week_start": "2026-10-12",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1100,
+     "clicks": 448,
+     "leads": 18,
+     "qualified": 15,
+     "booked": 11,
+     "showed": 9,
+     "quoted": 9,
+     "signed": 3,
+     "signed_value": 23650,
+     "cash_collected": 10150,
+     "minutes_to_first_reply": 6.7
+    },
+    "google_ads": {
+     "spend": 840,
+     "clicks": 141,
+     "leads": 11,
+     "qualified": 10,
+     "booked": 7,
+     "showed": 6,
+     "quoted": 6,
+     "signed": 3,
+     "signed_value": 34050,
+     "cash_collected": 16200,
+     "minutes_to_first_reply": 2.0
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 6,
+     "qualified": 6,
+     "booked": 5,
+     "showed": 5,
+     "quoted": 5,
+     "signed": 2,
+     "signed_value": 20550,
+     "cash_collected": 9850,
+     "minutes_to_first_reply": 6.2
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 2,
+     "qualified": 2,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 12750,
+     "cash_collected": 4550,
+     "minutes_to_first_reply": 21.2
+    }
+   }
+  },
+  {
+   "week_start": "2026-10-19",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1160,
+     "clicks": 429,
+     "leads": 19,
+     "qualified": 14,
+     "booked": 11,
+     "showed": 9,
+     "quoted": 9,
+     "signed": 2,
+     "signed_value": 17700,
+     "cash_collected": 8100,
+     "minutes_to_first_reply": 5.4
+    },
+    "google_ads": {
+     "spend": 820,
+     "clicks": 131,
+     "leads": 9,
+     "qualified": 8,
+     "booked": 6,
+     "showed": 5,
+     "quoted": 5,
+     "signed": 2,
+     "signed_value": 22450,
+     "cash_collected": 10400,
+     "minutes_to_first_reply": 3.8
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 5,
+     "qualified": 5,
+     "booked": 4,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 2,
+     "signed_value": 18900,
+     "cash_collected": 11150,
+     "minutes_to_first_reply": 6.0
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 11250,
+     "cash_collected": 4700,
+     "minutes_to_first_reply": 21.0
+    }
+   }
+  },
+  {
+   "week_start": "2026-10-26",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1270,
+     "clicks": 480,
+     "leads": 22,
+     "qualified": 17,
+     "booked": 12,
+     "showed": 9,
+     "quoted": 9,
+     "signed": 3,
+     "signed_value": 28900,
+     "cash_collected": 16250,
+     "minutes_to_first_reply": 4.8
+    },
+    "google_ads": {
+     "spend": 870,
+     "clicks": 144,
+     "leads": 12,
+     "qualified": 10,
+     "booked": 8,
+     "showed": 7,
+     "quoted": 7,
+     "signed": 3,
+     "signed_value": 29250,
+     "cash_collected": 11400,
+     "minutes_to_first_reply": 3.3
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 6,
+     "qualified": 5,
+     "booked": 4,
+     "showed": 4,
+     "quoted": 4,
+     "signed": 2,
+     "signed_value": 17200,
+     "cash_collected": 7300,
+     "minutes_to_first_reply": 6.7
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 12700,
+     "cash_collected": 6750,
+     "minutes_to_first_reply": 15.3
+    }
+   }
+  },
+  {
+   "week_start": "2026-11-02",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1230,
+     "clicks": 474,
+     "leads": 21,
+     "qualified": 17,
+     "booked": 11,
+     "showed": 8,
+     "quoted": 7,
+     "signed": 2,
+     "signed_value": 17150,
+     "cash_collected": 9850,
+     "minutes_to_first_reply": 7.8
+    },
+    "google_ads": {
+     "spend": 790,
+     "clicks": 110,
+     "leads": 8,
+     "qualified": 6,
+     "booked": 4,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 1,
+     "signed_value": 9750,
+     "cash_collected": 5300,
+     "minutes_to_first_reply": 3.4
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 7,
+     "qualified": 6,
+     "booked": 5,
+     "showed": 4,
+     "quoted": 4,
+     "signed": 2,
+     "signed_value": 21500,
+     "cash_collected": 12250,
+     "minutes_to_first_reply": 9.7
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 4,
+     "qualified": 4,
+     "booked": 4,
+     "showed": 4,
+     "quoted": 4,
+     "signed": 2,
+     "signed_value": 25250,
+     "cash_collected": 11600,
+     "minutes_to_first_reply": 12.4
+    }
+   }
+  },
+  {
+   "week_start": "2026-11-09",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1250,
+     "clicks": 461,
+     "leads": 26,
+     "qualified": 21,
+     "booked": 14,
+     "showed": 12,
+     "quoted": 11,
+     "signed": 4,
+     "signed_value": 35650,
+     "cash_collected": 15550,
+     "minutes_to_first_reply": 6.6
+    },
+    "google_ads": {
+     "spend": 840,
+     "clicks": 119,
+     "leads": 11,
+     "qualified": 9,
+     "booked": 6,
+     "showed": 5,
+     "quoted": 5,
+     "signed": 2,
+     "signed_value": 17500,
+     "cash_collected": 8650,
+     "minutes_to_first_reply": 2.8
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 6,
+     "qualified": 5,
+     "booked": 4,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 1,
+     "signed_value": 9850,
+     "cash_collected": 5750,
+     "minutes_to_first_reply": 9.7
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 10950,
+     "cash_collected": 4700,
+     "minutes_to_first_reply": 29.0
+    }
+   }
+  },
+  {
+   "week_start": "2026-11-16",
+   "days_counted": 7,
+   "by_source": {
+    "paid_social": {
+     "spend": 1220,
+     "clicks": 501,
+     "leads": 26,
+     "qualified": 21,
+     "booked": 16,
+     "showed": 13,
+     "quoted": 12,
+     "signed": 4,
+     "signed_value": 37900,
+     "cash_collected": 16250,
+     "minutes_to_first_reply": 7.2
+    },
+    "google_ads": {
+     "spend": 720,
+     "clicks": 121,
+     "leads": 11,
+     "qualified": 10,
+     "booked": 8,
+     "showed": 7,
+     "quoted": 7,
+     "signed": 3,
+     "signed_value": 29650,
+     "cash_collected": 17600,
+     "minutes_to_first_reply": 4.4
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 6,
+     "qualified": 6,
+     "booked": 4,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 2,
+     "signed_value": 19100,
+     "cash_collected": 8950,
+     "minutes_to_first_reply": 10.5
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 3,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 2,
+     "signed_value": 25800,
+     "cash_collected": 14400,
+     "minutes_to_first_reply": 24.6
+    }
+   }
+  },
+  {
+   "week_start": "2026-11-23",
+   "days_counted": 3,
+   "by_source": {
+    "paid_social": {
+     "spend": 540,
+     "clicks": 213,
+     "leads": 10,
+     "qualified": 8,
+     "booked": 6,
+     "showed": 4,
+     "quoted": 4,
+     "signed": 1,
+     "signed_value": 4500,
+     "cash_collected": 1850,
+     "minutes_to_first_reply": 8.2
+    },
+    "google_ads": {
+     "spend": 350,
+     "clicks": 55,
+     "leads": 6,
+     "qualified": 5,
+     "booked": 4,
+     "showed": 3,
+     "quoted": 3,
+     "signed": 1,
+     "signed_value": 3100,
+     "cash_collected": 1150,
+     "minutes_to_first_reply": 3.8
+    },
+    "google_listing": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 3,
+     "qualified": 3,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 2650,
+     "cash_collected": 1300,
+     "minutes_to_first_reply": 7.4
+    },
+    "referral": {
+     "spend": 0,
+     "clicks": null,
+     "leads": 2,
+     "qualified": 2,
+     "booked": 2,
+     "showed": 2,
+     "quoted": 2,
+     "signed": 1,
+     "signed_value": 3450,
+     "cash_collected": 1900,
+     "minutes_to_first_reply": 28.2
+    }
+   }
+  }
+ ]
+}

@@ -1,9 +1,9 @@
-# License: Jobs-On-Demand Flywheel Kit
+# License: The Jobs-On-Demand Flywheel Kit
 
 Plain-English license. This summary is the terms.
 
 ## You may
-- Install and use the kit, its skills and its files in **your own business**, in Claude, Codex or any AI tool.
+- Install and use the kit, its skills and its files in **your own business**, in ChatGPT, Claude or any AI tool.
 - Fill it in with your own facts and keep everything it builds for you.
 - Change the wording and steps to fit your business.
 

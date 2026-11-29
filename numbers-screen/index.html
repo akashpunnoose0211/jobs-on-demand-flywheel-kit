@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your numbers: leads to cash</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1d2430; --muted: #6b7280; --line: #e5e7eb;
+    --rate-bg: #f3f5f8; --good: #e3f4e8; --bad: #fbe4e2; --target: #c8102e;
+    --c1: #2563eb; --c2: #ea580c; --c3: #16a34a; --c4: #d97706; --c5: #7c3aed; --c6: #0891b2; --c7: #64748b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 1400px; margin: 0 auto; padding: 20px 16px 40px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; }
+  h1 { font-size: 24px; margin: 0; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .example { margin: 14px 0 4px; padding: 10px 14px; border: 2px dashed #d97706; background: #fff7e6;
+             border-radius: 8px; font-weight: 700; letter-spacing: .02em; color: #92400e; }
+  .example span { font-weight: 400; letter-spacing: 0; color: #7c4a03; }
+  .error { margin: 14px 0; padding: 12px 14px; background: #fde8e8; border: 1px solid #f5b5b5; border-radius: 8px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 16px 0 12px; }
+  .tabs, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card);
+           color: var(--ink); border-radius: 999px; padding: 6px 14px; }
+  button[aria-pressed="true"], button[aria-selected="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .tabs button { border-radius: 8px; font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 900px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 8px 9px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+  thead th { font-size: 13px; color: var(--muted); font-weight: 600; border-bottom: 2px solid var(--ink); vertical-align: bottom; }
+  thead th small { display: block; font-weight: 400; }
+  th.metric, td.metric { text-align: left; position: sticky; left: 0; background: var(--card); z-index: 1; }
+  thead th.metric { color: var(--muted); }
+  th.target { color: var(--target); }
+  td.target { color: var(--target); font-weight: 700; }
+  td.total { font-weight: 700; }
+  th.total, td.total { border-right: 2px solid var(--line); }
+  tr.count td.metric { font-weight: 700; font-size: 15px; }
+  tr.count td { font-size: 15px; }
+  tr.rate td { background: var(--rate-bg); color: #374151; }
+  tr.rate td.metric { background: var(--rate-bg); font-style: italic; padding-left: 26px; }
+  tr.rate td.good { background: var(--good); }
+  tr.rate td.bad { background: var(--bad); }
+  tr.group td { background: var(--card); color: var(--muted); font-weight: 700; text-align: left; padding-top: 18px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  tr td.partial, thead th.partial { color: #9ca3af; }
+  tr.rate td.partial { background: var(--rate-bg); }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
+  .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; border: 1px solid var(--line); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 2px 12px; font-size: 14px; }
+  .legend i { display: inline-block; width: 18px; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+  .chart { padding: 14px 14px 8px; }
+  .chart h3 { margin: 0; font-size: 18px; }
+  .chart p { margin: 2px 0 6px; color: var(--muted); font-size: 13px; }
+  .chart svg { width: 100%; height: auto; display: block; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Your numbers: leads to cash</h1>
+    <div class="sub" id="sub">Loading your numbers…</div>
+  </header>
+  <div class="example" id="example" hidden>EXAMPLE NUMBERS <span>These are made up, so the screen works before your records are linked. They are not any real business.</span></div>
+  <div class="error" id="error" hidden></div>
+
+  <div class="bar">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-grid" aria-selected="true">Week by week</button>
+      <button role="tab" id="tab-graphs" aria-selected="false">Graphs</button>
+    </div>
+    <div class="chips" id="chips" aria-label="Show which source"></div>
+  </div>
+
+  <section id="panel-grid">
+    <div class="card scroll"><table id="grid"></table></div>
+    <div class="key">
+      <span><span class="sw" style="background:var(--good)"></span>At or better than your target</span>
+      <span><span class="sw" style="background:var(--bad)"></span>Worse than your target</span>
+      <span>Grey column: this week, still filling in</span>
+      <span>Red numbers: your target for one full week</span>
+    </div>
+  </section>
+
+  <section id="panel-graphs" hidden>
+    <div class="legend" id="legend"></div>
+    <div class="grid" id="charts"></div>
+    <div class="note">Full weeks only. One line per source.</div>
+  </section>
+
+  <div class="note" id="foot"></div>
+</div>
+
+<!-- A copy of example-data.json. Browsers will not let a page opened
+     straight from a folder read the file beside it, so the page carries
+     this copy for that case. -->
+<script type="application/json" id="example-copy">{"EXAMPLE":"These are made-up numbers so the screen opens with no setup. They are not any real business.","example":true,"business_name":"Example Home Services","updated_at":"2026-11-26T18:00:00-05:00","week_starts_on":"Monday","sources":[{"key":"paid_social","name":"Facebook and Instagram ads","short":"Facebook","paid":true},{"key":"google_ads","name":"Google search ads","short":"Google ads","paid":true},{"key":"google_listing","name":"Google listing and free search","short":"Listing","paid":false},{"key":"referral","name":"Referrals and past customers","short":"Referrals","paid":false}],"targets_per_week":{"spend":2000,"clicks":580,"leads":34,"qualified":29,"booked":21,"showed":18,"quoted":17,"signed":6,"average_job":9500,"cash_collected":45000,"cost_per_lead":60,"cost_per_booked":95,"revenue_per_dollar":25,"minutes_to_first_reply":5,"lead_rate":0.05},"weeks":[{"week_start":"2026-09-21","days_counted":7,"by_source":{"paid_social":{"spend":1110,"clicks":427,"leads":17,"qualified":14,"booked":9,"showed":7,"quoted":7,"signed":2,"signed_value":19100,"cash_collected":9300,"minutes_to_first_reply":7.5},"google_ads":{"spend":840,"clicks":136,"leads":10,"qualified":8,"booked":6,"showed":5,"quoted":5,"signed":2,"signed_value":22350,"cash_collected":11650,"minutes_to_first_reply":3.6},"google_listing":{"spend":0,"clicks":null,"leads":4,"qualified":3,"booked":3,"showed":3,"quoted":3,"signed":2,"signed_value":18900,"cash_collected":7000,"minutes_to_first_reply":7.3},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":10100,"cash_collected":5350,"minutes_to_first_reply":18.5}}},{"week_start":"2026-09-28","days_counted":7,"by_source":{"paid_social":{"spend":1180,"clicks":445,"leads":19,"qualified":15,"booked":10,"showed":8,"quoted":8,"signed":3,"signed_value":26350,"cash_collected":15250,"minutes_to_first_reply":5.0},"google_ads":{"spend":790,"clicks":132,"leads":10,"qualified":9,"booked":6,"showed":5,"quoted":5,"signed":1,"signed_value":10850,"cash_collected":6200,"minutes_to_first_reply":2.1},"google_listing":{"spend":0,"clicks":null,"leads":5,"qualified":4,"booked":3,"showed":2,"quoted":2,"signed":1,"signed_value":9300,"cash_collected":4350,"minutes_to_first_reply":11.5},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":3,"showed":3,"quoted":3,"signed":2,"signed_value":23600,"cash_collected":11100,"minutes_to_first_reply":27.9}}},{"week_start":"2026-10-05","days_counted":7,"by_source":{"paid_social":{"spend":1180,"clicks":435,"leads":17,"qualified":13,"booked":9,"showed":7,"quoted":7,"signed":2,"signed_value":17550,"cash_collected":10200,"minutes_to_first_reply":5.0},"google_ads":{"spend":800,"clicks":123,"leads":10,"qualified":9,"booked":7,"showed":6,"quoted":6,"signed":2,"signed_value":22950,"cash_collected":8600,"minutes_to_first_reply":3.7},"google_listing":{"spend":0,"clicks":null,"leads":6,"qualified":5,"booked":4,"showed":4,"quoted":4,"signed":2,"signed_value":18700,"cash_collected":6850,"minutes_to_first_reply":6.7},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":3,"showed":3,"quoted":3,"signed":1,"signed_value":10050,"cash_collected":5000,"minutes_to_first_reply":28.8}}},{"week_start":"2026-10-12","days_counted":7,"by_source":{"paid_social":{"spend":1100,"clicks":448,"leads":18,"qualified":15,"booked":11,"showed":9,"quoted":9,"signed":3,"signed_value":23650,"cash_collected":10150,"minutes_to_first_reply":6.7},"google_ads":{"spend":840,"clicks":141,"leads":11,"qualified":10,"booked":7,"showed":6,"quoted":6,"signed":3,"signed_value":34050,"cash_collected":16200,"minutes_to_first_reply":2.0},"google_listing":{"spend":0,"clicks":null,"leads":6,"qualified":6,"booked":5,"showed":5,"quoted":5,"signed":2,"signed_value":20550,"cash_collected":9850,"minutes_to_first_reply":6.2},"referral":{"spend":0,"clicks":null,"leads":2,"qualified":2,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":12750,"cash_collected":4550,"minutes_to_first_reply":21.2}}},{"week_start":"2026-10-19","days_counted":7,"by_source":{"paid_social":{"spend":1160,"clicks":429,"leads":19,"qualified":14,"booked":11,"showed":9,"quoted":9,"signed":2,"signed_value":17700,"cash_collected":8100,"minutes_to_first_reply":5.4},"google_ads":{"spend":820,"clicks":131,"leads":9,"qualified":8,"booked":6,"showed":5,"quoted":5,"signed":2,"signed_value":22450,"cash_collected":10400,"minutes_to_first_reply":3.8},"google_listing":{"spend":0,"clicks":null,"leads":5,"qualified":5,"booked":4,"showed":3,"quoted":3,"signed":2,"signed_value":18900,"cash_collected":11150,"minutes_to_first_reply":6.0},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":11250,"cash_collected":4700,"minutes_to_first_reply":21.0}}},{"week_start":"2026-10-26","days_counted":7,"by_source":{"paid_social":{"spend":1270,"clicks":480,"leads":22,"qualified":17,"booked":12,"showed":9,"quoted":9,"signed":3,"signed_value":28900,"cash_collected":16250,"minutes_to_first_reply":4.8},"google_ads":{"spend":870,"clicks":144,"leads":12,"qualified":10,"booked":8,"showed":7,"quoted":7,"signed":3,"signed_value":29250,"cash_collected":11400,"minutes_to_first_reply":3.3},"google_listing":{"spend":0,"clicks":null,"leads":6,"qualified":5,"booked":4,"showed":4,"quoted":4,"signed":2,"signed_value":17200,"cash_collected":7300,"minutes_to_first_reply":6.7},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":12700,"cash_collected":6750,"minutes_to_first_reply":15.3}}},{"week_start":"2026-11-02","days_counted":7,"by_source":{"paid_social":{"spend":1230,"clicks":474,"leads":21,"qualified":17,"booked":11,"showed":8,"quoted":7,"signed":2,"signed_value":17150,"cash_collected":9850,"minutes_to_first_reply":7.8},"google_ads":{"spend":790,"clicks":110,"leads":8,"qualified":6,"booked":4,"showed":3,"quoted":3,"signed":1,"signed_value":9750,"cash_collected":5300,"minutes_to_first_reply":3.4},"google_listing":{"spend":0,"clicks":null,"leads":7,"qualified":6,"booked":5,"showed":4,"quoted":4,"signed":2,"signed_value":21500,"cash_collected":12250,"minutes_to_first_reply":9.7},"referral":{"spend":0,"clicks":null,"leads":4,"qualified":4,"booked":4,"showed":4,"quoted":4,"signed":2,"signed_value":25250,"cash_collected":11600,"minutes_to_first_reply":12.4}}},{"week_start":"2026-11-09","days_counted":7,"by_source":{"paid_social":{"spend":1250,"clicks":461,"leads":26,"qualified":21,"booked":14,"showed":12,"quoted":11,"signed":4,"signed_value":35650,"cash_collected":15550,"minutes_to_first_reply":6.6},"google_ads":{"spend":840,"clicks":119,"leads":11,"qualified":9,"booked":6,"showed":5,"quoted":5,"signed":2,"signed_value":17500,"cash_collected":8650,"minutes_to_first_reply":2.8},"google_listing":{"spend":0,"clicks":null,"leads":6,"qualified":5,"booked":4,"showed":3,"quoted":3,"signed":1,"signed_value":9850,"cash_collected":5750,"minutes_to_first_reply":9.7},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":10950,"cash_collected":4700,"minutes_to_first_reply":29.0}}},{"week_start":"2026-11-16","days_counted":7,"by_source":{"paid_social":{"spend":1220,"clicks":501,"leads":26,"qualified":21,"booked":16,"showed":13,"quoted":12,"signed":4,"signed_value":37900,"cash_collected":16250,"minutes_to_first_reply":7.2},"google_ads":{"spend":720,"clicks":121,"leads":11,"qualified":10,"booked":8,"showed":7,"quoted":7,"signed":3,"signed_value":29650,"cash_collected":17600,"minutes_to_first_reply":4.4},"google_listing":{"spend":0,"clicks":null,"leads":6,"qualified":6,"booked":4,"showed":3,"quoted":3,"signed":2,"signed_value":19100,"cash_collected":8950,"minutes_to_first_reply":10.5},"referral":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":3,"showed":3,"quoted":3,"signed":2,"signed_value":25800,"cash_collected":14400,"minutes_to_first_reply":24.6}}},{"week_start":"2026-11-23","days_counted":3,"by_source":{"paid_social":{"spend":540,"clicks":213,"leads":10,"qualified":8,"booked":6,"showed":4,"quoted":4,"signed":1,"signed_value":4500,"cash_collected":1850,"minutes_to_first_reply":8.2},"google_ads":{"spend":350,"clicks":55,"leads":6,"qualified":5,"booked":4,"showed":3,"quoted":3,"signed":1,"signed_value":3100,"cash_collected":1150,"minutes_to_first_reply":3.8},"google_listing":{"spend":0,"clicks":null,"leads":3,"qualified":3,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":2650,"cash_collected":1300,"minutes_to_first_reply":7.4},"referral":{"spend":0,"clicks":null,"leads":2,"qualified":2,"booked":2,"showed":2,"quoted":2,"signed":1,"signed_value":3450,"cash_collected":1900,"minutes_to_first_reply":28.2}}}]}</script>
+
+<script>
+/* =====================================================================
+   WHERE THE NUMBERS COME FROM
+   This is the only block your AI changes. Everything below it just
+   draws the screen.
+
+   use: "example"  reads the made-up numbers in example-data.json.
+   use: "records"  reads your own records (your Supabase project) by
+                   asking the numbers_screen() question that records.sql
+                   sets up. It gets weekly totals only: no names, no
+                   phone numbers, no messages.
+
+   recordsAddress:  your Supabase project address (Project Settings, API).
+   recordsReadKey:  your PUBLISHABLE key (the read-only one, also called
+                    the anon key). Never the secret key.
+   ===================================================================== */
+const NUMBERS_FROM = {
+  use: "example",
+  recordsAddress: "https://YOUR-PROJECT.supabase.co",
+  recordsReadKey: "YOUR-PUBLISHABLE-KEY"
+};
+
+async function getNumbers() {
+  if (NUMBERS_FROM.use === "records") {
+    const res = await fetch(NUMBERS_FROM.recordsAddress.replace(/\/$/, "") + "/rest/v1/rpc/numbers_screen", {
+      method: "POST",
+      headers: {
+        "apikey": NUMBERS_FROM.recordsReadKey,
+        "Authorization": "Bearer " + NUMBERS_FROM.recordsReadKey,
+        "Content-Type": "application/json"
+      },
+      body: "{}"
+    });
+    if (!res.ok) throw new Error("Your records answered with error " + res.status + ". Ask your AI to check the numbers screen setup in The Data Agent.");
+    return await res.json();
+  }
+  if (location.protocol !== "file:") try {
+    const res = await fetch("example-data.json", { cache: "no-store" });
+    if (res.ok) return await res.json();
+  } catch (e) { /* opened straight from a folder: use the copy below */ }
+  return JSON.parse(document.getElementById("example-copy").textContent);
+}
+/* ===================== END OF THE PART TO CHANGE ===================== */
+
+
+const COLORS = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)", "var(--c6)", "var(--c7)"];
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const COUNT_KEYS = ["spend","clicks","leads","qualified","booked","showed","quoted","signed","signed_value","cash_collected"];
+let DATA = null, SOURCES = [], PICK = "all";
+
+function dayLabel(iso) { const [y, m, d] = iso.split("-").map(Number); return d + " " + MONTHS[m - 1]; }
+function money(v) { if (v == null || !isFinite(v)) return "–"; return "$" + Math.round(v).toLocaleString("en-US"); }
+function money2(v) { if (v == null || !isFinite(v)) return "–"; return "$" + v.toFixed(v < 100 ? 2 : 0).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+function num(v) { if (v == null || !isFinite(v)) return "–"; return Math.round(v).toLocaleString("en-US"); }
+function pct1(v) { if (v == null || !isFinite(v)) return "–"; return (Math.round(v * 1000) / 10) + "%"; }
+function pct(v) { if (v == null || !isFinite(v)) return "–"; return Math.round(v * 100) + "%"; }
+function mins(v) { if (v == null || !isFinite(v)) return "–"; return (Math.round(v * 10) / 10) + " min"; }
+function div(a, b) { return (a == null || b == null || b === 0) ? null : a / b; }
+
+/* Add up the chosen sources for one week (or for the year). */
+function sumRows(bySource, keys) {
+  const t = {}; COUNT_KEYS.forEach(k => t[k] = null);
+  let replyWeighted = 0, replyLeads = 0, paidLeads = 0;
+  keys.forEach(key => {
+    const r = bySource && bySource[key]; if (!r) return;
+    COUNT_KEYS.forEach(k => { if (r[k] != null) t[k] = (t[k] || 0) + Number(r[k]); });
+    if (r.minutes_to_first_reply != null && r.leads) { replyWeighted += r.minutes_to_first_reply * r.leads; replyLeads += r.leads; }
+    if (r.clicks != null && r.leads != null) paidLeads += Number(r.leads);
+  });
+  t.minutes_to_first_reply = replyLeads ? replyWeighted / replyLeads : null;
+  t.paid_leads = paidLeads;
+  return t;
+}
+
+/* The rows on the grid, top to bottom. */
+const ROWS = [
+  { group: "Leads to cash" },
+  { key: "spend", label: "Ad spend", fmt: money, count: true },
+  { key: "clicks", label: "Clicks", fmt: num, count: true },
+  { rate: "lead_rate", label: "Lead rate (of clicks)", calc: t => div(t.clicks == null ? null : t.paid_leads, t.clicks), fmt: pct1 },
+  { key: "leads", label: "Leads", fmt: num, count: true },
+  { rate: "qualified_rate", label: "Qualified rate", calc: t => div(t.qualified, t.leads), fmt: pct },
+  { key: "qualified", label: "Qualified", fmt: num, count: true },
+  { rate: "booking_rate", label: "Booking rate", calc: t => div(t.booked, t.qualified), fmt: pct },
+  { key: "booked", label: "Booked", fmt: num, count: true },
+  { rate: "show_rate", label: "Show rate", calc: t => div(t.showed, t.booked), fmt: pct },
+  { key: "showed", label: "Showed", fmt: num, count: true },
+  { rate: "quote_rate", label: "Quote rate", calc: t => div(t.quoted, t.showed), fmt: pct },
+  { key: "quoted", label: "Quoted", fmt: num, count: true },
+  { rate: "close_rate", label: "Close rate", calc: t => div(t.signed, t.quoted), fmt: pct },
+  { key: "signed", label: "Signed", fmt: num, count: true },
+  { rate: "average_job", label: "Average job value", calc: t => div(t.signed_value, t.signed), fmt: money },
+  { key: "signed_value", label: "Revenue signed", fmt: money, count: true },
+  { key: "cash_collected", label: "Cash collected", fmt: money, count: true },
+  { group: "Cost and speed" },
+  { rate: "cost_per_lead", label: "Cost per lead", calc: t => t.spend ? div(t.spend, t.leads) : null, fmt: money, lowerIsBetter: true, spendRow: true },
+  { rate: "cost_per_booked", label: "Cost per booked appointment", calc: t => t.spend ? div(t.spend, t.booked) : null, fmt: money, lowerIsBetter: true, spendRow: true },
+  { rate: "revenue_per_dollar", label: "Revenue back for every $1", calc: t => t.spend ? div(t.signed_value, t.spend) : null, fmt: money2, spendRow: true },
+  { rate: "minutes_to_first_reply", label: "Minutes to first reply", calc: t => t.minutes_to_first_reply, fmt: mins, lowerIsBetter: true }
+];
+
+/* Targets: use what is saved; work out the rest from the counts. */
+function targets() {
+  const g = Object.assign({}, DATA.targets_per_week || {});
+  const T = { ...g };
+  const d = (a, b) => (g[a] != null && g[b]) ? g[a] / g[b] : null;
+  T.qualified_rate = d("qualified", "leads");
+  T.booking_rate = d("booked", "qualified");
+  T.show_rate = d("showed", "booked");
+  T.quote_rate = d("quoted", "showed");
+  T.close_rate = d("signed", "quoted");
+  if (T.average_job == null) T.average_job = null;
+  if (T.signed_value == null && g.signed != null && g.average_job != null) T.signed_value = g.signed * g.average_job;
+  if (T.cost_per_lead == null) T.cost_per_lead = d("spend", "leads");
+  if (T.cost_per_booked == null) T.cost_per_booked = d("spend", "booked");
+  if (T.revenue_per_dollar == null && T.signed_value != null && g.spend) T.revenue_per_dollar = T.signed_value / g.spend;
+  if (T.lead_rate == null) T.lead_rate = null;
+  return T;
+}
+
+function pickedKeys() { return PICK === "all" ? SOURCES.map(s => s.key) : [PICK]; }
+
+function buildSources() {
+  const listed = (DATA.sources || []).map(s => ({ ...s }));
+  const seen = new Set(listed.map(s => s.key));
+  (DATA.weeks || []).forEach(w => Object.keys(w.by_source || {}).forEach(k => {
+    if (!seen.has(k)) { seen.add(k); listed.push({ key: k, name: k === "other" ? "Other" : k, short: k === "other" ? "Other" : k, paid: false }); }
+  }));
+  listed.forEach((s, i) => s.color = COLORS[i % COLORS.length]);
+  SOURCES = listed;
+}
+
+function drawChips() {
+  const box = document.getElementById("chips"); box.innerHTML = "";
+  [{ key: "all", name: "All sources" }].concat(SOURCES).forEach(s => {
+    const b = document.createElement("button");
+    b.textContent = s.name; b.setAttribute("aria-pressed", String(PICK === s.key));
+    b.onclick = () => { PICK = s.key; drawChips(); drawGrid(); };
+    box.appendChild(b);
+  });
+}
+
+function drawGrid() {
+  const weeks = [...(DATA.weeks || [])].sort((a, b) => b.week_start.localeCompare(a.week_start));
+  const keys = pickedKeys();
+  const T = targets();
+  const all = PICK === "all";
+  const cols = weeks.map(w => ({ w, t: sumRows(w.by_source, keys), partial: (w.days_counted || 7) < 7 }));
+  let year;
+  if (DATA.year_totals) year = sumRows(DATA.year_totals, keys);
+  else { const yt = {}; keys.forEach(k => { yt[k] = {}; }); weeks.forEach(w => keys.forEach(k => {
+      const r = (w.by_source || {})[k]; if (!r) return;
+      COUNT_KEYS.forEach(c => { if (r[c] != null) yt[k][c] = (yt[k][c] || 0) + Number(r[c]); });
+      if (r.minutes_to_first_reply != null && r.leads) { yt[k]._rw = (yt[k]._rw || 0) + r.minutes_to_first_reply * r.leads; yt[k]._rl = (yt[k]._rl || 0) + r.leads; }
+    }));
+    keys.forEach(k => { if (yt[k]._rl) yt[k].minutes_to_first_reply = yt[k]._rw / yt[k]._rl; if (yt[k].leads == null) delete yt[k].leads; });
+    year = sumRows(yt, keys); }
+  const noSpend = keys.every(k => { const s = SOURCES.find(x => x.key === k); return s && !s.paid; });
+
+  let h = "<thead><tr><th class='metric'>Metric</th><th class='target'>Target<small>per full week</small></th><th class='total'>This year<small>total</small></th>";
+  cols.forEach(c => { h += "<th class='" + (c.partial ? "partial" : "") + "'>" + dayLabel(c.w.week_start) + "<small>" + (c.partial ? (c.w.days_counted + " of 7 days") : "week") + "</small></th>"; });
+  h += "</tr></thead><tbody>";
+  const span = 3 + cols.length;
+  ROWS.forEach(r => {
+    if (r.group) { h += "<tr class='group'><td class='metric' colspan='1'>" + r.group + "</td><td colspan='" + (span - 1) + "'></td></tr>"; return; }
+    const isRate = !!r.rate;
+    const val = t => isRate ? r.calc(t) : t[r.key];
+    const tgtKey = isRate ? r.rate : r.key;
+    let tgt = T[tgtKey];
+    if (!isRate && !all) tgt = null;          /* count targets are for the whole business */
+    if (r.spendRow && !all && noSpend) tgt = null;
+    if (r.rate === "lead_rate" && !all && noSpend) tgt = null;
+    const cell = (v, partial) => {
+      if (r.spendRow && v == null && noSpend) return "<td class='" + (partial ? "partial" : "") + "'>no spend</td>";
+      let cls = partial ? "partial" : "";
+      if (isRate && !partial && v != null && tgt != null) {
+        const good = r.lowerIsBetter ? v <= tgt : v >= tgt;
+        cls += good ? " good" : " bad";
+      }
+      return "<td class='" + cls.trim() + "'>" + r.fmt(v) + "</td>";
+    };
+    h += "<tr class='" + (isRate ? "rate" : "count") + "'><td class='metric'>" + r.label + "</td>";
+    h += "<td class='target'>" + (tgt == null ? "–" : r.fmt(tgt)) + "</td>";
+    h += "<td class='total'>" + (r.spendRow && val(year) == null && noSpend ? "no spend" : r.fmt(val(year))) + "</td>";
+    cols.forEach(c => { h += cell(val(c.t), c.partial); });
+    h += "</tr>";
+  });
+  h += "</tbody>";
+  document.getElementById("grid").innerHTML = h;
+}
+
+/* ---------- Graphs tab: one small chart per number, one line per source ---------- */
+const CHARTS = [
+  { title: "Spend", note: "Ad spend, by week", get: r => r.spend, fmt: v => "$" + short(v), paidOnly: true },
+  { title: "Leads", note: "New leads, by week they came in", get: r => r.leads, fmt: v => short(v) },
+  { title: "Appointments booked", note: "Leads that booked a visit", get: r => r.booked, fmt: v => short(v) },
+  { title: "Jobs signed", note: "Leads that signed", get: r => r.signed, fmt: v => short(v) },
+  { title: "Revenue signed", note: "Signed work, by week signed", get: r => r.signed_value, fmt: v => "$" + short(v) },
+  { title: "Revenue back for every $1", note: "Revenue signed divided by ad spend", get: r => r.spend ? r.signed_value / r.spend : null, fmt: v => "$" + (Math.round(v * 10) / 10), paidOnly: true }
+];
+function short(v) { if (v == null) return "–"; const a = Math.abs(v); if (a >= 1000000) return (v / 1000000).toFixed(1) + "M"; if (a >= 1000) return (v / 1000).toFixed(a >= 10000 ? 0 : 1) + "K"; return String(Math.round(v)); }
+function niceStep(m) { if (m <= 0) return 1; const raw = m / 4; const p = Math.pow(10, Math.floor(Math.log10(raw))); const n = raw / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p; }
+
+function drawGraphs() {
+  const weeks = [...(DATA.weeks || [])].filter(w => (w.days_counted || 7) >= 7).sort((a, b) => a.week_start.localeCompare(b.week_start));
+  document.getElementById("legend").innerHTML = SOURCES.map(s => "<span><i style='background:" + s.color + "'></i><b>" + s.short + "</b> " + (s.name !== s.short ? s.name : "") + "</span>").join("");
+  const box = document.getElementById("charts"); box.innerHTML = "";
+  const W = 420, H = 230, L = 44, R = 112, Tp = 12, B = 26;
+  CHARTS.forEach(c => {
+    const lines = SOURCES.filter(s => !c.paidOnly || s.paid).map(s => ({ s, pts: weeks.map(w => { const r = (w.by_source || {})[s.key]; return r ? c.get(r) : null; }) }))
+      .filter(l => l.pts.some(v => v != null && v !== 0));
+    let max = 0; lines.forEach(l => l.pts.forEach(v => { if (v != null && v > max) max = v; }));
+    const step = niceStep(max); const ticks = Math.max(1, Math.ceil(max / step)); max = step * ticks;
+    const x = i => L + (weeks.length < 2 ? 0 : i * (W - L - R) / (weeks.length - 1));
+    const y = v => Tp + (H - Tp - B) * (1 - v / max);
+    let svg = "<svg viewBox='0 0 " + W + " " + H + "' role='img' aria-label='" + c.title + "'>";
+    for (let k = 0; k <= ticks; k++) { const v = step * k; svg += "<line x1='" + L + "' x2='" + (W - R) + "' y1='" + y(v) + "' y2='" + y(v) + "' stroke='#e5e7eb'/>";
+      svg += "<text x='" + (L - 6) + "' y='" + (y(v) + 4) + "' font-size='11' text-anchor='end' fill='#6b7280'>" + c.fmt(v) + "</text>"; }
+    weeks.forEach((w, i) => { if (i % 2 === 0 || i === weeks.length - 1) svg += "<text x='" + x(i) + "' y='" + (H - 6) + "' font-size='11' text-anchor='middle' fill='#6b7280'>" + dayLabel(w.week_start) + "</text>"; });
+    const ends = [];
+    lines.forEach(l => {
+      let d = "", started = false;
+      l.pts.forEach((v, i) => { if (v == null) { started = false; return; } d += (started ? "L" : "M") + x(i).toFixed(1) + "," + y(v).toFixed(1); started = true; });
+      svg += "<path d='" + d + "' fill='none' stroke='" + l.s.color + "' stroke-width='2.2' stroke-linejoin='round'/>";
+      let li = l.pts.length - 1; while (li >= 0 && l.pts[li] == null) li--;
+      if (li >= 0) { svg += "<circle cx='" + x(li) + "' cy='" + y(l.pts[li]) + "' r='3.5' fill='" + l.s.color + "'/>"; ends.push({ y: y(l.pts[li]), v: l.pts[li], s: l.s }); }
+    });
+    ends.sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+    ends.forEach(e => { svg += "<text x='" + (W - R + 8) + "' y='" + (e.y + 4) + "' font-size='12' font-weight='700' fill='" + e.s.color + "'>" + c.fmt(e.v) + " " + e.s.short + "</text>"; });
+    if (!lines.length) svg += "<text x='" + (W / 2) + "' y='" + (H / 2) + "' text-anchor='middle' fill='#6b7280'>No numbers yet</text>";
+    svg += "</svg>";
+    const card = document.createElement("div"); card.className = "card chart";
+    card.innerHTML = "<h3>" + c.title + "</h3><p>" + c.note + "</p>" + svg;
+    box.appendChild(card);
+  });
+}
+
+function showTab(which) {
+  const grid = which === "grid";
+  document.getElementById("tab-grid").setAttribute("aria-selected", String(grid));
+  document.getElementById("tab-graphs").setAttribute("aria-selected", String(!grid));
+  document.getElementById("panel-grid").hidden = !grid;
+  document.getElementById("panel-graphs").hidden = grid;
+  document.getElementById("chips").hidden = !grid;
+  try { localStorage.setItem("numbers-tab", which); } catch (e) {}
+}
+document.getElementById("tab-grid").onclick = () => showTab("grid");
+document.getElementById("tab-graphs").onclick = () => showTab("graphs");
+
+(async () => {
+  try {
+    DATA = await getNumbers();
+    buildSources();
+    document.getElementById("example").hidden = !DATA.example;
+    const when = DATA.updated_at ? new Date(DATA.updated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) : "";
+    document.getElementById("sub").textContent = (DATA.business_name || "") + (when ? " · updated " + when : "") + " · weeks run Monday to Sunday";
+    document.getElementById("foot").textContent = "Each number counts in the week it happened: booked in the week it was booked, showed in the week of the visit, signed in the week it was signed.";
+    drawChips(); drawGrid(); drawGraphs();
+    let start = "grid"; try { start = new URLSearchParams(location.search).get("tab") || localStorage.getItem("numbers-tab") || "grid"; } catch (e) {}
+    showTab(start === "graphs" ? "graphs" : "grid");
+  } catch (e) {
+    document.getElementById("sub").textContent = "";
+    const box = document.getElementById("error"); box.hidden = false; box.textContent = e.message;
+  }
+})();
+</script>
+</body>
+</html>

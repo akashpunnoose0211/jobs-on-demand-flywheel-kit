@@ -1,43 +1,136 @@
-# The Jobs-On-Demand Flywheel Kit: start here
+# The Start Here Guide
+**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · read this first**
 
-**What this is:** five agents you install in your own business, with the scripts each one uses and the steps to set it up. Where a message has no fixed words yet, the file says so, and your AI assistant drafts it for you to approve. You do the installing, with your own AI assistant doing most of the work beside you.
+**What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
-**Who it's for:** a home service business doing $1 million to $10 million a year. A team answers the phones and writes the proposals, and it all still runs through you.
+**Who it's for:** a home service business doing over $1 million a year. A team answers the phones and writes the proposals, and it all still runs through you.
 
-**What you need:** two pieces of software. **GoHighLevel** runs the agents. **An AI assistant that works on your computer** builds them with you: Claude Code (recommended), the Claude desktop app, or Codex. You do not need n8n, Zapier or Supabase. `INSTALL-GUIDE.md` lists everything, including the free accounts you probably already have, and walks you through the install in 7 days.
+**Want help? Book a call. We install it all for you. Your $297 counts toward it.** The call is an offer, not a step. You can start right now without it. Book a call: https://api.leadconnectorhq.com/widget/booking/im1xCbDHgfvJXQQzlg1q
 
-**New to either one?** Start with `setup/SETUP-CLAUDE-CODE.md` (about 20 minutes) and `setup/SETUP-GOHIGHLEVEL.md` (about an hour). `setup/SETUP-TEXTING-APPROVAL.md` gets your texting approved the first time. All three assume you've never used them.
-
-**How long it takes:** 7 days, about 2 to 4 hours of your time a day. The texting approval runs in the background and can take several days, so it starts on day 1.
-
-## What's in this folder
-
-| Where | What it is | When you open it |
-|---|---|---|
-| `START-HERE.md` | This page: what you bought and the five rules. | First. |
-| `INSTALL-GUIDE.md` | The full install guide: five phases over 7 days, and everything you do yourself. | Second. Then every day. |
-| `MY-NUMBERS.md` | Your business facts, filled in once. Every agent reads it. | Day 1, with your AI. |
-| `setup/` | Beginner guides: Claude Code, GoHighLevel, and getting your texting approved. | Day 1, only if you need them. |
-| `agents/` | One file per agent: every step, message and test. | Your AI opens these for you, one a day. |
-| `cheat-sheets/` | Two printable cards: one for your team (what to do when each alert lands), one for you (what to type, and your weekly rhythm). | When you go live. Print the team card for everyone on an alert list. |
-| `skills/`, `CLAUDE.md`, `AGENTS.md`, `.claude-plugin/` | Instructions your AI reads, so "start" just works. | Never. Leave them as they are. |
-| `PROGRESS.md` | Your AI's checklist of what's done. It appears on day 1. | Any time you ask "what's next?". |
+**100% Money-Back Guarantee.** If you install it and you don't get at least 10-20 more high-ticket jobs a month, or you're simply not happy with what you bought, ask for a refund. No hoops to jump through. Nothing to prove. To ask, reply to your receipt email, or email alex@stpierre.ai.
 
 ---
 
-## One flywheel, three parts, five agents
+## Find your biggest leak (two minutes)
 
-A lead comes in. Sales signs the job. The crew finishes it. Brand turns that finished job into the next lead. Data writes down what happened, so both get better.
+Answer each question yes or no. Or tell your AI "check my biggest leak" and it asks you.
 
-| Part | Agent | What it does | File |
+| Question | If the answer is no, care most about |
+|---|---|
+| A lead messages or fills in a form at 8 PM. Does someone reply within 5 minutes? | The Booking Agent |
+| A call rings out and nobody picks up. Does someone call back within the hour? | The Booking Agent (its phone part) |
+| A lead goes quiet. Do they get more than two follow-ups? | The Follow-Up Agent |
+| A quote goes out. Does someone chase it until the homeowner says yes or no? | The Follow-Up Agent |
+| A job is finished. Does the customer get asked for a review within a day? | The Reviews Agent |
+| Did a finished job become a new ad in the last two weeks? | The Ads Agent |
+| Can you say what one booked appointment cost you last month, by where the lead came from? | The Data Agent |
+
+The agent with the most "no" answers is your biggest leak. You still install all five. This tells you which one to watch most closely once it's live.
+
+## How it fits
+
+Your records sit in the middle. Every agent writes to them and reads from them. Your job software links to them both ways.
+
+```
+              YOUR CUSTOMERS
+   (ads, website form, Facebook, phone calls)
+          |                          ^
+          v                          |
+   BOOKING AGENT              ADS AGENT
+   replies fast,              turns finished jobs
+   answers missed calls       into new ads
+          |                          ^
+          v                          |
+   FOLLOW-UP AGENT            REVIEWS AGENT
+   chases quiet leads         asks happy customers
+   and every quote            for reviews and referrals
+          |                          ^
+          v                          |
+   +------------------------------------------+
+   |               YOUR RECORDS               |
+   |   every lead, visit, job and dollar      |
+   |   DATA AGENT: your numbers and screen    |
+   +------------------------------------------+
+                   ^      |
+                   |      v   linked both ways
+   YOUR JOB SOFTWARE (Jobber, ServiceTitan, DripJobs or yours)
+   keeps handling your jobs, quotes and invoices
+```
+
+| Part | Agent | What it does |
+|---|---|---|
+| Sales | The Booking Agent | Replies to every new message and form lead in seconds, day or night, answers calls when nobody on your team picks up, and sends push alerts to sales team to call new leads. |
+| Sales | The Follow-Up Agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. It chases every sent quote for about three months, then tells your team to call. |
+| Brand | The Reviews Agent | Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. |
+| Brand | The Ads Agent | Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve. Nothing spends until after your yes. |
+| Data | The Data Agent | Tracks where every lead, appointment, and dollar came from, keeps your numbers screen and one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. |
+
+---
+
+## The 14 pieces you bought, and where each one is
+
+| # | Piece | File | When you open it |
 |---|---|---|---|
-| Sales | 1. Booking agent | Replies to every new message and form lead in seconds, day or night, and sends push alerts to sales team to call new leads. | `agents/01-booking-agent.md` |
-| Sales | 2. Follow-up agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. | `agents/02-follow-up-agent.md` |
-| Brand | 3. Reviews agent | Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. | `agents/03-reviews-agent.md` |
-| Brand | 4. Ads agent | Sends push alerts to tell the crew what to film, edits every video, writes every ad, launches every ad, and manages ad spend automatically. | `agents/04-ads-agent.md` |
-| Data | 5. Data agent | Tracks where every lead, appointment, and dollar came from, maintains one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. | `agents/05-data-agent.md` |
+| 1 | The Start Here Guide | `START-HERE.md` | First. This page. |
+| 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` | Second. Then every day. |
+| 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` | Day 1, with your AI. Every agent reads it. |
+| 4 | The Booking Agent | `agents/01-booking-agent.md` | Days 4 and 5. Your AI opens it for you. |
+| 5 | The Follow-Up Agent | `agents/02-follow-up-agent.md` | Day 6. |
+| 6 | The Reviews Agent | `agents/03-reviews-agent.md` | Day 3. |
+| 7 | The Ads Agent | `agents/04-ads-agent.md` | Day 7. |
+| 8 | The Data Agent | `agents/05-data-agent.md` | Day 2. |
+| 9 | The AI Beginner's Guide | `setup/SETUP-CLAUDE-CODE.md` | Before day 1, if you've never used ChatGPT or Claude on a computer. |
+| 10 | The Agent Software Beginner's Guide | `setup/SETUP-GOHIGHLEVEL.md` | Day 1, if you don't have GoHighLevel yet. |
+| 11 | Your Records Setup Guide | `setup/SETUP-SUPABASE.md` | Day 1. |
+| 12 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` | Day 1. Approval takes days, so start it first. |
+| 13 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` | When you go live. Print it for everyone on an alert list. |
+| 14 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` | When you go live. Keep it by your desk. |
 
-The follow-up agent still follows up every sent quote too.
+**Support files.** These are parts of a piece above, not extra pieces.
+
+| Where | Part of | What it is |
+|---|---|---|
+| `setup/LINK-YOUR-JOB-SOFTWARE.md` | Piece 11 | Links your job software to your records, both ways. Required, on day 1. |
+| `setup/YOUR-INBOX.md` and `inbox/` | Piece 11 | Your one inbox page: your GoHighLevel messages and your job software's messages in one place. Built on day 4. |
+| `numbers-screen/` | Piece 8 | Your numbers screen: every lead, visit and dollar at a glance. Built on day 2. |
+| `PROGRESS.md` | All | Your AI's checklist of what's done. It appears on day 1. Ask "what's next?" any time. |
+| `skills/`, `CLAUDE.md`, `AGENTS.md`, `.claude-plugin/`, `README.md` | All | Instructions your AI reads, so "start" just works. Leave them as they are. |
+
+---
+
+## What you need
+
+- **GoHighLevel**, the $97-a-month plan. It runs the agents. It is the only plan you need.
+- **Supabase**, free to start. It holds your records: every lead, visit, job and ad dollar in one place, so your numbers fill by themselves.
+- **ChatGPT or Claude, on a computer.** Claude works through Claude Code. ChatGPT works through its Codex app. A chat window in a browser or on a phone can't open the kit or reach your software. Piece 9 shows you how.
+- **Your job software** (Jobber, ServiceTitan, DripJobs or another). The kit asks what you run your jobs in, links it to your records, and skips what that software already does.
+- **Zapier**, a website that passes news between apps. It links your job software to your records, both ways. A busy shop will most likely need Zapier's paid plan.
+
+The 7-Day Installation Guide lists every cost in one place, at the top.
+
+**How long it takes:** 7 days, about 2 to 4 hours of your time a day. The texting approval runs in the background and can take several days, so it starts on day 1.
+
+## The seven days
+
+1. **Day 1:** buy and set up the software, load the kit, connect everything, and link your job software. Start the link first thing.
+2. **Day 2:** the Data Agent: your numbers and the numbers screen.
+3. **Day 3:** the Reviews Agent.
+4. **Day 4:** the Booking Agent, messages, and your inbox page.
+5. **Day 5:** the Booking Agent, form leads, calls and the phone part.
+6. **Day 6:** the Follow-Up Agent.
+7. **Day 7:** the Ads Agent, then go live.
+
+Each agent opens with a short setup quiz. You answer it, and your AI does the rest.
+
+## How to start (3 steps)
+
+1. **Open `INSTALL-GUIDE.md`, the 7-Day Installation Guide.** It walks you through every day and lists everything you do yourself.
+2. **Open the kit in ChatGPT or Claude and type "start the flywheel kit".** Day 1 shows the three ways to load it (plugin, link or zip). Your AI helps you fill in `MY-NUMBERS.md`. Guesses are fine to start.
+3. **Follow the days in order.** Each agent file says what you need before you start.
+
+**Customer software other than GoHighLevel?** Use the paste-in prompt at the end of `INSTALL-GUIDE.md`. It works in ChatGPT and in Claude, for one agent or all five.
+
+---
 
 ## Alerts to your team
 
@@ -45,29 +138,24 @@ A push alert is a short notice on a team member's phone. It lands the moment a p
 
 - Alerts go to your team. Never to a customer.
 - You set them up once, in `MY-NUMBERS.md`: how alerts reach your team, who gets which ones, and the hours they may go out.
-- They go out through what your tools can already do: your customer tool's phone app, a text to the team member, or your team's chat app.
-- If your tools cannot send any of those by themselves, the alert goes onto a task list or report instead, and a named person reads it. It no longer reaches a phone the moment it happens. Each agent file says how, and your AI assistant tells you before it builds.
-
----
-
-## How to use this kit (3 steps)
-
-1. **Open `INSTALL-GUIDE.md`, the full install guide.** It runs in five phases over 7 days: buy your software, load the kit, install one agent a day, go live, and an optional advanced step. It also lists everything you'll do yourself.
-2. **Install the kit in Claude Code and type "start the flywheel kit".** Phase 2 shows the three ways to install (plugin, link or zip). On day 1 your AI helps you fill in `MY-NUMBERS.md` (guesses are fine to start).
-3. **Install one agent a day, in the guide's order.** Each agent file says what you need before you start.
-
-**Using a plain chat AI, or customer software other than GoHighLevel?** Use the paste prompt at the end of `INSTALL-GUIDE.md`. It is the kit's only prompt, and it works for one agent or all five.
-
----
+- They go out through what your tools can already do: GoHighLevel's phone app, a text to the team member, or your team's chat app.
+- If your tools can't send any of those by themselves, the alert goes onto a task list or report instead, and a named person reads it. It no longer reaches a phone the moment it happens. Each agent file says how, and your AI tells you before it builds.
 
 ## Five rules that apply to every agent
 
-1. **A person approves anything new before a customer sees it.** That includes each new ad: it goes to your approver first, and on their yes the ads agent launches it.
+1. **A person approves anything new before a customer sees it.** That includes each new ad. The Ads Agent gets it ready, and it launches only after your approver says yes.
 2. **Built for GoHighLevel.** `INSTALL-GUIDE.md` maps every step to it. Other customer software works only if it can answer messages and texts by itself from pasted instructions, keep tags and fields, run automations started by a tag, and create tasks. Each agent file lists exactly what it needs.
-3. **Your business texting line must be approved to send** before any automatic text will go out. Your texting provider handles this. Start it first, because it can take days.
+3. **Your business texting line must be approved to send** before any automatic text goes out. Start it first, because it can take days. Text tests wait until it's approved.
 4. **Nothing goes live until its test list passes.** Run every test on your own test contact only. Use your tool's test mode, or switch the automation on with a filter that lets only your test contact through, then switch it off again. For the tests, shorten long waits to a minute or two. Put the real waits back before you go live.
-5. **Ad spend stays inside your monthly budget.** The ads agent moves money between ads by itself, never above the number you set. It starts in practice mode: it only tells your approver what it would change, until they say start. Every change is written down and sent to your approver as an alert. Your payment method and your ad account stay in a person's hands.
+5. **Ad spend stays inside your monthly budget.** The Ads Agent gets the ads ready for you to approve. Nothing spends or moves until after your approver's yes. After that yes, it shifts money between live ads, never above the number you set. It starts in practice mode: it only tells your approver what it would change, until they say start. Every change is written down and sent to your approver as an alert. Your payment method and your ad account stay in a person's hands.
+
+## If you get stuck
+
+1. Ask your AI: "I'm stuck on day [number], step [number]. Here is what I see." Paste a screenshot or describe the screen.
+2. Still stuck? Email Alex at alex@stpierre.ai.
+3. Want help? Book a call: https://api.leadconnectorhq.com/widget/booking/im1xCbDHgfvJXQQzlg1q
 
 ---
 
-Want this installed for you? That is the Full Done-For-You Installation.
+Want help? Book a call. We install it all for you. Your $297 counts toward it.
+Book a call: https://api.leadconnectorhq.com/widget/booking/im1xCbDHgfvJXQQzlg1q · Email: alex@stpierre.ai

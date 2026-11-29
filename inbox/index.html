@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Inbox</title>
+<style>
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --line:#e3e5ea; --ink:#16181d; --muted:#5d6370; --soft:#eef0f3;
+  --accent:#c8102e; --accent-soft:#fdecef; --ok:#1d7a46; --ok-soft:#e7f5ec; --warn:#8a5a00; --warn-soft:#fff5dc;
+  --them:#eef0f3; --radius:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+.top h1{font-size:18px;margin:0;font-weight:700}
+.top h1 span{color:var(--muted);font-weight:500}
+.badge-ex{border:1.5px solid var(--accent);color:var(--accent);font-weight:700;font-size:12px;letter-spacing:.06em;padding:2px 8px;border-radius:6px}
+.top .why{color:var(--muted);font-size:13px}
+.app{display:grid;grid-template-columns:330px minmax(0,1fr) 340px;height:calc(100vh - 52px)}
+.pane{background:var(--panel);overflow:auto;min-height:0}
+.pane + .pane{border-left:1px solid var(--line)}
+.tabs{display:none}
+/* list */
+.list-head{position:sticky;top:0;background:var(--panel);padding:12px;border-bottom:1px solid var(--line);z-index:1}
+.search{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:13px}
+.chip b{font-weight:600;color:var(--muted);margin-left:3px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.on b{color:#cfd3da}
+.row{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:12px 14px 12px 16px;border-left:4px solid transparent}
+.row:hover{background:#fafbfc}
+.row.sel{border-left-color:var(--accent);background:#fff8f9}
+.row .l1{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.row .nm{font-weight:700}
+.row .when{color:var(--muted);font-size:12px;white-space:nowrap}
+.row .meta{color:var(--muted);font-size:13px}
+.row .prev{font-size:14px;margin:3px 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .l3{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;background:var(--soft);color:var(--muted)}
+.tag.wait{background:var(--accent-soft);color:var(--accent)}
+.tag.done{background:var(--ok-soft);color:var(--ok)}
+.tag.hand{background:var(--warn-soft);color:var(--warn)}
+.empty{padding:24px 16px;color:var(--muted)}
+/* thread */
+.th-head{position:sticky;top:0;background:var(--panel);padding:12px 18px;border-bottom:1px solid var(--line);z-index:1}
+.th-head h2{margin:0;font-size:18px}
+.th-head .sub{color:var(--muted);font-size:13px}
+.th-body{padding:12px 18px 18px}
+.day{text-align:center;color:var(--muted);font-size:12px;font-weight:600;margin:16px 0 8px}
+.msg{max-width:78%;margin:8px 0}
+.msg.them{margin-right:auto}
+.msg.us{margin-left:auto}
+.msg .who{font-size:12px;color:var(--muted);margin-bottom:3px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.msg.us .who{justify-content:flex-end}
+.bubble{padding:9px 12px;border-radius:var(--radius);white-space:pre-wrap;word-wrap:break-word}
+.msg.them .bubble{background:var(--them)}
+.msg.us .bubble{background:#fff;border:1px solid var(--line)}
+.msg.auto .bubble{border:1px dashed #c3c7cf;background:#fbfbfc}
+.msg.call .bubble{background:#fff;border:1px solid var(--line);font-style:italic;color:var(--muted)}
+.subj{font-weight:700;margin-bottom:3px}
+.ch{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--muted)}
+.ch i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.ch-text i{background:#2f6fde}.ch-facebook i{background:#5b4bd6}.ch-jobsoftware i{background:#1d7a46}.ch-email i{background:#b26b00}.ch-call i{background:#6b7280}
+.auto-tag{font-size:10px;letter-spacing:.05em;font-weight:700;border:1px solid #c3c7cf;border-radius:4px;padding:0 5px;color:var(--muted)}
+.composer{position:sticky;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:10px 18px 14px}
+.composer .opts{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.composer .opts span{font-size:13px;color:var(--muted)}
+.composer textarea{width:100%;min-height:64px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+.composer .send{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px}
+.btn:hover{background:#f7f8fa}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:#a50d26}
+.note{font-size:13px;color:var(--muted)}
+.warnbox{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:8px 10px;font-size:13px;margin-bottom:8px}
+.wouldsend{background:#f2f7ff;border:1px solid #c9dafb;border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14px}
+.wouldsend b{display:block;margin-bottom:4px}
+/* person */
+.pp{padding:14px 16px}
+.pp h2{margin:0 0 8px;font-size:18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.stage{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:6px 0 14px}
+.stage div{font-size:11px;font-weight:600;text-align:center;padding:7px 2px;background:var(--soft);color:#9aa0ab;border-radius:4px}
+.stage div.past{background:#dfe2e7;color:var(--muted)}
+.stage div.now{background:var(--ink);color:#fff}
+.box{border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.box .k{font-size:12px;color:var(--muted)}
+.box .v{font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grid2 .box{margin-bottom:0}
+.next{border-left:4px solid var(--accent);background:#fff}
+.next .k{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:11px;text-transform:uppercase}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.acts .btn{text-align:center;padding:10px 8px}
+.hand{display:flex;gap:6px;margin-top:2px}
+.hand[hidden]{display:none}
+a.btn{text-decoration:none;color:inherit;display:block}
+.hand select{flex:1;border:1px solid var(--line);border-radius:8px;padding:8px;background:#fff}
+.sect{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.status{font-size:13px;margin:4px 0}
+.foot{position:fixed;left:0;right:0;bottom:0;height:0}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;font-size:14px;max-width:min(92vw,560px);display:none;z-index:9}
+.signin{max-width:420px;margin:40px auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.signin input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;margin:10px 0}
+/* phone */
+@media (max-width:860px){
+  .app{display:block;height:auto}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+  .tabs button{border:0;background:none;padding:12px 4px;font-weight:600;color:var(--muted);border-bottom:3px solid transparent}
+  .tabs button.on{color:var(--ink);border-bottom-color:var(--accent)}
+  .pane{display:none;overflow:visible}
+  .pane.show{display:block}
+  .pane + .pane{border-left:0}
+  .msg{max-width:92%}
+  .list-head,.th-head{position:static}
+  .top .why{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1 id="title">Inbox</h1>
+  <span class="badge-ex" id="exBadge" hidden>EXAMPLE</span>
+  <span class="why" id="exWhy" hidden>Made-up people and messages. Nothing here is real, and nothing is sent.</span>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="list" class="on">Conversations</button>
+  <button data-tab="thread">Conversation</button>
+  <button data-tab="person">Person</button>
+</nav>
+
+<main class="app" id="app">
+  <section class="pane show" id="pane-list" aria-label="Conversations"></section>
+  <section class="pane" id="pane-thread" aria-label="Conversation"></section>
+  <aside class="pane" id="pane-person" aria-label="Person"></aside>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- A copy of example-data.json, so the page also opens with a double-click (browsers block reading a file beside it that way). -->
+<script type="application/json" id="example-copy">{"example": true, "note": "EXAMPLE. Made-up people and messages. No real names, numbers or addresses. Phone numbers use the 555-01xx range, which is never given to a real person.", "as_of": "2026-12-01T15:00:00-05:00", "time_zone": "America/New_York", "business": "Smith Roofing", "job_software": "Jobber", "email_linked": true, "team": [{"name": "Sam", "role": "Sales rep"}, {"name": "Pat", "role": "Office"}, {"name": "Chris", "role": "Crew lead"}], "people": [{"id": "ex-1", "name": "Elena V.", "phone": "(555) 010-0141", "town": "Maple Grove", "source": "Facebook ad", "asked_for": "Full roof replacement. Shingles curling, one leak over the garage.", "stage": "quoted", "quote": "$14,200", "assigned": "Sam", "next_step": "Answer her question about paying over time. Only say what you really offer.", "next_step_due": "now", "agent_on": false, "handed_to": null, "done_at": null, "messages": [{"at": "2026-11-24T10:05:00-05:00", "who": "them", "by": "Elena V.", "channel": "facebook", "body": "Hi, do you do full roof replacements? Our shingles are curling and the garage leaks when it rains hard."}, {"at": "2026-11-24T10:05:30-05:00", "who": "agent", "by": "Jordan", "channel": "facebook", "automatic": true, "body": "Hi Elena, thanks for reaching out to Smith Roofing. Yes, we do full replacements. What's the ZIP code for the house?"}, {"at": "2026-11-24T10:07:00-05:00", "who": "them", "by": "Elena V.", "channel": "facebook", "body": "90021. Best number is (555) 010-0141."}, {"at": "2026-11-25T13:30:00-05:00", "who": "team", "by": "Sam", "channel": "jobsoftware", "body": "Visit done. Measured 28 squares, replace decking over the garage. Quote going out tonight."}, {"at": "2026-11-25T19:10:00-05:00", "who": "team", "by": "Sam", "channel": "email", "automatic": true, "subject": "Your quote from Smith Roofing", "body": "Hi Elena, your quote for the full replacement is attached: $14,200. Any questions, just reply here or text us."}, {"at": "2026-11-28T10:00:00-05:00", "who": "agent", "by": "Follow-up agent", "channel": "text", "automatic": true, "body": "Hi Elena, Sam here from Smith Roofing. Any questions on the roof quote? Happy to walk through it."}, {"at": "2026-11-30T13:02:00-05:00", "who": "them", "by": "Elena V.", "channel": "text", "body": "Thanks Sam. We like it. Do you have any way to pay over time? That decides it for us."}]}, {"id": "ex-2", "name": "Lisa M.", "phone": "(555) 010-0177", "town": "Cedar Falls", "source": "Website form", "asked_for": "Gutter guards, and a look at a soft spot near the chimney.", "stage": "booked", "visit": "Thu 3 Dec, 10:00 AM", "assigned": "Sam", "next_step": "Tell her yes or no on gutter guards before Thursday's visit.", "next_step_due": "today", "agent_on": false, "handed_to": null, "done_at": null, "messages": [{"at": "2026-11-29T16:40:00-05:00", "who": "them", "by": "Lisa M.", "channel": "text", "body": "Booked online for Thursday. Is there anything I need to do before you come?"}, {"at": "2026-11-29T16:41:00-05:00", "who": "agent", "by": "Follow-up agent", "channel": "text", "automatic": true, "body": "Hi Lisa, you're booked with Smith Roofing for Thu 3 Dec at 10:00 AM. Nothing to do. Just make sure we can reach the side of the house. Reply here if anything changes."}, {"at": "2026-12-01T09:48:00-05:00", "who": "them", "by": "Lisa M.", "channel": "email", "subject": "Gutters too?", "body": "Hi, while you're here on Thursday, can you also look at gutter guards? Our gutters fill with pine needles every fall."}]}, {"id": "ex-3", "name": "Dana R.", "phone": "(555) 010-0123", "town": "Riverside", "source": "Facebook ad", "asked_for": "Leak in the upstairs bedroom ceiling after the last storm.", "stage": "new", "assigned": "Sam", "next_step": "Call her. She wants someone out Thursday.", "next_step_due": "now", "agent_on": true, "handed_to": null, "done_at": null, "messages": [{"at": "2026-12-01T11:40:00-05:00", "who": "them", "by": "Dana R.", "channel": "facebook", "body": "Our upstairs ceiling has a water stain after the storm. Can someone look at it?"}, {"at": "2026-12-01T11:40:30-05:00", "who": "agent", "by": "Jordan", "channel": "facebook", "automatic": true, "body": "Sorry to hear that, Dana. We can help. What's the ZIP code for the house?"}, {"at": "2026-12-01T11:44:00-05:00", "who": "them", "by": "Dana R.", "channel": "facebook", "body": "Is this a bot?"}, {"at": "2026-12-01T11:44:20-05:00", "who": "agent", "by": "Jordan", "channel": "facebook", "automatic": true, "body": "I'm Jordan, the page admin's assistant for Smith Roofing. my job is to grab your info and pass it to our estimator."}, {"at": "2026-12-01T11:47:00-05:00", "who": "them", "by": "Dana R.", "channel": "facebook", "body": "Ok. 90034. My cell is (555) 010-0123."}, {"at": "2026-12-01T11:52:00-05:00", "who": "them", "by": "Dana R.", "channel": "facebook", "body": "Can someone come Thursday? I work from home that day."}]}, {"id": "ex-4", "name": "Priya N.", "phone": "(555) 010-0156", "town": "Oak Hill", "source": "Referral", "asked_for": "Roof replacement, architectural shingles, charcoal.", "stage": "won", "quote": "$18,900", "assigned": "Chris", "next_step": "Tell her where the dumpster goes on Monday.", "next_step_due": "today", "agent_on": false, "handed_to": null, "done_at": null, "messages": [{"at": "2026-11-27T08:15:00-05:00", "who": "team", "by": "Pat", "channel": "jobsoftware", "automatic": true, "body": "Your job is on the schedule: Mon 7 Dec, crew arrives 7:30 AM."}, {"at": "2026-12-01T12:30:00-05:00", "who": "team", "by": "Chris", "channel": "jobsoftware", "body": "Materials delivered to the driveway. Tarps go down Monday first thing."}, {"at": "2026-12-01T14:20:00-05:00", "who": "them", "by": "Priya N.", "channel": "text", "body": "Saw the shingles arrive, thank you! Where will the dumpster go? We need to get one car out every morning."}]}, {"id": "ex-5", "name": "Marcus T.", "phone": "(555) 010-0168", "town": "Lakeview", "source": "Website form", "asked_for": "Missing shingles on the back slope after the wind.", "stage": "new", "assigned": "Sam", "next_step": "Call him this afternoon. He said afternoons work.", "next_step_due": "today", "agent_on": true, "handed_to": null, "done_at": null, "messages": [{"at": "2026-11-30T21:14:00-05:00", "who": "agent", "by": "Booking agent", "channel": "text", "automatic": true, "body": "Hey Marcus, it's Sam with Smith Roofing. Got your request about the free inspection. I'll call you first thing tomorrow, after 8 AM, from (555) 010-0100 so it's not a random number. If there's a better time, just text it to me here."}, {"at": "2026-12-01T08:20:00-05:00", "who": "team", "by": "Sam", "channel": "call", "body": "Called. No answer."}, {"at": "2026-12-01T08:25:00-05:00", "who": "agent", "by": "Booking agent", "channel": "text", "automatic": true, "body": "Just tried you! Easiest way to lock your free inspection: smithroofing.example/book"}, {"at": "2026-12-01T13:55:00-05:00", "who": "them", "by": "Marcus T.", "channel": "text", "body": "Sorry, was at work. Afternoons are better, any time after 2."}]}, {"id": "ex-6", "name": "Carla J.", "phone": "(555) 010-0189", "town": "Hillcrest", "source": "Instagram", "asked_for": "Insurance claim for hail damage. Wants to talk to a person.", "stage": "new", "assigned": "Pat", "next_step": "Pat calls her about the insurance claim.", "next_step_due": "today", "agent_on": false, "handed_to": "Pat", "done_at": null, "messages": [{"at": "2026-12-01T09:02:00-05:00", "who": "them", "by": "Carla J.", "channel": "facebook", "body": "We had hail last week and our adjuster is coming Friday. Can I talk to a real person about this?"}, {"at": "2026-12-01T09:02:30-05:00", "who": "agent", "by": "Jordan", "channel": "facebook", "automatic": true, "body": "Of course. I'm passing you to our team now. What's the best number to reach you?"}, {"at": "2026-12-01T09:05:00-05:00", "who": "them", "by": "Carla J.", "channel": "facebook", "body": "(555) 010-0189, thanks."}, {"at": "2026-12-01T09:30:00-05:00", "who": "team", "by": "Pat", "channel": "text", "body": "Hi Carla, Pat from Smith Roofing. Got your note about the hail. I'll call you before noon."}]}, {"id": "ex-7", "name": "Ray K.", "phone": "(555) 010-0132", "town": "Brookside", "source": "Google", "asked_for": "Flat roof over the back porch, ponding water.", "stage": "quoted", "quote": "$6,450", "assigned": "Sam", "next_step": "Nothing today. The follow-up agent texts him again Friday.", "next_step_due": "Fri 4 Dec", "agent_on": true, "handed_to": null, "done_at": null, "messages": [{"at": "2026-11-20T15:00:00-05:00", "who": "team", "by": "Sam", "channel": "jobsoftware", "automatic": true, "body": "Quote sent: flat roof over back porch, $6,450."}, {"at": "2026-11-23T10:00:00-05:00", "who": "agent", "by": "Follow-up agent", "channel": "text", "automatic": true, "body": "Hi Ray, Sam from Smith Roofing. Did the porch roof quote make sense? Happy to answer anything."}, {"at": "2026-11-23T18:40:00-05:00", "who": "them", "by": "Ray K.", "channel": "text", "body": "Still deciding, talking to my wife this week."}, {"at": "2026-11-23T18:45:00-05:00", "who": "team", "by": "Sam", "channel": "text", "body": "No rush, Ray. Here if you two have questions."}, {"at": "2026-11-30T10:00:00-05:00", "who": "agent", "by": "Follow-up agent", "channel": "text", "automatic": true, "body": "Hi Ray, here are two flat roofs we finished nearby last month, so you can see the finish. Any questions?"}]}, {"id": "ex-8", "name": "Greg H.", "phone": "(555) 010-0114", "town": "Pine Ridge", "source": "Facebook ad", "asked_for": "Inspection before he lists the house for sale.", "stage": "booked", "visit": "Wed 2 Dec, 1:00 PM", "assigned": "Sam", "next_step": "Visit tomorrow at 1:00 PM.", "next_step_due": "Wed 2 Dec", "agent_on": true, "handed_to": null, "done_at": "2026-12-01T10:15:00-05:00", "messages": [{"at": "2026-12-01T09:00:00-05:00", "who": "agent", "by": "Follow-up agent", "channel": "text", "automatic": true, "body": "Hi Greg, a reminder: Sam from Smith Roofing comes by tomorrow, Wed 2 Dec at 1:00 PM. Reply here if you need a new time."}, {"at": "2026-12-01T10:12:00-05:00", "who": "them", "by": "Greg H.", "channel": "text", "body": "See you then."}]}, {"id": "ex-9", "name": "Tom B.", "phone": "(555) 010-0195", "town": "Fairview", "source": "Referral", "asked_for": "Ridge vent and two skylights replaced.", "stage": "finished", "quote": "$5,300", "assigned": "Pat", "next_step": "None. Job finished and review asked.", "next_step_due": "", "agent_on": false, "handed_to": null, "done_at": "2026-11-27T12:00:00-05:00", "messages": [{"at": "2026-11-25T16:00:00-05:00", "who": "team", "by": "Chris", "channel": "jobsoftware", "body": "Job finished. Skylights in, ridge vent done, site cleaned."}, {"at": "2026-11-26T10:00:00-05:00", "who": "agent", "by": "Reviews agent", "channel": "text", "automatic": true, "body": "Hi Tom, it's Pat with Smith Roofing. Thanks again for having us out. How did the crew do on your skylights yesterday?"}, {"at": "2026-11-26T10:30:00-05:00", "who": "them", "by": "Tom B.", "channel": "text", "body": "Crew was great, the kitchen is so much brighter now."}, {"at": "2026-11-26T10:31:00-05:00", "who": "agent", "by": "Reviews agent", "channel": "text", "automatic": true, "body": "Glad everything landed the way it should. Would you mind sharing an honest review and adding a photo if you're comfortable? It helps nearby homeowners understand what the work actually looks like: smithroofing.example/review"}]}], "business_phone": "(555) 010-0100"}</script>
+
+<script>
+/* =====================================================================
+   YOUR RECORDS: the only part of this page your AI changes.
+   Everything below this block only draws the page.
+   ===================================================================== */
+const INBOX_SETTINGS = {
+  // 'example' reads example-data.json. 'live' reads your records.
+  mode: 'example',
+  exampleFile: 'example-data.json',
+
+  // Live mode only. Your AI fills these from your records project.
+  recordsUrl: '',          // your records' web address, for example https://abcd.supabase.co
+  publishableKey: '',      // the PUBLISHABLE key only. Never the secret key.
+  businessName: '[BUSINESS NAME]',
+  jobSoftwareName: '[JOB SOFTWARE]',
+  emailLinked: false,      // true once email is linked (a later, optional step)
+  timeZone: 'America/New_York',
+  team: []                 // filled from your records when live
+};
+
+// Reads everything the page shows. Returns the same shape as example-data.json.
+async function loadInboxData() {
+  if (INBOX_SETTINGS.mode === 'example') {
+    if (location.protocol !== 'file:') {
+      try {
+        const r = await fetch(INBOX_SETTINGS.exampleFile, { cache: 'no-store' });
+        if (r.ok) return await r.json();
+      } catch (e) { /* fall through to the copy inside this page */ }
+    }
+    return JSON.parse(document.getElementById('example-copy').textContent);
+  }
+  const [people, messages, team] = await Promise.all([
+    records('inbox_people?select=*'),
+    records('inbox_messages?select=*&is_test=eq.false&order=sent_at.asc&sent_at=gte.' + encodeURIComponent(new Date(Date.now() - 90 * 864e5).toISOString())),
+    records('inbox_team?select=name,role&active=eq.true')
+  ]);
+  const byPerson = {};
+  for (const m of messages) {
+    (byPerson[m.contact_id] = byPerson[m.contact_id] || []).push({
+      at: m.sent_at, who: m.sender_kind === 'customer' ? 'them' : (m.sender_kind === 'team' ? 'team' : 'agent'),
+      by: m.sender_name, channel: m.channel, automatic: m.automatic, subject: m.subject, body: m.body
+    });
+  }
+  return {
+    example: false, as_of: null, time_zone: INBOX_SETTINGS.timeZone,
+    business: INBOX_SETTINGS.businessName, job_software: INBOX_SETTINGS.jobSoftwareName,
+    email_linked: INBOX_SETTINGS.emailLinked, team,
+    people: people.map(p => ({ ...p, id: p.contact_id, messages: byPerson[p.contact_id] || [] }))
+  };
+}
+
+// A reply typed in the page. In live mode it is saved as "waiting to send";
+// your AI's own link hands it to your texting software and marks it sent.
+async function sendReply(person, channel, text) {
+  if (INBOX_SETTINGS.mode === 'example') return { example: true };
+  await records('inbox_outbox', 'POST', { contact_id: person.id, channel, body: text });
+  return { queued: true };
+}
+
+// Mark it done, or hand to a person. Saved on that person's inbox row.
+async function saveAction(person, action, value) {
+  if (INBOX_SETTINGS.mode === 'example') return { example: true };
+  const row = { contact_id: person.id };
+  if (action === 'done') row.done_at = new Date().toISOString();
+  if (action === 'hand') { row.handed_to = value; row.handed_at = new Date().toISOString(); }
+  await records('inbox_state', 'POST', row, 'resolution=merge-duplicates');
+  return { saved: true };
+}
+
+// One door to your records. Each team member signs in with their own email.
+async function records(path, method = 'GET', body = null, prefer = '') {
+  const token = signedInToken();
+  if (!token) throw new Error('signin');
+  const r = await fetch(INBOX_SETTINGS.recordsUrl + '/rest/v1/' + path, {
+    method,
+    headers: Object.assign({ apikey: INBOX_SETTINGS.publishableKey, Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+      prefer ? { Prefer: prefer } : {}),
+    body: body ? JSON.stringify(body) : null
+  });
+  if (r.status === 401) { forgetSignIn(); throw new Error('signin'); }
+  if (!r.ok) throw new Error('records ' + r.status);
+  return method === 'GET' ? r.json() : null;
+}
+function signedInToken() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('access_token')) { try { sessionStorage.setItem('inbox_token', h.get('access_token')); } catch (e) {} history.replaceState(null, '', location.pathname); return h.get('access_token'); }
+  try { return sessionStorage.getItem('inbox_token'); } catch (e) { return null; }
+}
+function forgetSignIn() { try { sessionStorage.removeItem('inbox_token'); } catch (e) {} }
+async function sendSignInLink(email) {
+  const r = await fetch(INBOX_SETTINGS.recordsUrl + '/auth/v1/otp?redirect_to=' + encodeURIComponent(location.href.split('#')[0]), {
+    method: 'POST', headers: { apikey: INBOX_SETTINGS.publishableKey, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, create_user: false })
+  });
+  return r.ok;
+}
+/* ===================== end of YOUR RECORDS ===================== */
+
+
+/* ---------- the page ---------- */
+const STAGES = [['new','New'],['booked','Booked'],['quoted','Quoted'],['won','Won'],['finished','Finished']];
+const S = { data: null, sel: null, filter: 'all', q: '', ch: 'all', hideAuto: false, draft: {}, sendVia: {}, would: null };
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const isEx = () => !!(S.data && S.data.example);
+const now = () => (S.data && S.data.as_of) ? new Date(S.data.as_of) : new Date();
+const tz = () => (S.data && S.data.time_zone) || INBOX_SETTINGS.timeZone;
+const fmtTime = d => new Date(d).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: tz() });
+const fmtDay = d => new Date(d).toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short', timeZone: tz() });
+function chName(c) {
+  return ({ text: 'Text', facebook: 'Facebook', instagram: 'Instagram', jobsoftware: S.data.job_software || 'Job software', email: 'Email', call: 'Call' })[c] || c;
+}
+function ago(d) {
+  const m = Math.max(0, Math.round((now() - new Date(d)) / 60000));
+  if (m < 60) return m + ' min';
+  const h = Math.floor(m / 60);
+  if (h < 48) return h + ' h' + (m % 60 && h < 10 ? ' ' + (m % 60) + ' min' : '');
+  return Math.floor(h / 24) + ' days';
+}
+// Waiting = the last word is theirs and nobody has answered or marked it done since.
+function waitingSince(p) {
+  const ms = p.messages;
+  if (!ms.length || ms[ms.length - 1].who !== 'them') return null;
+  let i = ms.length - 1;
+  while (i > 0 && ms[i - 1].who === 'them') i--;
+  const since = ms[i].at;
+  if (p.done_at && new Date(p.done_at) >= new Date(ms[ms.length - 1].at)) return null;
+  return since;
+}
+function lastAt(p) { return p.messages.length ? p.messages[p.messages.length - 1].at : '1970-01-01'; }
+function sorted() {
+  return S.data.people.slice().sort((a, b) => {
+    const wa = waitingSince(a), wb = waitingSince(b);
+    if (wa && wb) return new Date(wa) - new Date(wb);
+    if (wa) return -1; if (wb) return 1;
+    return new Date(lastAt(b)) - new Date(lastAt(a));
+  });
+}
+function passes(p, f) {
+  if (f === 'all') return true;
+  if (f === 'waiting') return !!waitingSince(p);
+  if (f === 'handed') return !!p.handed_to;
+  return p.stage === f;
+}
+
+function renderList() {
+  const all = sorted();
+  const chips = [['waiting','Waiting on us'],['all','All']].concat(STAGES).concat([['handed','Handed to a person']]);
+  const shown = all.filter(p => passes(p, S.filter) &&
+    (!S.q || (p.name + ' ' + (p.town || '') + ' ' + (p.asked_for || '')).toLowerCase().includes(S.q.toLowerCase())));
+  let h = `<div class="list-head"><input class="search" id="q" placeholder="Search name, town or job" value="${esc(S.q)}" aria-label="Search">
+    <div class="chips">${chips.map(([k, l]) => `<button class="chip ${S.filter === k ? 'on' : ''}" data-f="${k}">${l}<b>${all.filter(p => passes(p, k)).length}</b></button>`).join('')}</div></div>`;
+  if (!shown.length) h += `<div class="empty">${S.filter === 'waiting' ? 'Nobody is waiting on you. All clear.' : 'Nobody here.'}</div>`;
+  for (const p of shown) {
+    const w = waitingSince(p), last = p.messages[p.messages.length - 1] || {};
+    const prefix = last.who === 'them' ? '' : (last.who === 'team' ? (last.by || 'Team') + ': ' : 'Agent: ');
+    const stage = (STAGES.find(s => s[0] === p.stage) || ['', p.stage || ''])[1];
+    h += `<button class="row ${S.sel === p.id ? 'sel' : ''}" data-id="${esc(p.id)}">
+      <div class="l1"><span class="nm">${esc(p.name)}</span><span class="when">${last.at ? esc(fmtDay(last.at)) : ''}</span></div>
+      <div class="meta">${esc([p.town, p.source].filter(Boolean).join(' · '))}</div>
+      <div class="prev">${esc(prefix + (last.body || ''))}</div>
+      <div class="l3">${w ? `<span class="tag wait">Waiting ${esc(ago(w))}</span>` : ''}
+        <span class="tag">${esc(stage)}</span>
+        ${last.channel ? `<span class="ch ch-${esc(last.channel)}"><i></i>${esc(chName(last.channel))}</span>` : ''}
+        ${p.handed_to ? `<span class="tag hand">With ${esc(p.handed_to)}</span>` : ''}
+        ${!w && p.done_at ? '<span class="tag done">Done</span>' : ''}</div></button>`;
+  }
+  $('pane-list').innerHTML = h;
+  $('q').oninput = e => { S.q = e.target.value; renderList(); const q = $('q'); q.focus(); q.setSelectionRange(q.value.length, q.value.length); };
+  $('pane-list').querySelectorAll('[data-f]').forEach(b => b.onclick = () => { S.filter = b.dataset.f; renderList(); });
+  $('pane-list').querySelectorAll('[data-id]').forEach(b => b.onclick = () => { select(b.dataset.id); showTab('thread'); });
+}
+
+function person() { return S.data.people.find(p => p.id === S.sel); }
+
+function renderThread() {
+  const p = person();
+  if (!p) { $('pane-thread').innerHTML = '<div class="empty">Pick a conversation on the left.</div>'; return; }
+  const chans = [...new Set(p.messages.map(m => m.channel))];
+  const autoN = p.messages.filter(m => m.automatic).length;
+  const msgs = p.messages.filter(m => (S.ch === 'all' || m.channel === S.ch) && !(S.hideAuto && m.automatic));
+  const first = p.messages[0];
+  let h = `<div class="th-head"><h2>${esc(p.name)}</h2>
+    <div class="sub">${esc([p.town, p.source ? 'came in from ' + p.source : '', first ? 'first message ' + fmtDay(first.at) : ''].filter(Boolean).join(' · '))}</div>
+    <div class="chips"><button class="chip ${S.ch === 'all' ? 'on' : ''}" data-ch="all">All<b>${p.messages.length}</b></button>
+    ${chans.map(c => `<button class="chip ${S.ch === c ? 'on' : ''}" data-ch="${esc(c)}">${esc(chName(c))}<b>${p.messages.filter(m => m.channel === c).length}</b></button>`).join('')}
+    ${autoN ? `<button class="chip ${S.hideAuto ? 'on' : ''}" id="hideAuto">Hide automatic<b>${autoN}</b></button>` : ''}</div></div><div class="th-body">`;
+  let day = '';
+  for (const m of msgs) {
+    const d = fmtDay(m.at);
+    if (d !== day) { h += `<div class="day">${esc(d)}</div>`; day = d; }
+    const side = m.who === 'them' ? 'them' : 'us';
+    const cls = [side, m.automatic ? 'auto' : '', m.channel === 'call' ? 'call' : ''].join(' ');
+    h += `<div class="msg ${cls}"><div class="who"><b>${esc(m.by || (side === 'them' ? p.name : 'Team'))}</b>
+      <span class="ch ch-${esc(m.channel)}"><i></i>${esc(chName(m.channel))}</span>${m.automatic ? '<span class="auto-tag">AUTOMATIC</span>' : ''}
+      <span>${esc(fmtTime(m.at))}</span></div>
+      <div class="bubble">${m.subject ? `<div class="subj">${esc(m.subject)}</div>` : ''}${esc(m.body)}</div></div>`;
+  }
+  if (!msgs.length) h += '<div class="empty">No messages with this filter.</div>';
+  h += '</div>';
+
+  // reply box
+  const lastThem = [...p.messages].reverse().find(m => m.who === 'them');
+  const ways = ['text'];
+  if (p.messages.some(m => m.channel === 'facebook')) ways.push('facebook');
+  if (S.data.email_linked) ways.push('email');
+  let via = S.sendVia[p.id] || (lastThem && ways.includes(lastThem.channel) ? lastThem.channel : 'text');
+  h += `<div class="composer">
+    ${p.agent_on && !p.handed_to ? '<div class="warnbox">The agent is still answering this person. Press <b>Hand to a person</b> first if you want to take over.</div>' : ''}
+    <div class="opts"><span>Send by</span>${ways.map(w => `<button class="chip ${via === w ? 'on' : ''}" data-via="${w}">${esc(chName(w))}</button>`).join('')}</div>
+    <textarea id="reply" placeholder="Write a reply to ${esc(p.name)}...">${esc(S.draft[p.id] || '')}</textarea>
+    <div class="send"><span class="note">${isEx() ? 'Example: Send only shows what would be sent.' : 'Your texting software sends it from your business number.'}</span>
+    <button class="btn primary" id="sendBtn">Send</button></div>
+    ${S.would && S.would.id === p.id ? `<div class="wouldsend"><b>This is what would be sent (example, nothing went out)</b>
+      To ${esc(p.name)}, ${esc(p.phone || '')}, by ${esc(chName(S.would.via))}, from ${esc(S.data.business)}${S.would.via === 'text' && S.data.business_phone ? ' ' + esc(S.data.business_phone) : ''}:<br>"${esc(S.would.text)}"</div>` : ''}
+  </div>`;
+  $('pane-thread').innerHTML = h;
+  const body = $('pane-thread');
+  body.querySelectorAll('[data-ch]').forEach(b => b.onclick = () => { S.ch = b.dataset.ch; renderThread(); });
+  if ($('hideAuto')) $('hideAuto').onclick = () => { S.hideAuto = !S.hideAuto; renderThread(); };
+  body.querySelectorAll('[data-via]').forEach(b => b.onclick = () => { S.sendVia[p.id] = b.dataset.via; renderThread(); });
+  $('reply').oninput = e => { S.draft[p.id] = e.target.value; };
+  $('sendBtn').onclick = async () => {
+    const text = ($('reply').value || '').trim();
+    if (!text) { toast('Type a reply first.'); return; }
+    try {
+      const r = await sendReply(p, via, text);
+      if (r.example) { S.would = { id: p.id, via, text }; }
+      else { toast('Sent to your texting software. It shows here within a minute.'); S.draft[p.id] = ''; }
+      renderThread();
+    } catch (e) { handleErr(e); }
+  };
+}
+
+function renderPerson() {
+  const p = person();
+  if (!p) { $('pane-person').innerHTML = '<div class="empty">Pick a conversation to see the person.</div>'; return; }
+  const si = STAGES.findIndex(s => s[0] === p.stage);
+  const w = waitingSince(p);
+  const team = (S.data.team || []);
+  let h = `<div class="pp"><h2>${esc(p.name)} ${w ? `<span class="tag wait">Waiting ${esc(ago(w))}</span>` : ''}</h2>
+    <div class="stage">${STAGES.map((s, i) => `<div class="${i < si ? 'past' : (i === si ? 'now' : '')}">${s[1]}</div>`).join('')}</div>
+    <div class="box"><div class="k">What they asked for</div><div class="v">${esc(p.asked_for || 'Not said yet')}</div></div>
+    <div class="grid2">
+      <div class="box"><div class="k">Came from</div><div class="v">${esc(p.source || 'Not known')}</div></div>
+      <div class="box"><div class="k">Town</div><div class="v">${esc(p.town || 'Not on file')}</div></div>
+      <div class="box"><div class="k">Phone</div><div class="v">${esc(p.phone || 'Not on file')}</div></div>
+      <div class="box"><div class="k">Assigned</div><div class="v">${esc(p.assigned || 'Nobody yet')}</div></div>
+      ${p.visit ? `<div class="box"><div class="k">Visit</div><div class="v">${esc(p.visit)}</div></div>` : ''}
+      ${p.quote ? `<div class="box"><div class="k">Quote</div><div class="v">${esc(p.quote)}</div></div>` : ''}
+    </div>
+    <div class="box next" style="margin-top:8px"><div class="k">Next step${p.next_step_due ? ' · due ' + esc(p.next_step_due) : ''}</div><div class="v">${esc(p.next_step || 'None set')}</div></div>
+    <div class="acts">
+      <button class="btn primary" id="aReply">Reply</button>
+      <a class="btn" id="aCall" href="${isEx() || !p.phone ? '#' : 'tel:' + esc(String(p.phone).replace(/[^0-9+]/g, ''))}">Call</a>
+      <button class="btn" id="aDone">Mark it done</button>
+      <button class="btn" id="aHandShow">Hand to a person</button>
+    </div>
+    <div class="hand" id="handRow" hidden><select id="handWho" aria-label="Who takes it">${team.map(t => `<option ${p.handed_to === t.name ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select><button class="btn" id="aHand">Hand over</button></div>
+    <div class="sect">Right now</div>
+    <div class="status">The agent: ${p.agent_on && !p.handed_to ? 'answering this person' : 'paused for this person'}</div>
+    ${p.handed_to ? `<div class="status">Handed to <b>${esc(p.handed_to)}</b></div>` : ''}
+    ${p.done_at ? `<div class="status">Marked done ${esc(fmtDay(p.done_at))}, ${esc(fmtTime(p.done_at))}${w ? '. They wrote again since.' : ''}</div>` : ''}
+    </div>`;
+  $('pane-person').innerHTML = h;
+  $('aReply').onclick = () => { showTab('thread'); const r = $('reply'); if (r) { r.focus(); r.scrollIntoView({ block: 'center' }); } };
+  $('aCall').onclick = e => { if (isEx()) { e.preventDefault(); toast('Example: on your phone this calls ' + p.phone + '. Call from your business number.'); } };
+  $('aDone').onclick = async () => {
+    try { await saveAction(p, 'done'); p.done_at = now().toISOString(); toast(isEx() ? 'Example: marked done on this page only.' : 'Marked done. It comes back if they write again.'); refresh(); }
+    catch (e) { handleErr(e); }
+  };
+  $('aHandShow').onclick = () => { $('handRow').hidden = !$('handRow').hidden; };
+  $('aHand').onclick = async () => {
+    const who = $('handWho').value;
+    try { await saveAction(p, 'hand', who); p.handed_to = who; p.agent_on = false; toast(isEx() ? 'Example: in your inbox this pauses the agent for ' + p.name + ' and alerts ' + who + '.' : 'Handed to ' + who + '. The agent is paused for this person.'); refresh(); }
+    catch (e) { handleErr(e); }
+  };
+}
+
+function select(id) { S.sel = id; S.ch = 'all'; S.would = null; refresh(); toLatest(); }
+function toLatest() { if (window.innerWidth > 860) { const t = $('pane-thread'); t.scrollTop = t.scrollHeight; } }
+function refresh() { renderList(); renderThread(); renderPerson(); }
+function showTab(t) {
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+  ['list', 'thread', 'person'].forEach(k => $('pane-' + k).classList.toggle('show', k === t));
+  if (window.innerWidth <= 860) window.scrollTo(0, 0);
+}
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+let tt;
+function toast(t) { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(tt); tt = setTimeout(() => el.style.display = 'none', 4200); }
+function handleErr(e) {
+  if (String(e && e.message) === 'signin') return showSignIn();
+  toast('That did not go through. Try again in a minute.');
+}
+function showSignIn() {
+  $('app').innerHTML = `<div class="signin"><h2 style="margin:0 0 6px">Sign in to your inbox</h2>
+    <div class="note">Type your work email. We send you a sign-in link. Only people your owner added can open this inbox.</div>
+    <input id="em" type="email" placeholder="you@yourbusiness.com" aria-label="Work email"><button class="btn primary" id="go">Send my link</button>
+    <div class="note" id="msg" style="margin-top:8px"></div></div>`;
+  $('go').onclick = async () => { const ok = await sendSignInLink($('em').value.trim()); $('msg').textContent = ok ? 'Check your email for the link.' : 'That email is not on the team list. Ask your owner.'; };
+}
+
+(async function start() {
+  try {
+    S.data = await loadInboxData();
+  } catch (e) { return handleErr(e); }
+  const name = S.data.business || INBOX_SETTINGS.businessName;
+  $('title').innerHTML = esc(name) + ' <span>Inbox</span>';
+  document.title = name + ' Inbox' + (S.data.example ? ' (example)' : '');
+  $('exBadge').hidden = $('exWhy').hidden = !S.data.example;
+  const first = sorted()[0];
+  S.sel = first ? first.id : null;
+  refresh();
+  toLatest();
+})();
+</script>
+</body>
+</html>

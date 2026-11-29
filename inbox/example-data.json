@@ -1,0 +1,469 @@
+{
+  "example": true,
+  "note": "EXAMPLE. Made-up people and messages. No real names, numbers or addresses. Phone numbers use the 555-01xx range, which is never given to a real person.",
+  "as_of": "2026-12-01T15:00:00-05:00",
+  "time_zone": "America/New_York",
+  "business": "Smith Roofing",
+  "job_software": "Jobber",
+  "email_linked": true,
+  "team": [
+    {
+      "name": "Sam",
+      "role": "Sales rep"
+    },
+    {
+      "name": "Pat",
+      "role": "Office"
+    },
+    {
+      "name": "Chris",
+      "role": "Crew lead"
+    }
+  ],
+  "people": [
+    {
+      "id": "ex-1",
+      "name": "Elena V.",
+      "phone": "(555) 010-0141",
+      "town": "Maple Grove",
+      "source": "Facebook ad",
+      "asked_for": "Full roof replacement. Shingles curling, one leak over the garage.",
+      "stage": "quoted",
+      "quote": "$14,200",
+      "assigned": "Sam",
+      "next_step": "Answer her question about paying over time. Only say what you really offer.",
+      "next_step_due": "now",
+      "agent_on": false,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-11-24T10:05:00-05:00",
+          "who": "them",
+          "by": "Elena V.",
+          "channel": "facebook",
+          "body": "Hi, do you do full roof replacements? Our shingles are curling and the garage leaks when it rains hard."
+        },
+        {
+          "at": "2026-11-24T10:05:30-05:00",
+          "who": "agent",
+          "by": "Jordan",
+          "channel": "facebook",
+          "automatic": true,
+          "body": "Hi Elena, thanks for reaching out to Smith Roofing. Yes, we do full replacements. What's the ZIP code for the house?"
+        },
+        {
+          "at": "2026-11-24T10:07:00-05:00",
+          "who": "them",
+          "by": "Elena V.",
+          "channel": "facebook",
+          "body": "90021. Best number is (555) 010-0141."
+        },
+        {
+          "at": "2026-11-25T13:30:00-05:00",
+          "who": "team",
+          "by": "Sam",
+          "channel": "jobsoftware",
+          "body": "Visit done. Measured 28 squares, replace decking over the garage. Quote going out tonight."
+        },
+        {
+          "at": "2026-11-25T19:10:00-05:00",
+          "who": "team",
+          "by": "Sam",
+          "channel": "email",
+          "automatic": true,
+          "subject": "Your quote from Smith Roofing",
+          "body": "Hi Elena, your quote for the full replacement is attached: $14,200. Any questions, just reply here or text us."
+        },
+        {
+          "at": "2026-11-28T10:00:00-05:00",
+          "who": "agent",
+          "by": "Follow-up agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Elena, Sam here from Smith Roofing. Any questions on the roof quote? Happy to walk through it."
+        },
+        {
+          "at": "2026-11-30T13:02:00-05:00",
+          "who": "them",
+          "by": "Elena V.",
+          "channel": "text",
+          "body": "Thanks Sam. We like it. Do you have any way to pay over time? That decides it for us."
+        }
+      ]
+    },
+    {
+      "id": "ex-2",
+      "name": "Lisa M.",
+      "phone": "(555) 010-0177",
+      "town": "Cedar Falls",
+      "source": "Website form",
+      "asked_for": "Gutter guards, and a look at a soft spot near the chimney.",
+      "stage": "booked",
+      "visit": "Thu 3 Dec, 10:00 AM",
+      "assigned": "Sam",
+      "next_step": "Tell her yes or no on gutter guards before Thursday's visit.",
+      "next_step_due": "today",
+      "agent_on": false,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-11-29T16:40:00-05:00",
+          "who": "them",
+          "by": "Lisa M.",
+          "channel": "text",
+          "body": "Booked online for Thursday. Is there anything I need to do before you come?"
+        },
+        {
+          "at": "2026-11-29T16:41:00-05:00",
+          "who": "agent",
+          "by": "Follow-up agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Lisa, you're booked with Smith Roofing for Thu 3 Dec at 10:00 AM. Nothing to do. Just make sure we can reach the side of the house. Reply here if anything changes."
+        },
+        {
+          "at": "2026-12-01T09:48:00-05:00",
+          "who": "them",
+          "by": "Lisa M.",
+          "channel": "email",
+          "subject": "Gutters too?",
+          "body": "Hi, while you're here on Thursday, can you also look at gutter guards? Our gutters fill with pine needles every fall."
+        }
+      ]
+    },
+    {
+      "id": "ex-3",
+      "name": "Dana R.",
+      "phone": "(555) 010-0123",
+      "town": "Riverside",
+      "source": "Facebook ad",
+      "asked_for": "Leak in the upstairs bedroom ceiling after the last storm.",
+      "stage": "new",
+      "assigned": "Sam",
+      "next_step": "Call her. She wants someone out Thursday.",
+      "next_step_due": "now",
+      "agent_on": true,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-12-01T11:40:00-05:00",
+          "who": "them",
+          "by": "Dana R.",
+          "channel": "facebook",
+          "body": "Our upstairs ceiling has a water stain after the storm. Can someone look at it?"
+        },
+        {
+          "at": "2026-12-01T11:40:30-05:00",
+          "who": "agent",
+          "by": "Jordan",
+          "channel": "facebook",
+          "automatic": true,
+          "body": "Sorry to hear that, Dana. We can help. What's the ZIP code for the house?"
+        },
+        {
+          "at": "2026-12-01T11:44:00-05:00",
+          "who": "them",
+          "by": "Dana R.",
+          "channel": "facebook",
+          "body": "Is this a bot?"
+        },
+        {
+          "at": "2026-12-01T11:44:20-05:00",
+          "who": "agent",
+          "by": "Jordan",
+          "channel": "facebook",
+          "automatic": true,
+          "body": "I'm Jordan, the page admin's assistant for Smith Roofing. my job is to grab your info and pass it to our estimator."
+        },
+        {
+          "at": "2026-12-01T11:47:00-05:00",
+          "who": "them",
+          "by": "Dana R.",
+          "channel": "facebook",
+          "body": "Ok. 90034. My cell is (555) 010-0123."
+        },
+        {
+          "at": "2026-12-01T11:52:00-05:00",
+          "who": "them",
+          "by": "Dana R.",
+          "channel": "facebook",
+          "body": "Can someone come Thursday? I work from home that day."
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "name": "Priya N.",
+      "phone": "(555) 010-0156",
+      "town": "Oak Hill",
+      "source": "Referral",
+      "asked_for": "Roof replacement, architectural shingles, charcoal.",
+      "stage": "won",
+      "quote": "$18,900",
+      "assigned": "Chris",
+      "next_step": "Tell her where the dumpster goes on Monday.",
+      "next_step_due": "today",
+      "agent_on": false,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-11-27T08:15:00-05:00",
+          "who": "team",
+          "by": "Pat",
+          "channel": "jobsoftware",
+          "automatic": true,
+          "body": "Your job is on the schedule: Mon 7 Dec, crew arrives 7:30 AM."
+        },
+        {
+          "at": "2026-12-01T12:30:00-05:00",
+          "who": "team",
+          "by": "Chris",
+          "channel": "jobsoftware",
+          "body": "Materials delivered to the driveway. Tarps go down Monday first thing."
+        },
+        {
+          "at": "2026-12-01T14:20:00-05:00",
+          "who": "them",
+          "by": "Priya N.",
+          "channel": "text",
+          "body": "Saw the shingles arrive, thank you! Where will the dumpster go? We need to get one car out every morning."
+        }
+      ]
+    },
+    {
+      "id": "ex-5",
+      "name": "Marcus T.",
+      "phone": "(555) 010-0168",
+      "town": "Lakeview",
+      "source": "Website form",
+      "asked_for": "Missing shingles on the back slope after the wind.",
+      "stage": "new",
+      "assigned": "Sam",
+      "next_step": "Call him this afternoon. He said afternoons work.",
+      "next_step_due": "today",
+      "agent_on": true,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-11-30T21:14:00-05:00",
+          "who": "agent",
+          "by": "Booking agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hey Marcus, it's Sam with Smith Roofing. Got your request about the free inspection. I'll call you first thing tomorrow, after 8 AM, from (555) 010-0100 so it's not a random number. If there's a better time, just text it to me here."
+        },
+        {
+          "at": "2026-12-01T08:20:00-05:00",
+          "who": "team",
+          "by": "Sam",
+          "channel": "call",
+          "body": "Called. No answer."
+        },
+        {
+          "at": "2026-12-01T08:25:00-05:00",
+          "who": "agent",
+          "by": "Booking agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Just tried you! Easiest way to lock your free inspection: smithroofing.example/book"
+        },
+        {
+          "at": "2026-12-01T13:55:00-05:00",
+          "who": "them",
+          "by": "Marcus T.",
+          "channel": "text",
+          "body": "Sorry, was at work. Afternoons are better, any time after 2."
+        }
+      ]
+    },
+    {
+      "id": "ex-6",
+      "name": "Carla J.",
+      "phone": "(555) 010-0189",
+      "town": "Hillcrest",
+      "source": "Instagram",
+      "asked_for": "Insurance claim for hail damage. Wants to talk to a person.",
+      "stage": "new",
+      "assigned": "Pat",
+      "next_step": "Pat calls her about the insurance claim.",
+      "next_step_due": "today",
+      "agent_on": false,
+      "handed_to": "Pat",
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-12-01T09:02:00-05:00",
+          "who": "them",
+          "by": "Carla J.",
+          "channel": "facebook",
+          "body": "We had hail last week and our adjuster is coming Friday. Can I talk to a real person about this?"
+        },
+        {
+          "at": "2026-12-01T09:02:30-05:00",
+          "who": "agent",
+          "by": "Jordan",
+          "channel": "facebook",
+          "automatic": true,
+          "body": "Of course. I'm passing you to our team now. What's the best number to reach you?"
+        },
+        {
+          "at": "2026-12-01T09:05:00-05:00",
+          "who": "them",
+          "by": "Carla J.",
+          "channel": "facebook",
+          "body": "(555) 010-0189, thanks."
+        },
+        {
+          "at": "2026-12-01T09:30:00-05:00",
+          "who": "team",
+          "by": "Pat",
+          "channel": "text",
+          "body": "Hi Carla, Pat from Smith Roofing. Got your note about the hail. I'll call you before noon."
+        }
+      ]
+    },
+    {
+      "id": "ex-7",
+      "name": "Ray K.",
+      "phone": "(555) 010-0132",
+      "town": "Brookside",
+      "source": "Google",
+      "asked_for": "Flat roof over the back porch, ponding water.",
+      "stage": "quoted",
+      "quote": "$6,450",
+      "assigned": "Sam",
+      "next_step": "Nothing today. The follow-up agent texts him again Friday.",
+      "next_step_due": "Fri 4 Dec",
+      "agent_on": true,
+      "handed_to": null,
+      "done_at": null,
+      "messages": [
+        {
+          "at": "2026-11-20T15:00:00-05:00",
+          "who": "team",
+          "by": "Sam",
+          "channel": "jobsoftware",
+          "automatic": true,
+          "body": "Quote sent: flat roof over back porch, $6,450."
+        },
+        {
+          "at": "2026-11-23T10:00:00-05:00",
+          "who": "agent",
+          "by": "Follow-up agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Ray, Sam from Smith Roofing. Did the porch roof quote make sense? Happy to answer anything."
+        },
+        {
+          "at": "2026-11-23T18:40:00-05:00",
+          "who": "them",
+          "by": "Ray K.",
+          "channel": "text",
+          "body": "Still deciding, talking to my wife this week."
+        },
+        {
+          "at": "2026-11-23T18:45:00-05:00",
+          "who": "team",
+          "by": "Sam",
+          "channel": "text",
+          "body": "No rush, Ray. Here if you two have questions."
+        },
+        {
+          "at": "2026-11-30T10:00:00-05:00",
+          "who": "agent",
+          "by": "Follow-up agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Ray, here are two flat roofs we finished nearby last month, so you can see the finish. Any questions?"
+        }
+      ]
+    },
+    {
+      "id": "ex-8",
+      "name": "Greg H.",
+      "phone": "(555) 010-0114",
+      "town": "Pine Ridge",
+      "source": "Facebook ad",
+      "asked_for": "Inspection before he lists the house for sale.",
+      "stage": "booked",
+      "visit": "Wed 2 Dec, 1:00 PM",
+      "assigned": "Sam",
+      "next_step": "Visit tomorrow at 1:00 PM.",
+      "next_step_due": "Wed 2 Dec",
+      "agent_on": true,
+      "handed_to": null,
+      "done_at": "2026-12-01T10:15:00-05:00",
+      "messages": [
+        {
+          "at": "2026-12-01T09:00:00-05:00",
+          "who": "agent",
+          "by": "Follow-up agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Greg, a reminder: Sam from Smith Roofing comes by tomorrow, Wed 2 Dec at 1:00 PM. Reply here if you need a new time."
+        },
+        {
+          "at": "2026-12-01T10:12:00-05:00",
+          "who": "them",
+          "by": "Greg H.",
+          "channel": "text",
+          "body": "See you then."
+        }
+      ]
+    },
+    {
+      "id": "ex-9",
+      "name": "Tom B.",
+      "phone": "(555) 010-0195",
+      "town": "Fairview",
+      "source": "Referral",
+      "asked_for": "Ridge vent and two skylights replaced.",
+      "stage": "finished",
+      "quote": "$5,300",
+      "assigned": "Pat",
+      "next_step": "None. Job finished and review asked.",
+      "next_step_due": "",
+      "agent_on": false,
+      "handed_to": null,
+      "done_at": "2026-11-27T12:00:00-05:00",
+      "messages": [
+        {
+          "at": "2026-11-25T16:00:00-05:00",
+          "who": "team",
+          "by": "Chris",
+          "channel": "jobsoftware",
+          "body": "Job finished. Skylights in, ridge vent done, site cleaned."
+        },
+        {
+          "at": "2026-11-26T10:00:00-05:00",
+          "who": "agent",
+          "by": "Reviews agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Tom, it's Pat with Smith Roofing. Thanks again for having us out. How did the crew do on your skylights yesterday?"
+        },
+        {
+          "at": "2026-11-26T10:30:00-05:00",
+          "who": "them",
+          "by": "Tom B.",
+          "channel": "text",
+          "body": "Crew was great, the kitchen is so much brighter now."
+        },
+        {
+          "at": "2026-11-26T10:31:00-05:00",
+          "who": "agent",
+          "by": "Reviews agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Glad everything landed the way it should. Would you mind sharing an honest review and adding a photo if you're comfortable? It helps nearby homeowners understand what the work actually looks like: smithroofing.example/review"
+        }
+      ]
+    }
+  ],
+  "business_phone": "(555) 010-0100"
+}
