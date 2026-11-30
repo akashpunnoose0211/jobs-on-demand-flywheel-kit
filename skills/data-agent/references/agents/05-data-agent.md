@@ -1,13 +1,13 @@
 # The Data Agent
 **The Jobs-On-Demand Flywheel Kit · piece 8 of 14 · Data · agent 5 of 5 · installed on day 2**
 
-> The Data Agent keeps your records: where every lead, visit and dollar came from. It gives you a weekly scoreboard and alerts you when important numbers start dropping. It goes in first, on day 2, so every agent after it is counted from its first day.
+> The Data Agent keeps your records: where every lead, visit and dollar came from. It gives you a weekly scoreboard and alerts you when important numbers start dropping. It goes in on day 2, so every agent after it is counted from its first day.
 
 ## What this agent does
-- Copies every lead, booking, quote, signed job and payment into your records, every 15 minutes. Your records are your own database, kept in Supabase.
-- Records each lead's first source, never overwritten, so every visit, signed job and dollar counts back to the source and the exact ad that brought it in.
-- Gives you a weekly scoreboard: your numbers screen. It shows every step from ad spend and clicks to cash collected, week by week, against your targets. A second tab graphs each source.
-- Alerts [NUMBERS ALERT LIST] when a watched number gets worse two weeks in a row, or drops below the floor you set.
+- Copies every lead, booking, quote, signed job and payment into your records (your own Supabase database) every 15 minutes.
+- Records each lead's first source, never overwritten, so every visit, signed job and dollar counts back to the source and the exact ad.
+- Keeps your weekly scoreboard: your numbers screen, from ad spend and clicks to cash collected, week by week, against your targets, with a graphs tab.
+- Alerts [NUMBERS ALERT LIST] when a watched number gets worse two weeks in a row, or drops past the floor you set.
 - Sends you the Monday numbers and drafts a Friday review that calls each ad keep, fix, rotate or pause. You decide.
 - Hands the Ads Agent (agent 4) the rows for each ad, which it uses to move ad spend.
 - Logs every decision and every failure, so the same mistake is not paid for twice.
@@ -15,36 +15,35 @@
 It never messages customers. It never changes a live ad, a budget, or anything a person recorded.
 
 ## Your setup quiz
-Answer these in a few words each, and paste the answers to your AI. It sets up the rest of this agent around them, and saves them in Your Business Numbers Sheet (`MY-NUMBERS.md`).
+Answer in a few words each and paste the answers to your AI. It saves them in Your Business Numbers Sheet (`MY-NUMBERS.md`).
 
-1. **What do you run your jobs in?** (Jobber, ServiceTitan, DripJobs, GoHighLevel only, or other.) Your answer from day 1 (`setup/LINK-YOUR-JOB-SOFTWARE.md`) is enough. If your job software already shows quotes, signed jobs or payments in its own reports, the AI still copies them into your records, but it never asks your team to type them twice.
-2. **Where do you run ads today?** (Facebook, Google search ads, Google pay per lead ads, nowhere.) The AI pulls spend and clicks from each one.
-3. **Where else do jobs come from?** (Google listing, referrals, past customers, mailers, yard signs.) Keep only what you use. These become your first-source list.
-4. **Who records what happened at each visit?** Usually your sales rep ([REP NAME]). Held, no-show, cancelled or moved, the same day.
+1. **What do you run your jobs in?** (Jobber, ServiceTitan, DripJobs, GoHighLevel only, or other.) Your day 1 answer is enough. Your team never types a number twice.
+2. **Where do you run ads today?** (Facebook, Google search ads, Google pay per lead ads, nowhere.)
+3. **Where else do jobs come from?** (Google listing, referrals, past customers, mailers, yard signs.) These become your first-source list.
+4. **Who records what happened at each visit?** Usually your sales rep ([REP NAME]): held, no-show, cancelled or moved, the same day.
 5. **Who types the signed amount if your job software can't send it?** ([SALES OWNER].)
-6. **Your weekly targets for one full week:** leads, booked appointments, signed jobs, cash collected and ad spend. Guesses are fine. Mark them `(guess)`.
-7. **Which numbers should alert you, and at what floor?** Start with three: booked appointments, cost per booked appointment, and signed jobs with a named source. Who gets the alert ([NUMBERS ALERT LIST]), and when may alerts go out ([ALERT HOURS])?
+6. **Your weekly targets:** leads, booked appointments, signed jobs, cash collected and ad spend. Guesses are fine; mark them `(guess)`.
+7. **Which numbers should alert you, and at what floor?** Start with three: booked appointments, cost per booked appointment, and signed jobs with a named source. Who gets the alert ([NUMBERS ALERT LIST]), and when ([ALERT HOURS])?
 8. **When do you want the Monday numbers and the Friday review?** ([REVIEW TIME] for Friday.)
 
 ## What you need before you start
-- **Your records**, set up on day 1 (`setup/SETUP-SUPABASE.md`). The free Supabase plan is enough to start.
-- **Your job software linked both ways** (`setup/LINK-YOUR-JOB-SOFTWARE.md`, day 1). Quote sent, won, finished and paid come back into GoHighLevel as tags and fields. This agent copies them into your records.
-- **GoHighLevel**, on the $97 plan from day 1, with the key your AI already has.
-- **Your ad accounts:** Facebook, and Google Ads if you run it. You give your AI a read-only way in when it asks.
+- **Your records** and **your job software linked both ways**, both from day 1 (`setup/SETUP-SUPABASE.md`, `setup/LINK-YOUR-JOB-SOFTWARE.md`). The free Supabase plan is enough.
+- **GoHighLevel** on the $97 plan, with the key your AI already has.
+- **Your ad accounts** (Facebook, and Google Ads if you run it), with a read-only way in for your AI.
 - **Your AI (ChatGPT or Claude)**, and a password manager for every key.
-- **If you want them: extra tracking phone numbers.** Each one rings your normal office line and records which ad, mailer or sign the caller saw. GoHighLevel sells these. Without them, the person who answers asks how the caller heard of you.
+- **Optional: tracking phone numbers.** Each rings your office line and records which ad, mailer or sign the caller saw. GoHighLevel sells them. Without them, whoever answers asks how the caller heard of you.
 - From Your Business Numbers Sheet: [BUSINESS NAME], [TIME ZONE], [AVERAGE SOLD JOB], [COST PER APPOINTMENT LINE], [ALERT CHANNEL], [NUMBERS ALERT LIST], [ALERT HOURS], your floors, your weekly targets, [OUTCOME CHECK TIME] and [REVIEW TIME].
 
-Some rows on your numbers screen stay empty until the agent that fills them goes live on days 3 to 7. That is expected. The screen fills in as each agent switches on.
+Some rows on your numbers screen stay empty until the agent that fills them goes live on days 3 to 7. That is expected.
 
 ## How to install it
-This is day 2 of The 7-Day Installation Guide, right after day 1 (software, your records, and your job software link). Type **"install my data agent"**, or use the paste prompt at the end of `INSTALL-GUIDE.md`. Answer the setup quiz first. Plan on about 4 hours with your AI, then 20 minutes every Friday.
+Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"install my data agent"** (or use the paste prompt at the end of `INSTALL-GUIDE.md`). About 4 hours with your AI, then 20 minutes every Friday.
 
 ## Step by step
 
 **Part 1: what every lead carries**
 
-1. `You + AI` **Give every source its own trackable path.** AI adds one permanent "First Source" field in GoHighLevel, with a fixed list to pick from. Start from your quiz answer 3: Facebook ads, Instagram, Google search ads, Google pay per lead ads, Google Business listing, Google free search, Referral, Returning customer, Mailer, Yard sign. Keep only what you use. Whoever answers a new call asks how they heard of you and picks from the list. If you use tracking numbers, buy one each for the sources that matter. AI makes one QR code or short link for each print piece. The Reviews Agent's source tags (agent 3) count as first sources too.
+1. `You + AI` **Give every source its own trackable path.** AI adds one permanent "First Source" field in GoHighLevel with a fixed list, from your quiz answer 3: Facebook ads, Instagram, Google search ads, Google pay per lead ads, Google Business listing, Google free search, Referral, Returning customer, Mailer, Yard sign. Keep only what you use. Whoever answers a new call asks how they heard of you and picks from the list. If you use tracking numbers, buy one per source that matters. AI makes a QR code or short link for each print piece. The Reviews Agent's source tags (agent 3) count as first sources too.
    Done when: the field exists with your list, and a second contact from a new source does not change it.
 
 2. `You + AI` **Make every lead traceable to one ad.** AI drafts plain names for everything you run. You approve before any live ad is renamed.
@@ -52,10 +51,10 @@ This is day 2 of The 7-Day Installation Guide, right after day 1 (software, your
    - Ad set: `[MARKET] - [AUDIENCE] - [BUDGET] - [VERSION]`
    - Ad: `[PROBLEM] - [AD TYPE] - [VERSION]`
 
-   [MARKET] is the area the ad runs in, in one or two words (for example: "North Dallas"). No "Copy of Copy of" stays live. Each new contact gets stamped with the source, the campaign and the exact ad, using short labels at the end of each ad link. An ad that opens a Messenger chat has no link: the source comes from the ad details GoHighLevel saves with the conversation. An instant form passes the ad name with the form.
+   [MARKET] is the area in one or two words (for example: "North Dallas"). No "Copy of Copy of" stays live. Each new contact is stamped with the source, campaign and exact ad, from short labels on each ad link. A Messenger ad has no link: the source comes from the ad details GoHighLevel saves with the chat. An instant form passes the ad name with the form.
    Done when: a test lead from each live ad shows the source, the campaign and the exact ad on its contact.
 
-3. `You + AI` **Give every lead a record from first source to dollars.** AI makes these fields on each contact today, so each agent finds them ready on its day. The quote, signed and paid fields may already exist from your day 1 link; the AI reuses them and never makes a second copy.
+3. `You + AI` **Give every lead a record from first source to dollars.** AI makes these fields today, so each agent finds them ready. Fields already made by your day 1 link are reused, never copied.
 
    | Field | Filled by | When |
    |---|---|---|
@@ -73,31 +72,31 @@ This is day 2 of The 7-Day Installation Guide, right after day 1 (software, your
 
    Done when: every field exists on your test contact, each has a named filler, and a test booking fills Visit Date.
 
-4. `AI` **Build the missing-outcome alert.** One GoHighLevel workflow. At [OUTCOME CHECK TIME] each day, for every visit today with Visit Outcome empty, it sends the "No-outcome alert" to the rep on that visit. No Outcome Yet counts the visits still empty. If your alerts can't reach a phone, it makes a task for the rep, checked daily by a named person.
-   Done when: your test contact, booked for today with no outcome, gets the alert on your own phone at the check time (for the test, set the time a few minutes ahead). A test contact whose outcome is filled first gets none.
+4. `AI` **Build the missing-outcome alert.** One GoHighLevel workflow: at [OUTCOME CHECK TIME] each day, every visit today with Visit Outcome empty sends the "No-outcome alert" to the rep on that visit. No Outcome Yet counts them. If alerts can't reach a phone, it makes a task for the rep, checked daily by a named person.
+   Done when: your test contact, booked for today with no outcome, gets the alert on your own phone at the check time (set it a few minutes ahead for the test). A test contact whose outcome is filled first gets none.
 
 **Part 2: your records**
 
-5. `You + AI` **Fill your records.** In your Supabase project, AI creates these tables and explains each in plain words. Every kit starts from the same layout, so every agent and the numbers screen read the same names.
-   - `contacts`: one row per person who ever reached you, with every field from step 3 (first_source, campaign, ad, phone, email, created_at, first_reply_at, preferred_contact, qualified_at, visit_outcome, quote_sent_at, quote_amount, signed_at, signed_amount, job_completed_at, paid_at, paid_amount).
+5. `You + AI` **Fill your records.** AI creates these tables in your Supabase project, the same layout in every kit, so every agent and the numbers screen read the same names.
+   - `contacts`: one row per person who ever reached you, with every step 3 field (first_source, campaign, ad, phone, email, created_at, first_reply_at, preferred_contact, qualified_at, visit_outcome, quote_sent_at, quote_amount, signed_at, signed_amount, job_completed_at, paid_at, paid_amount).
    - `bookings`: one row per appointment (contact_id, booked_at, visit_date, visit_outcome).
    - `jobs`: one row per quote (contact_id, quote_sent_at, quote_amount, signed_at, signed_amount, job_completed_at).
-   - `payments`: one row per payment (contact_id, paid_at, amount). A new row each time Paid At changes, so two payments on one job count twice, never once.
+   - `payments`: one row per payment (contact_id, paid_at, amount). A new row each time Paid At changes, so two payments on one job count twice.
    - `conversations`: what was said, for the Failure Log.
    - `ad_results`: one row per ad per day (day, source, campaign, ad, spend, clicks).
    - `decision_log`, `failure_log`, `alert_log`: the three logs (steps 8, 11 and 12).
 
-   Then AI builds a timed job (Supabase has one built in) that runs every 15 minutes. It fetches only contacts changed in GoHighLevel since the last good run, with every step 3 field, and updates the same row each time, so there is never a duplicate.
-   - If your job software can only send a weekly export (`setup/LINK-YOUR-JOB-SOFTWARE.md`, Part 4), the AI reads that file every Friday before the review and fills the same columns.
-   Done when: you change your test contact's Visit Outcome, wait one 15-minute cycle, and see its row update in your records. A test payment shows as one row in `payments` with the right amount.
+   Then AI builds a timed job (built into Supabase) every 15 minutes. It fetches only contacts changed in GoHighLevel since the last good run, with every step 3 field, and updates the same row, so there is never a duplicate.
+   - If your job software only sends a weekly export (`setup/LINK-YOUR-JOB-SOFTWARE.md`, Part 4), the AI reads it every Friday before the review and fills the same columns.
+   Done when: you change your test contact's Visit Outcome and its row updates within one 15-minute cycle. A test payment shows as one row in `payments` with the right amount.
 
-6. `AI` **Connect your ad accounts.** A second job runs daily at 6 AM. It pulls yesterday's spend and clicks for each ad, from Facebook and from Google Ads if you run it, into `ad_results`. The `source` column uses the same words as your First Source list (for example "Facebook ads").
-   - If your Facebook key has an end date, the AI saves the date and sends you the "Key alert" 7 days before it runs out, so the numbers never go quiet. Once the Ads Agent is in (day 7), its "Facebook key running out" alert does this job, and the "Key alert" is switched off, so you get one warning, not two.
+6. `AI` **Connect your ad accounts.** A second job runs daily at 6 AM and pulls yesterday's spend and clicks per ad, from Facebook and Google Ads, into `ad_results`. The `source` column uses your First Source words (for example "Facebook ads").
+   - If your Facebook key has an end date, the AI sends you the "Key alert" 7 days before. Once the Ads Agent is in (day 7), its own "Facebook key running out" alert replaces this one, so you get one warning, not two.
    Done when: yesterday's spend in your records matches each ad account to the cent. If not, the date range or time zone is off.
 
 **Part 3: your numbers screen**
 
-7. `You + AI` **Set up your numbers screen.** See "Set up your numbers screen" below. It is the weekly scoreboard: one grid, week by week, from ad spend and clicks to cash collected, plus a graphs tab.
+7. `You + AI` **Set up your numbers screen.** See "Set up your numbers screen" below. It is your weekly scoreboard.
    Done when: the screen opens with your own numbers, the example banner is gone, and its numbers match your records for last week.
 
 **Part 4: the weekly rhythm**
@@ -105,46 +104,46 @@ This is day 2 of The 7-Day Installation Guide, right after day 1 (software, your
 8. `You + AI` **Set the trend alerts.** You write a floor in Your Business Numbers Sheet for each number you want watched. AI copies the watch list into your records: each number, which way is worse, its floor and a named person.
    Done when: on three made-up weeks, a number that got worse twice gives the two-week alert, a number past its floor gives the floor alert, steady numbers give none, and each alert is in `alert_log`.
 
-9. `AI` **Send the trend alerts by themselves.** A third job runs every Friday before [REVIEW TIME], inside [ALERT HOURS]. It reads last week's row from the same saved view the numbers screen uses (`numbers.screen_weekly`), checks the trend rule, sends each alert to [NUMBERS ALERT LIST] through [ALERT CHANNEL], and saves it in `alert_log`. If your alert tool can't send by itself, the alerts go at the top of the Friday draft instead.
+9. `AI` **Send the trend alerts by themselves.** A third job runs every Friday before [REVIEW TIME], inside [ALERT HOURS]. It reads last week from the view the numbers screen uses (`numbers.screen_weekly`), checks the trend rule, sends each alert to [NUMBERS ALERT LIST] through [ALERT CHANNEL], and saves it in `alert_log`. If your alert tool can't send by itself, the alerts go at the top of the Friday draft.
    Done when: a made-up week that breaks the rule sends the alert to your phone with nobody typing, and it shows in `alert_log`.
 
-10. `You + AI` **Run the Friday review.** Every Friday at [REVIEW TIME], 20 minutes. AI reads last week from your records, checks the alerts, then drafts a call for each live ad. You decide. Every call goes in `decision_log`. Spend comes from each ad account's billing page; if the billing total and the ad report differ, the AI lists the gap. The Ads Agent reads each ad's Spend, Booked and Cost per booked appointment from the same view.
+10. `You + AI` **Run the Friday review.** Every Friday at [REVIEW TIME], 20 minutes. AI reads last week, checks the alerts, and drafts a call for each live ad. You decide; every call goes in `decision_log`. Spend comes from each ad account's billing page; if billing and the ad report differ, the AI lists the gap. The Ads Agent reads each ad's Spend, Booked and Cost per booked appointment from the same view.
     Done when: a made-up week with three ads gives a draft with a keep, fix, rotate, pause or "not tested yet" call on each, with a one-sentence reason, logged in `decision_log`.
 
 11. `AI` **Start the Decision Log.** Columns: date, ad or change, call, reason, who decided.
     Done when: the table exists and the step 10 test call is in it.
 
-12. `AI` **Start the Failure Log.** This is the kit's one failure log; no other agent keeps its own. Columns: date, lead, who took over, lead source, what the agent did, what the customer said, what was missing or wrong, what a person did, was the lead saved, fix needed. Every takeover from the Booking Agent or the Follow-Up Agent gets a row.
+12. `AI` **Start the Failure Log.** The kit's one failure log; no other agent keeps its own. Columns: date, lead, who took over, lead source, what the agent did, what the customer said, what was missing or wrong, what a person did, was the lead saved, fix needed. Every takeover from the Booking Agent or the Sales Agent gets a row.
     Done when: the table exists and a test takeover has a row that names the exact failure.
 
-13. `You` **Set the safety rules.** Each team member gets their own logins; nobody shares a password; every key lives in the password manager. Supabase's free plan has no automatic backups, so your AI sets up a scheduled weekly export from day one. Name one person who owns this agent.
+13. `You` **Set the safety rules.** Everyone gets their own logins; nobody shares a password; every key lives in the password manager. Supabase's free plan has no automatic backups, so your AI schedules a weekly export from day one. Name one person who owns this agent.
     Done when: the weekly backup shows as scheduled, no shared passwords exist, and one owner is named in writing.
 
-**Checks for your first month.** These need real weeks, so they do not hold up your install. Your AI puts them on your Friday list and ticks them off as they pass:
+**Checks for your first month.** These need real weeks, so they don't hold up your install. Your AI puts them on your Friday list:
 - Two real Fridays in a row with every live ad called and logged.
 - Pick any job sold after tracking went live, and name the exact ad behind it in under 60 seconds.
 - After four Fridays, the AI drafts Friday's calls from the last four reviews, and you only judge the close calls.
 
 ## Set up your numbers screen
-Your numbers screen is the `numbers-screen/` folder in your kit. It is one page with two tabs:
-- **Week by week:** one column per week, newest first. Rows run from ad spend and clicks, through leads, qualified, booked, showed, quoted and signed, to cash collected, with the rate between each step. It has a target column (one full week) and a this-year total. Green means at or better than your target, red means worse. Buttons at the top show one source at a time.
+Your numbers screen is the `numbers-screen/` folder in your kit: one page, two tabs.
+- **Week by week:** one column per week, newest first. Rows run from ad spend and clicks, through leads, qualified, booked, showed, quoted and signed, to cash collected, with the rate between each step. A target column (one full week) and a this-year total. Green is at or better than target, red is worse. Buttons at the top show one source at a time.
 - **Graphs:** spend, leads, appointments booked, jobs signed, revenue signed, and revenue back for every $1, one line per source.
 
-It opens straight away with made-up numbers marked "EXAMPLE NUMBERS". Open `numbers-screen/index.html` in your browser to see it. Then your AI points it at your records:
+Open `numbers-screen/index.html` to see it with made-up numbers marked "EXAMPLE NUMBERS". Then your AI points it at your records:
 
-1. `AI` **Run `numbers-screen/records.sql` in your records.** In Supabase, open the SQL editor, paste the file and run it. It makes a private `numbers` area with saved views, three small settings tables, and one question the screen asks: `numbers_screen()`. That question hands back weekly totals only: no names, no phone numbers, no messages. If your tables use other names than step 5, the AI changes only the block marked "THE ONLY PART YOUR AI MAY NEED TO CHANGE".
+1. `AI` **Run `numbers-screen/records.sql` in your records** (Supabase SQL editor: paste and run). It makes a private `numbers` area with saved views, three small settings tables, and one question the screen asks: `numbers_screen()`, which hands back weekly totals only (no names, phone numbers or messages). If your tables use other names than step 5, the AI changes only the block marked "THE ONLY PART YOUR AI MAY NEED TO CHANGE".
    Done when: `select public.numbers_screen();` returns your weeks.
-2. `AI` **Fill the settings.** In `numbers.screen_settings`: [BUSINESS NAME] and [TIME ZONE]. In `numbers.screen_sources`: one row per First Source, grouped the way you want to see them, with `paid` ticked for sources that have ad spend. In `numbers.screen_targets`: your weekly targets from the quiz, plus `cost_per_booked` = [COST PER APPOINTMENT LINE] and `average_job` = [AVERAGE SOLD JOB].
+2. `AI` **Fill the settings.** `numbers.screen_settings`: [BUSINESS NAME] and [TIME ZONE]. `numbers.screen_sources`: one row per First Source, grouped the way you want, with `paid` ticked for sources with ad spend. `numbers.screen_targets`: your weekly targets, plus `cost_per_booked` = [COST PER APPOINTMENT LINE] and `average_job` = [AVERAGE SOLD JOB].
    Done when: the AI's check in records.sql lists no First Source without a group.
-3. `You + AI` **Point the page at your records.** In `numbers-screen/index.html`, the block marked "WHERE THE NUMBERS COME FROM" is the only part to change. Set `use` to `"records"`, `recordsAddress` to your project address, and `recordsReadKey` to your publishable key (the read-only one). Never put the secret key in the page.
+3. `You + AI` **Point the page at your records.** In `numbers-screen/index.html`, change only the block marked "WHERE THE NUMBERS COME FROM": `use` to `"records"`, `recordsAddress` to your project address, `recordsReadKey` to your publishable (read-only) key. Never put the secret key in the page.
    Done when: the page opens with your business name, and the "EXAMPLE NUMBERS" banner is gone.
-4. `You` **Check it against your records.** Pick last week. Leads, booked, signed and cash collected on the screen match what your AI reads from your records, and ad spend matches each ad account.
+4. `You` **Check it against your records.** For last week, leads, booked, signed and cash collected match what your AI reads from your records, and ad spend matches each ad account.
    Done when: all five match. If one doesn't, a person fixes it before anyone acts on the screen.
-5. `You` **Keep it where your team can open it.** Bookmark the page on your computer, or ask your AI to host it behind a login your team uses. Don't post the page's address anywhere public.
+5. `You` **Keep it where your team can open it.** Bookmark it, or have your AI host it behind a login your team uses. Never post its address anywhere public.
    Done when: you and your numbers owner can each open it.
 
 ## The agent's instructions
-Save these as the standing instructions for the AI you use every Monday and Friday (for example, a saved project or a custom assistant). That assistant is the Data Agent.
+Save these as the standing instructions for the AI you use every Monday and Friday (a saved project or a custom assistant). That assistant is the Data Agent.
 
 ```
 You are the Data Agent for [BUSINESS NAME], a [TRADE] business in [SERVICE AREA].
@@ -273,7 +272,7 @@ Never solve a booking problem with more ads.
 
 FAILURES
 Log each failure with the exact thing that went wrong. Every takeover
-from the Booking or Follow-Up Agent also gets a row. One failure:
+from the Booking or Sales Agent also gets a row. One failure:
 a person rescues it and moves on. Three alike: tell [OWNER NAME] it needs
 a root cause this week.
 ```
@@ -281,7 +280,7 @@ a root cause this week.
 ## Every message it sends
 Nothing goes to customers. If [ALERT CHANNEL] is a text, alerts use the business texting line the other agents set up. Your AI writes the Monday and Friday messages from your records.
 
-**1. Monday numbers.** Every Monday morning, to [OWNER NAME]. Last week's full numbers, and the alerts already sent on Friday.
+**1. Monday numbers.** Every Monday morning, to [OWNER NAME]: last week's full numbers, and the alerts sent on Friday.
 
 ```
 Monday numbers, week of [DATE]. The week before in brackets.
@@ -319,7 +318,7 @@ This needs a root cause this week.
 ```
 
 ### Alerts to your team
-Each is a team alert; your AI may adjust the wording. Each goes through [ALERT CHANNEL], inside [ALERT HOURS]. One outside those hours waits and goes out first thing.
+Team alerts; your AI may adjust the wording. Each goes through [ALERT CHANNEL], inside [ALERT HOURS]. One outside those hours waits and goes out first thing.
 
 **4. "Two-week alert": a number got worse two weeks in a row.** To [NUMBERS ALERT LIST].
 
@@ -383,12 +382,12 @@ Use only made-up test leads on your own test contact (or copies), each with a di
 Delete the made-up weeks from your records when the tests pass.
 
 ## When a person takes over
-- **Every Friday call.** The agent drafts. [OWNER NAME] decides on fixes and new ads. The agent never changes a live ad or budget; pausing ads and moving spend is the Ads Agent's job, by its own rules.
-- **What happened at a visit.** Only the rep records it. The agent reminds, and never fills it in.
+- **Every Friday call.** The agent drafts; [OWNER NAME] decides. Pausing ads and moving spend is the Ads Agent's job, by its own rules.
+- **What happened at a visit.** Only the rep records it. The agent reminds, never fills it in.
 - **The signed amount and payments.** They come from your job software. If one differs from the invoice, a person decides which is right.
 - **A numbers alert.** The person on [NUMBERS ALERT LIST] checks the data first, then picks the fix. Never blame a person over a number nobody has checked.
 - **The watch list, the floors, the targets and the two-week rule.** Only [OWNER NAME] changes them.
-- **A number does not match.** If ad spend is off by even a cent, stop. A person fixes it before anything is built on top. Tell [APPROVER NAME] too, so the Ads Agent does not move money on a wrong row.
+- **A number does not match.** If ad spend is off by even a cent, stop until a person fixes it. Tell [APPROVER NAME] too, so the Ads Agent does not move money on a wrong row.
 - **A sold job cannot be traced in 60 seconds.** A person fixes the tracking before any budget moves.
 - **Three similar failures.** A person finds the root cause that week.
 - **A timed job, an alert or a backup did not run.** The named owner checks the three timed jobs, the missing-outcome alert and the backup every week.

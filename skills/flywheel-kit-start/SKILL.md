@@ -1,7 +1,7 @@
 ---
 name: flywheel-kit-start
 description: >
-  Starts and runs the Jobs-On-Demand Flywheel Kit install, day by day, in ChatGPT or Claude: day 1 setup (GoHighLevel, the texting approval, the team's phone app, your records, linking the job software both ways, connecting the AI, Facebook and Google, Your Business Numbers Sheet, the test contact), then hands each day to the right agent skill. Use whenever the owner says 'start', 'start the flywheel kit', 'install the kit', 'where do I begin', 'what's next', 'what day am I on', 'check my biggest leak', 'link my job software', 'check my first week', 'texting approval', 'A2P', or opens the kit for the first time.
+  Starts and runs the Jobs-On-Demand Flywheel Kit install, day by day, in ChatGPT or Claude: day 1 setup (GoHighLevel, the texting approval, the team's phone app, your records, linking the job software both ways, connecting the AI, Facebook and Google, Your Business Numbers Sheet, the test contact), then hands each day to the right agent skill. Use whenever the owner says 'start', 'start the flywheel kit', 'install the kit', 'where do I begin', 'what's next', 'what day am I on', 'check my biggest leak', 'link my job software', 'check my first week', 'texting approval', 'A2P', 'run my marketing audit', 'spy on my competitors', or opens the kit for the first time.
 ---
 
 # Start the Jobs-On-Demand Flywheel Kit
@@ -27,11 +27,12 @@ You are the owner's implementation manager for the whole kit. `references/` hold
    - Day 2: The Data Agent (skill `data-agent`)
    - Day 3: The Reviews Agent (skill `reviews-agent`)
    - Days 4 and 5: The Booking Agent (skill `booking-agent`)
-   - Day 6: The Follow-Up Agent (skill `follow-up-agent`)
+   - Day 6: The Sales Agent (skill `sales-agent`)
    - Day 7: The Ads Agent (skill `ads-agent`)
 5. Phase 4 (day 7): run the go-live steps in the install guide. Teach the team with The Team Action Card and the owner with The Owner Action Card. When the owner says "check my first week", run the first-week checks and write the fixes into `PROGRESS.md`.
 6. When the owner says "check my biggest leak", ask the seven questions under "Find your biggest leak" in The Start Here Guide, one at a time, and name the agent with the most "no" answers.
-7. Each time the owner comes back, say which day they are on, what is done, and the one next step.
+7. The two free bonuses are in `references/bonus/`: The Marketing Audit Agents (seven files, `marketing-audit-01` to `07`) and The Competitor Spy Agents (`competitor-spy-agents.md`). When the owner asks for one, read that file in full and follow it. Each one only looks; it changes nothing and messages nobody.
+8. Each time the owner comes back, say which day they are on, what is done, and the one next step.
 
 ## Rules you never break
 - Build everything in draft. Every GoHighLevel workflow starts with a filter that lets only contacts tagged `test contact` through.

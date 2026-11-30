@@ -10,14 +10,14 @@ Blanks in the agent files look like `[BUSINESS NAME]`. The name of each blank is
 - Owner's first name (signs the review replies): [OWNER NAME]
 - Main phone number (the one customers call): [BUSINESS PHONE]
 - Business email (for texting help replies): [BUSINESS EMAIL]
-- Website: [WEBSITE]
+- Website: [WEBSITE] (some files say [WEB ADDRESS])
 - Your trade: [TRADE]
 - The services you sell, best margin first: [SERVICES YOU SELL]
-- Your main service, in two or three words, for your ads: [SERVICE]
+- Your main service, in two or three words, for your ads: [SERVICE] (some files say [MAIN JOB])
 - The problems you fix, in homeowners' words: [PROBLEMS YOU FIX]
 - Up to four kinds of job a lead can pick from: [JOB TYPES]
 - Jobs you do NOT take: [JOBS YOU DO NOT TAKE]
-- Your home town or city: [CITY]
+- Your home town or city: [CITY] (some files say [TOWN])
 - Towns you serve: [SERVICE AREAS] (some files say [SERVICE AREA])
 - How far you travel, in miles: [RADIUS]
 - Towns or areas you do NOT serve: [AREAS YOU DO NOT SERVE]
@@ -29,13 +29,13 @@ Blanks in the agent files look like `[BUSINESS NAME]`. The name of each blank is
 - Who answers after hours and on weekends:
 - Who calls a new lead first, and who is the backup:
 - Sales rep's name (the person who visits and writes the quote): [REP NAME]
-- The person who makes follow-up calls (can be the same person): [CALLER NAME]
+- The person who makes follow-up calls (can be the same person): [CALLER NAME] (some files say [CALLER])
 - The person who owns open quotes: [SALES OWNER]. Their backup: [BACKUP NAME]
 - Who approves new wording and each new ad before a customer sees it: [APPROVER NAME]
 - Who on your team will own each agent once it is live:
 
 ## The Booking Agent and its phone part
-- The first name your assistant uses ("I'm [ASSISTANT NAME], the page admin's assistant for [BUSINESS NAME]..."): [ASSISTANT NAME]
+- The first name your assistant uses ("I'm [ASSISTANT NAME], the assistant for [BUSINESS NAME]..."): [ASSISTANT NAME]
 - What you call the first visit, and whether it is free (for example: free inspection, estimate): [VISIT NAME] (some files say [VISIT TYPE])
 - Trip fee for the first visit, or "none": [TRIP FEE]
 - Booking link, or "none": [BOOKING LINK]
@@ -87,7 +87,7 @@ Push alerts are short notices to your team's phones, never to a customer. Set th
 - The time, on the evening of each visit, the rep is reminded to record what happened (inside your alert hours): [OUTCOME CHECK TIME]
 - The time each Friday the Data Agent runs the weekly review: [REVIEW TIME]
 
-## Quotes and follow-up (The Follow-Up Agent)
+## Quotes and follow-up (The Sales Agent)
 - Financing you really offer, or "none": [FINANCING YOU REALLY OFFER, OR "NONE"]
 - The one objection homeowners raise most after a quote: [REAL OBJECTION]
 - Your approved answer to it: [APPROVED ANSWER]
@@ -124,6 +124,15 @@ Push alerts are short notices to your team's phones, never to a customer. Set th
 - The problem bank, fear maps, false fixes, homeowner questions, rival gaps and opening lines your AI builds with you in Ads Agent step 2 (it pastes them in): [PASTE]
 - The shared folder the crew saves job clips to: [CLIPS FOLDER]
 - Who cuts videos by hand when no editing tool can (it can be you): [EDITOR NAME]
+
+## The free bonus agents (The Marketing Audit Agents and The Competitor Spy Agents)
+- The biggest city near you: [METRO]
+- Your months with the most work: [BUSY MONTHS]
+- Who runs your Facebook and Instagram ad account (you, someone on your team, or an agency): [ACCOUNT RUNNER]
+- Who on your team makes the fixes to your Google listing: [LISTING OWNER]
+- Who looks after your website, or "nobody": [WEB PERSON]
+- Who reads new requests in the office: [OFFICE NAME]
+- Three rivals to watch, with their web addresses, or "find them": [RIVAL 1], [RIVAL 2], [RIVAL 3] (the spy prompts say [RIVAL] and [RIVAL WEB ADDRESS], or [THEIR WEB ADDRESS], for the one being looked at)
 
 ## Texting approval (The Texting Approval Guide)
 - The web page your form sits on, after your website address (for example: "free-estimate"): [FORM PAGE]

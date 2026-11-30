@@ -1,7 +1,7 @@
 ---
 name: booking-agent
 description: >
-  Installs The Booking Agent (piece 4 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on days 4 and 5 of The 7-Day Installation Guide. Replies to every new message and form lead in seconds, day or night, answers calls when nobody on your team picks up, and sends push alerts to sales team to call new leads. Use whenever the owner says 'install my booking agent', 'install my booking agent, the message part', 'finish my booking agent', 'form leads, calls and the phone part', 'answer my Facebook messages', 'speed to lead', or asks to do days 4 and 5 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Booking Agent (piece 4 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on days 4 and 5 of The 7-Day Installation Guide. Replies to every new message and form lead in seconds, day or night, and texts every form lead at once. Answers your phone when nobody on your team picks up (the phone part, built in as standard), gets the job details and books an open time. Sends push alerts to sales team to call new leads. Use whenever the owner says 'install my booking agent', 'install my booking agent, the message part', 'finish my booking agent', 'form leads, calls and the phone part', 'answer my Facebook messages', 'speed to lead', or asks to do days 4 and 5 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
 # Install The Booking Agent

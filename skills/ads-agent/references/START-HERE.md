@@ -1,5 +1,5 @@
 # The Start Here Guide
-**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · read this first**
+**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · version 1.4.0 · read this first**
 
 **What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
@@ -19,49 +19,87 @@ Answer each question yes or no. Or tell your AI "check my biggest leak" and it a
 |---|---|
 | A lead messages or fills in a form at 8 PM. Does someone reply within 5 minutes? | The Booking Agent |
 | A call rings out and nobody picks up. Does someone call back within the hour? | The Booking Agent (its phone part) |
-| A lead goes quiet. Do they get more than two follow-ups? | The Follow-Up Agent |
-| A quote goes out. Does someone chase it until the homeowner says yes or no? | The Follow-Up Agent |
+| A lead goes quiet. Do they get more than two follow-ups? | The Sales Agent |
+| A quote goes out. Does someone chase it until the homeowner says yes or no? | The Sales Agent |
 | A job is finished. Does the customer get asked for a review within a day? | The Reviews Agent |
 | Did a finished job become a new ad in the last two weeks? | The Ads Agent |
 | Can you say what one booked appointment cost you last month, by where the lead came from? | The Data Agent |
 
 The agent with the most "no" answers is your biggest leak. You still install all five. This tells you which one to watch most closely once it's live.
 
+## The eight-stop check (about 15 minutes)
+
+Every lead passes eight stops on its way to a paid job. Write your own number at each stop. Then you can see which stop is losing you the most jobs.
+
+**Before you start.** Get your phone, your call log for last week, and your list of quotes and jobs from last week. Do it alone, or with the office manager pulling the records.
+
+**How to score a stop.** Write the real number first. Then score the stop from 1 to 4. 1 = broken, or you don't know the number. 4 = counted and solid. If you have to guess, it's a 1.
+
+Write down the business and the week you counted.
+
+**The four stops before the visit**
+
+| Stop | What to count | Where to find it | Your number | Score (1 to 4) |
+|---|---|---|---|---|
+| 1. Found: can they find you on a phone? | Search your service and your town, the way a homeowner would. Do you show up on the map, or in the results, before you scroll? | Your phone. Not the office computer. | Before you scroll? Yes / No. Your spot from the top: ___ | ___ |
+| 2. The page: does it ask for the call? | Tap through to your page. Is the phone number right at the top, where a thumb can tap it? Is there a short form at the top? | The same phone, on your own page. | Phone number at the top? Yes / No. Short form at the top? Yes / No | ___ |
+| 3. The call: does a person pick up? | Count every call last week that rang during business hours and nobody picked up. Then count how many of those got a call back. Steve Hunsaker says his strongest members answer 90 to 95 percent of calls in business hours. | Your call log for last week. | ___ missed, of ___ calls. ___ of those got a call back | ___ |
+| 4. The first reply: how fast does a form get an answer? | Send yourself a test request through your own website form. Write down the time you sent it, and when the first answer came: text, email or call. | Your website form. Use a phone and email the office doesn't know. | Sent ___ First reply ___ Time between ___ | ___ |
+
+**The four stops after it**
+
+| Stop | What to count | Where to find it | Your number | Score (1 to 4) |
+|---|---|---|---|---|
+| 5. The booked visit: does it land and show? | Take every visit that was on the calendar last week. Count how many the sales rep actually walked into. | Last week's calendar. | ___ of ___ booked visits were held | ___ |
+| 6. The quote: does it go out, and how fast? | Of the visits held, count how many quotes went out the same day. Can't find the time a quote went out? That's a 1. Steve Hunsaker says his own quotes used to sit 48 to 72 hours. His words: "Time kills deals." | The date and time on each quote. Not the date on the visit. | ___ of ___ quotes went out the same day | ___ |
+| 7. The follow-up: does anyone chase it? | Count your open quotes: out, not signed and not turned down. Then count how many got a second touch: a call or text after the quote went out. | Your list of quotes. | ___ of ___ open quotes got a second touch | ___ |
+| 8. The finish: done, paid, and asked for a review? | Count last week's finished jobs. Then count how many got asked for a review. That review helps stop 1 for the next homeowner who searches. | Your list of jobs from last week. | ___ of ___ finished jobs got asked for a review | ___ |
+
+**Now what**
+1. Circle your worst stop. That's the lowest score. Fix that one first, and only that one.
+2. Two stops tie? If either score was a guess, count that stop first. Then work out the share you're losing at each one. The bigger loss goes first.
+3. Put one name beside it. That person improves the number, not just reports it.
+4. Run the check again next week. Same day, same way.
+
+The stop we fix first: ___ · Name beside it: ___ · Recount on: ___
+
+Fixing one stop is one push on your flywheel.
+
 ## How it fits
 
-Your records sit in the middle. Every agent writes to them and reads from them. Your job software links to them both ways.
+The flywheel has four stops: Leads, then Quotes, then Jobs, then Content, then back to Leads. Each step between two stops is one agent. The Brain (your records) sits in the middle. An arrow runs both ways between each agent and the Brain, and those four arrows are the Data Agent. It carries what each agent does in to the Brain, and carries what the Brain knows back out to each agent. It makes the others work. Every agent writes to your records and reads from them. Your job software links to them both ways.
 
 ```
-              YOUR CUSTOMERS
-   (ads, website form, Facebook, phone calls)
-          |                          ^
-          v                          |
-   BOOKING AGENT              ADS AGENT
-   replies fast,              turns finished jobs
-   answers missed calls       into new ads
-          |                          ^
-          v                          |
-   FOLLOW-UP AGENT            REVIEWS AGENT
-   chases quiet leads         asks happy customers
-   and every quote            for reviews and referrals
-          |                          ^
-          v                          |
-   +------------------------------------------+
-   |               YOUR RECORDS               |
-   |   every lead, visit, job and dollar      |
-   |   DATA AGENT: your numbers and screen    |
-   +------------------------------------------+
-                   ^      |
-                   |      v   linked both ways
+   LEADS ---------- BOOKING AGENT ---------> QUOTES
+     ^                  ^                       |
+     |                  | data agent            |
+     |                  v                       |
+ ADS AGENT <--> +------------------+ <--> SALES AGENT
+     | data     |    THE BRAIN     | data       |
+     | agent    |  (your records)  | agent      |
+     |          +------------------+            |
+     |                  ^                       |
+     |                  | data agent            v
+  CONTENT <-------- REVIEWS AGENT ---------- JOBS
+
+                      ^      |
+                      |      v   your records, linked both ways
    YOUR JOB SOFTWARE (Jobber, ServiceTitan, DripJobs or yours)
    keeps handling your jobs, quotes and invoices
 ```
 
+- **Leads to Quotes, the Booking Agent:** replies fast, answers calls nobody picks up, and books the visit.
+- **Quotes to Jobs, the Sales Agent:** follows up quiet leads and chases every quote.
+- **Jobs to Content, the Reviews Agent:** checks in after every finished job, then asks happy customers for reviews and referrals.
+- **Content to Leads, the Ads Agent:** tells your team what to film, and turns finished jobs into new ads.
+- **In the middle, the Brain (your records):** every lead, visit, job and dollar.
+- **The four two-way arrows, the Data Agent:** carries what each agent does in to the Brain and what the Brain knows back out, and keeps your numbers screen and one weekly scoreboard.
+
 | Part | Agent | What it does |
 |---|---|---|
-| Sales | The Booking Agent | Replies to every new message and form lead in seconds, day or night, answers calls when nobody on your team picks up, and sends push alerts to sales team to call new leads. |
-| Sales | The Follow-Up Agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. It chases every sent quote for about three months, then tells your team to call. |
-| Brand | The Reviews Agent | Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. |
+| Sales | The Booking Agent | Replies to every new message and form lead in seconds, day or night, and texts every form lead at once. Answers your phone when nobody on your team picks up (the phone part, built in as standard), gets the job details and books an open time. Sends push alerts to sales team to call new leads. |
+| Sales | The Sales Agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets three days of follow-up, then four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. |
+| Brand | The Reviews Agent | Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. No reply gets one second try, once a person approves it. |
 | Brand | The Ads Agent | Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve. Nothing spends until after your yes. |
 | Data | The Data Agent | Tracks where every lead, appointment, and dollar came from, keeps your numbers screen and one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. |
 
@@ -75,7 +113,7 @@ Your records sit in the middle. Every agent writes to them and reads from them. 
 | 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` | Second. Then every day. |
 | 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` | Day 1, with your AI. Every agent reads it. |
 | 4 | The Booking Agent | `agents/01-booking-agent.md` | Days 4 and 5. Your AI opens it for you. |
-| 5 | The Follow-Up Agent | `agents/02-follow-up-agent.md` | Day 6. |
+| 5 | The Sales Agent | `agents/02-sales-agent.md` | Day 6. |
 | 6 | The Reviews Agent | `agents/03-reviews-agent.md` | Day 3. |
 | 7 | The Ads Agent | `agents/04-ads-agent.md` | Day 7. |
 | 8 | The Data Agent | `agents/05-data-agent.md` | Day 2. |
@@ -85,6 +123,17 @@ Your records sit in the middle. Every agent writes to them and reads from them. 
 | 12 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` | Day 1. Approval takes days, so start it first. |
 | 13 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` | When you go live. Print it for everyone on an alert list. |
 | 14 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` | When you go live. Keep it by your desk. |
+
+## Your two free bonuses
+
+Free with the kit, with no price. Run them any time.
+
+| Bonus | What it is | Files |
+|---|---|---|
+| The Marketing Audit Agents | Agents trained on all our tactical guides that tell you exactly what your strengths and weaknesses are and create your 30/60/90 roadmap to dominate your market. Seven agents, one for each part of your marketing. | `bonus/marketing-audit-01-google-search-ads.md` to `bonus/marketing-audit-07-reviews-and-referrals.md` |
+| The Competitor Spy Agents | Spy agents and prompts that you can run at any time so you can always keep track of what marketing your competitors are running. | `bonus/competitor-spy-agents.md` |
+
+The seven Marketing Audit Agents: Google search ads, analytics and tracking, search ranking, your Google listing and map, Facebook and Instagram ads, your website, and reviews and referrals. Each file says what it needs from you and ends with a short guide on how to use it.
 
 **Support files.** These are parts of a piece above, not extra pieces.
 
@@ -116,8 +165,8 @@ The 7-Day Installation Guide lists every cost in one place, at the top.
 2. **Day 2:** the Data Agent: your numbers and the numbers screen.
 3. **Day 3:** the Reviews Agent.
 4. **Day 4:** the Booking Agent, messages, and your inbox page.
-5. **Day 5:** the Booking Agent, form leads, calls and the phone part.
-6. **Day 6:** the Follow-Up Agent.
+5. **Day 5:** the Booking Agent, form leads, calls and the phone part (a standard part of the Booking Agent).
+6. **Day 6:** the Sales Agent. Type "install my sales agent".
 7. **Day 7:** the Ads Agent, then go live.
 
 Each agent opens with a short setup quiz. You answer it, and your AI does the rest.

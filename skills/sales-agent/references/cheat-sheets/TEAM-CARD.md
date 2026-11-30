@@ -23,7 +23,7 @@ The **bold name** is the alert's name in the agent files. The words in quotes ar
 
 | Alert | Who gets it | What it means | Do this |
 |---|---|---|---|
-| **New form lead** ("New form lead:") | Sales alert list | A form lead just came in. If they agreed to texts, they got the instant text. | First caller calls now. Mark it done: "called" or "no answer". |
+| **New form lead** ("New form lead:") | Sales alert list | A form lead just came in. They got the first text at once. | First caller calls now. Mark it done: "called" or "no answer". |
 | **New qualified lead** ("New lead:") | Sales alert list | The chat bot finished with a good fit. | Call within 5 minutes. Mark it done: "called" or "no answer". If it shows an email instead of a phone, there is no call task. |
 | **Still not called** | Sales alert list | Nobody marked the first call within 5 minutes. | First person free calls now. |
 | **Needs a person** | Sales alert list | The customer asked for a person, said it is urgent, or failed the hand-off check. | Open the conversation and run the takeover play. |
@@ -33,12 +33,12 @@ The **bold name** is the alert's name in the agent files. The words in quotes ar
 
 The Booking Agent's phone part answers calls when nobody on the team picks up, or after hours. Lead alerts show the ZIP as "ZIP [ZIP]". Call alerts end "Called? Mark it done.": pick "called" or "no answer".
 
-### Follow-up agent (agent 2)
+### Sales agent (agent 2)
 
 | Alert | Who gets it | What it means | Do this |
 |---|---|---|---|
 | **Follow-up call due** | Sales alert list | A scheduled follow-up call, or a no-show call, is due. | Call now from the business line. Mark it done. |
-| **Text due** | Sales alert list | The 1-day or week-1 text needs real open times. | Pick real open times and send the text from the task. |
+| **Text due** | Sales alert list | A quiet lead's 1-day text or week-1 text needs real open times. This covers leads who left a phone number and leads who messaged you. | Pick real open times and send the text from the task. |
 | **Quiet lead replied** | Sales alert list | A quiet lead wrote back. The automatic texts stopped. | Reply by hand, from the business number. If the lead is stuck or upset, run the takeover play. |
 | **Quote reply** | Sales alert list | A homeowner with an open quote wrote back. The quote texts stopped. | Reply by hand, from the business number. If the lead is stuck or upset, run the takeover play. |
 | **Quote follow-up ended** ("Quote follow-up ended, no decision:") | Sales alert list | The quote was chased for about three months. Still no decision. | Call them today, then set won, lost with a reason, or a next date. |
@@ -52,7 +52,7 @@ The Booking Agent's phone part answers calls when nobody on the team picks up, o
 | **B. Unhappy customer** | Customer experience owner and backup | A complaint came in. All asks are paused. | Own it today. Name one owner and set the next contact time. |
 | **C. Open question** | Issue Owner, or the customer experience owner | The customer has a question or something open. | Set a dated next step. |
 | **D. Check-in call due** | Customer experience owner | A call-first job was finished. | Make the check-in call today. |
-| **E. No reply to the check-in** ("No reply to check-in:") | Customer experience owner | The check-in got no answer. The second try was sent. | Call if you'd rather. |
+| **E. No reply to the check-in** ("No reply to check-in:") | Customer experience owner | The check-in got no answer. The second try is ready and waits for your approval. Nothing sends until you approve it. | Approve the second try to send it, or call instead. |
 | **F. Unreachable** | Customer experience owner | No reply to the second try either. Nothing more will send. | Your call. Leave the door open. |
 | **G. Referral reward owed** | Referral program owner | A referral earned the reward. | Deliver the reward and log it. |
 | **H. No approved message** | Customer experience owner | There are no approved words for this case. Nothing was sent. | Decide the next step. |

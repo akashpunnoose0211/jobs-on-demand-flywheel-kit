@@ -8,8 +8,8 @@
     {
       "name": "jobs-on-demand-flywheel-kit",
       "source": "./",
-      "description": "The Jobs-On-Demand Flywheel Kit: The Data Agent, The Reviews Agent, The Booking Agent, The Follow-Up Agent and The Ads Agent, installed by your AI helper (ChatGPT or Claude).",
-      "version": "1.3.0"
+      "description": "The Jobs-On-Demand Flywheel Kit: The Data Agent, The Reviews Agent, The Booking Agent, The Sales Agent and The Ads Agent, installed by your AI helper (ChatGPT or Claude).",
+      "version": "1.4.0"
     }
   ]
 }

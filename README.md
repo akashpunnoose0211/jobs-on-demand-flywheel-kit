@@ -1,6 +1,6 @@
 # The Jobs-On-Demand Flywheel Kit
 
-Version 1.3.0.
+Version 1.4.0.
 
 **What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
@@ -14,7 +14,7 @@ Version 1.3.0.
 | 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` | Second. Then every day. |
 | 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` | Day 1, with your AI. Every agent reads it. |
 | 4 | The Booking Agent | `agents/01-booking-agent.md` | Days 4 and 5. Your AI opens it for you. |
-| 5 | The Follow-Up Agent | `agents/02-follow-up-agent.md` | Day 6. |
+| 5 | The Sales Agent | `agents/02-sales-agent.md` | Day 6. |
 | 6 | The Reviews Agent | `agents/03-reviews-agent.md` | Day 3. |
 | 7 | The Ads Agent | `agents/04-ads-agent.md` | Day 7. |
 | 8 | The Data Agent | `agents/05-data-agent.md` | Day 2. |
@@ -41,8 +41,8 @@ Version 1.3.0.
 2. **Day 2:** the Data Agent: your numbers and the numbers screen.
 3. **Day 3:** the Reviews Agent.
 4. **Day 4:** the Booking Agent, messages, and your inbox page.
-5. **Day 5:** the Booking Agent, form leads, calls and the phone part.
-6. **Day 6:** the Follow-Up Agent.
+5. **Day 5:** the Booking Agent, form leads, calls and the phone part (a standard part of the Booking Agent).
+6. **Day 6:** the Sales Agent. Type "install my sales agent".
 7. **Day 7:** the Ads Agent, then go live.
 
 Each agent opens with a short setup quiz. You answer it, and your AI does the rest.
@@ -63,7 +63,7 @@ Then type **"start the flywheel kit"**.
 **2. Link (ChatGPT or Claude).** Paste this link into Claude Code or the Codex app and say "save the skills in this repo":
 
 ```
-https://github.com/akashpunnoose0211/jobs-on-demand-flywheel-kit/tree/v1.3.0/skills
+https://github.com/akashpunnoose0211/jobs-on-demand-flywheel-kit/tree/v1.4.0/skills
 ```
 
 Then type **"start the flywheel kit"**.
@@ -80,7 +80,7 @@ Then type **"start the flywheel kit"**.
 | `data-agent` | The Data Agent | Day 2 |
 | `reviews-agent` | The Reviews Agent | Day 3 |
 | `booking-agent` | The Booking Agent | Days 4 and 5 |
-| `follow-up-agent` | The Follow-Up Agent | Day 6 |
+| `sales-agent` | The Sales Agent | Day 6 |
 | `ads-agent` | The Ads Agent | Day 7 |
 
 Nothing here sends a message, spends money or goes live by itself. Every agent is built in draft and tested on your own phone, and nothing reaches a customer until you say yes.

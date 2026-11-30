@@ -6,7 +6,7 @@
 ## Why this link matters
 Without it, your agents are guessing.
 - The Booking Agent books a visit, but your team never sees it in the job software.
-- The Follow-Up Agent keeps chasing a quote the homeowner already signed.
+- The Sales Agent keeps chasing a quote the homeowner already signed.
 - The Reviews Agent never hears a job is finished, so no review gets asked for.
 - The Data Agent can't count the cash you collected.
 
@@ -17,7 +17,7 @@ With it, every agent knows what happened and what to do next. This is required o
 | Direction | What moves | What the agents do with it |
 |---|---|---|
 | **In** to your job software | A booked visit, as a new lead or request, with name, phone, email, address and notes | Your team works it where they already work |
-| **Back** to your records | Quote sent, with the amount | The Follow-Up Agent starts chasing the quote |
+| **Back** to your records | Quote sent, with the amount | The Sales Agent starts chasing the quote |
 | **Back** to your records | Won (or lost), with the signed amount | Quote chasing stops. The win counts toward its ad. |
 | **Back** to your records | Finished | The Reviews Agent checks in the next business day |
 | **Back** to your records | Paid, with the amount | The Data Agent counts cash collected |
@@ -189,7 +189,7 @@ Some software or plans can't do both ways. Here is what still works, plainly.
 **If the way in works, but not the way back:**
 - Still works: booking, the lead follow-up, visit reminders, ads and the numbers screen.
 - Gets weaker: quote chasing, review asks and cash counts. They wait on a person.
-- What you do: whoever sends a quote marks Quote Sent At in the GoHighLevel phone app that day. Whoever closes the sale marks it won that day. Otherwise the Follow-Up Agent keeps chasing a homeowner who already signed.
+- What you do: whoever sends a quote marks Quote Sent At in the GoHighLevel phone app that day. Whoever closes the sale marks it won that day. Otherwise the Sales Agent keeps chasing a homeowner who already signed.
 - The crew lead marks the job finished the day it's done. The Friday export (Part 4) fills paid.
 
 **If the way back works, but not the way in:**

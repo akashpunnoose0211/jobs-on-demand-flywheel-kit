@@ -11,7 +11,7 @@ When the owner says "start the flywheel kit" (or anything else to begin), read `
 | 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` |
 | 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` |
 | 4 | The Booking Agent | `agents/01-booking-agent.md` |
-| 5 | The Follow-Up Agent | `agents/02-follow-up-agent.md` |
+| 5 | The Sales Agent | `agents/02-sales-agent.md` |
 | 6 | The Reviews Agent | `agents/03-reviews-agent.md` |
 | 7 | The Ads Agent | `agents/04-ads-agent.md` |
 | 8 | The Data Agent | `agents/05-data-agent.md` |
@@ -37,11 +37,14 @@ When the owner says "start the flywheel kit" (or anything else to begin), read `
 2. **Day 2:** the Data Agent: your numbers and the numbers screen.
 3. **Day 3:** the Reviews Agent.
 4. **Day 4:** the Booking Agent, messages, and your inbox page.
-5. **Day 5:** the Booking Agent, form leads, calls and the phone part.
-6. **Day 6:** the Follow-Up Agent.
+5. **Day 5:** the Booking Agent, form leads, calls and the phone part (a standard part of the Booking Agent).
+6. **Day 6:** the Sales Agent. Type "install my sales agent".
 7. **Day 7:** the Ads Agent, then go live.
 
 Each agent opens with a short setup quiz. You answer it, and your AI does the rest.
+
+## The two free bonuses
+The `bonus/` folder holds The Marketing Audit Agents (seven files) and The Competitor Spy Agents. The owner can run them any time. Read the file in full and follow it.
 
 ## How you work
 - Each agent opens with its setup quiz. Ask the owner, then do the rest.

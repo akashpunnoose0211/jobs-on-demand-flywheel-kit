@@ -1,7 +1,7 @@
 # The Texting Approval Guide
 **The Jobs-On-Demand Flywheel Kit · piece 12 of 14 · start on day 1, the day you buy your GoHighLevel number**
 
-> Phone carriers block automatic texts from a business until that business registers. The registration is called A2P 10DLC ("app to person" texts from a regular 10-digit local number). GoHighLevel handles it in its **Trust Center**. Until it's approved, your booking, follow-up and reviews agents can't send a single text. You fill in two forms: your **brand** (who your business is) and your **campaign** (what texts you send and how people agreed to get them). Filling them in takes about an hour. Review can take a few hours or a couple of weeks, so start on day 1.
+> Phone carriers block automatic texts from a business until that business registers. The registration is called A2P 10DLC ("app to person" texts from a regular 10-digit local number). GoHighLevel handles it in its **Trust Center**. Until it's approved, your booking, sales and reviews agents can't send a single text. You fill in two forms: your **brand** (who your business is) and your **campaign** (what texts you send and how people agreed to get them). Filling them in takes about an hour. Review can take a few hours or a couple of weeks, so start on day 1.
 
 ## What you need before you start
 - **Your exact legal business name and EIN, as the IRS has them.** EIN is your federal tax ID. Copy them from your IRS letter (form CP 575 or 147C), not from memory.
@@ -16,7 +16,7 @@
 
 ## Where each lead agrees to your texts
 Carriers approve you because you text only people who agreed. Each kind of lead agrees in one place:
-- **Your website form:** the optional texts box (template C). A website lead who leaves it unticked gets a call, not a text. Your AI sets the agents to check the box first.
+- **Your website form:** the optional texts box (template C). Every form lead gets the first text at once, ticked or not. A website lead who leaves the box unticked gets no later automatic text; your team calls instead. Your AI sets the agents to check the box before every later text.
 - **Your Facebook ad form:** one line in the form's intro (template H), with no tick box. Sending the form is the yes. The Ads Agent (piece 7, day 7) puts it there.
 - **Anyone else** (a chat, a phone call): text them only after they say yes to texts. Your AI sets the agents to check.
 
@@ -106,11 +106,11 @@ Reviewers compare your samples with the texts you really send. These are the kit
 ```
 Booking reply (booking agent): Hey [FIRST NAME], it's [REP NAME] with [BUSINESS NAME]. Got your request about the [VISIT NAME]. I'm going to call you in the next couple minutes from [BUSINESS PHONE] so it's not a random number. If now's bad, just text me a better time. Reply STOP to opt out.
 
-Visit confirmation (follow-up agent): Hi [FIRST NAME], it's [BUSINESS NAME]. You're booked for your [VISIT NAME] on [DATE] at [TIME]. Does that time still work? Reply STOP to opt out.
+Visit confirmation (sales agent): Hi [FIRST NAME], it's [BUSINESS NAME]. You're booked for your [VISIT NAME] on [DATE] at [TIME]. Does that time still work? Reply STOP to opt out.
 
-Quiet lead follow-up (follow-up agent): [BUSINESS NAME]: Still want me to take a look at [THE PROBLEM THEY DESCRIBED]? I've got [DAY] morning or [DAY] afternoon open. Reply STOP to opt out.
+Quiet lead follow-up (sales agent): [BUSINESS NAME]: Still want me to take a look at [THE PROBLEM THEY DESCRIBED]? I've got [DAY] morning or [DAY] afternoon open. Reply STOP to opt out.
 
-After-job check-in (reviews agent): Hi [FIRST NAME], it's [NAME] with [BUSINESS NAME]. Thanks again for having us out. How did the crew do on your [PROJECT] yesterday? Reply STOP to opt out.
+After-job check-in (reviews agent): hi [FIRST NAME], it's [NAME] with [COMPANY]. thanks again for having us out. how did the crew do on your [PROJECT] yesterday? Reply STOP to opt out.
 
 Review ask (reviews agent): [BUSINESS NAME]: Glad everything landed the way it should. Would you mind sharing an honest review? [DIRECT REVIEW LINK] Reply STOP to opt out.
 
@@ -165,7 +165,7 @@ Not allowed at all: selling leads to other businesses, lending, debt collection,
 - **Facebook and Instagram messages still work.** Your chat bot can keep answering them.
 - **Calls and email still work.** Only texts wait.
 - **Team alerts by app notification still work.** Alerts sent as texts wait.
-- **Nothing else texts.** Keep the booking, follow-up and reviews agents' texting switched off until your number shows A2P Verified.
+- **Nothing else texts.** Keep the booking, sales and reviews agents' texting switched off until your number shows A2P Verified.
 - **Text tests wait too.** Any test where an agent texts a homeowner passes only after your number shows A2P Verified. Your AI marks those tests "waiting on texting approval" in PROGRESS.md and runs them the day it lands.
 - **What you can test now:** Facebook and Instagram messages and the chat bot, calls and call tasks, team alerts by app notification, email, your numbers and the numbers screen, and the ads (built switched off, with the spend check in practice mode).
 - **Hold off on launching ads that bring in form leads,** unless your team will call every one. Leads that arrive now can't get a text back. Building and testing the ads switched off on day 7 is fine.

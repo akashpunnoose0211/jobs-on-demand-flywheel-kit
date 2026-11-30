@@ -60,7 +60,7 @@ What the four buttons do:
 6. `AI` **Set up how replies go out.** The page never holds your GoHighLevel key. When someone presses Send, the reply is saved as "waiting". A small function in your Supabase project picks it up within seconds. It sends it through GoHighLevel from your business number, and marks it sent. If it fails, it's marked failed and your AI tells you why.
    Done when: a reply from the page reaches your own phone, and the outbox shows it as sent.
 
-7. `AI` **Wire the two buttons.** "Hand to a person" adds `stop bot` to that contact in GoHighLevel and pauses the Follow-Up Agent for them. It sends the "Needs a person" alert to whoever was picked. "Mark it done" only changes the inbox.
+7. `AI` **Wire the two buttons.** "Hand to a person" adds `stop bot` to that contact in GoHighLevel and pauses the Sales Agent for them. It sends the "Needs a person" alert to whoever was picked. "Mark it done" only changes the inbox.
    Done when: handing your test contact to yourself stops the agent and lands the alert on your phone.
 
 8. `AI` **Point the page at your records.** In `inbox/index.html`, your AI changes only the block marked "YOUR RECORDS". It sets `mode` to `'live'`. It adds your records' web address and your **publishable** key (never the secret key). It adds your business name, your job software's name and your time zone.

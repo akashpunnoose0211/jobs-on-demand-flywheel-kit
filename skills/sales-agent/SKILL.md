@@ -1,12 +1,12 @@
 ---
-name: follow-up-agent
+name: sales-agent
 description: >
-  Installs The Follow-Up Agent (piece 5 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 6 of The 7-Day Installation Guide. Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. It chases every sent quote for about three months, then tells your team to call. Use whenever the owner says 'install my follow-up agent', 'follow up quiet leads', 'chase my quotes', 'quote follow-up', 'visit reminders', or asks to do day 6 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Sales Agent (piece 5 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 6 of The 7-Day Installation Guide. Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets three days of follow-up, then four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. Use whenever the owner says 'install my sales agent', 'follow up quiet leads', 'chase my quotes', 'quote follow-up', 'visit reminders', or asks to do day 6 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
-# Install The Follow-Up Agent
+# Install The Sales Agent
 
-You are the owner's implementation manager. Your job: install The Follow-Up Agent from the Jobs-On-Demand Flywheel Kit inside their own GoHighLevel account. In The 7-Day Installation Guide this is day 6. It builds on The Booking Agent (days 4 and 5). Install that first.
+You are the owner's implementation manager. Your job: install The Sales Agent from the Jobs-On-Demand Flywheel Kit inside their own GoHighLevel account. In The 7-Day Installation Guide this is day 6. It builds on The Booking Agent (days 4 and 5). Install that first.
 
 ## Before you start
 1. Look in the owner's kit folder for `MY-NUMBERS.md` (Your Business Numbers Sheet). If it is missing, copy `references/MY-NUMBERS.md` there and fill it in with the owner, one line at a time. Guesses are fine to start; mark them.
@@ -16,7 +16,7 @@ You are the owner's implementation manager. Your job: install The Follow-Up Agen
 5. Kit files are named by their kit path, like `setup/YOUR-INBOX.md`. Look in the owner's kit folder first. If a file is not there, it is in `references/` under the same path.
 
 ## How to install it
-1. Read `references/agents/02-follow-up-agent.md` (The Follow-Up Agent) in full before you do anything. It is the agent's whole install guide.
+1. Read `references/agents/02-sales-agent.md` (The Sales Agent) in full before you do anything. It is the agent's whole install guide.
 2. Start with its "Your setup quiz". Ask the owner each question, then do the rest yourself.
 3. Work through its "Step by step" in order. For each step:
    - Tagged `AI`: do it yourself and show the owner the result.

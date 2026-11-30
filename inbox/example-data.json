@@ -50,7 +50,7 @@
           "by": "Jordan",
           "channel": "facebook",
           "automatic": true,
-          "body": "Hi Elena, thanks for reaching out to Smith Roofing. Yes, we do full replacements. What's the ZIP code for the house?"
+          "body": "We can help! Send your zip code and best phone number and I'll set you up with a fast estimate."
         },
         {
           "at": "2026-11-24T10:07:00-05:00",
@@ -76,12 +76,20 @@
           "body": "Hi Elena, your quote for the full replacement is attached: $14,200. Any questions, just reply here or text us."
         },
         {
-          "at": "2026-11-28T10:00:00-05:00",
+          "at": "2026-11-25T19:11:00-05:00",
           "who": "agent",
-          "by": "Follow-up agent",
+          "by": "Sales agent",
           "channel": "text",
           "automatic": true,
-          "body": "Hi Elena, Sam here from Smith Roofing. Any questions on the roof quote? Happy to walk through it."
+          "body": "Just sent the proposal for your roof replacement. Can you give me a quick thumbs-up when it lands? That way I know the photos and options came through."
+        },
+        {
+          "at": "2026-11-27T19:10:00-05:00",
+          "who": "agent",
+          "by": "Sales agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "One question that comes up after this free inspection is whether the old decking really needs replacing. The short answer is we only replace the boards we marked as soft on the visit. If payment timing is the concern, I can also send the financing options we actually offer."
         },
         {
           "at": "2026-11-30T13:02:00-05:00",
@@ -109,19 +117,26 @@
       "done_at": null,
       "messages": [
         {
+          "at": "2026-11-29T16:35:00-05:00",
+          "who": "agent",
+          "by": "Sales agent",
+          "channel": "text",
+          "automatic": true,
+          "body": "Hi Lisa, it's Smith Roofing. You're booked for your free inspection on Thu 3 Dec at 10:00 AM. Does that time still work?"
+        },
+        {
           "at": "2026-11-29T16:40:00-05:00",
           "who": "them",
           "by": "Lisa M.",
           "channel": "text",
-          "body": "Booked online for Thursday. Is there anything I need to do before you come?"
+          "body": "Yes, Thursday works. Is there anything I need to do before you come?"
         },
         {
-          "at": "2026-11-29T16:41:00-05:00",
-          "who": "agent",
-          "by": "Follow-up agent",
+          "at": "2026-11-29T17:05:00-05:00",
+          "who": "team",
+          "by": "Sam",
           "channel": "text",
-          "automatic": true,
-          "body": "Hi Lisa, you're booked with Smith Roofing for Thu 3 Dec at 10:00 AM. Nothing to do. Just make sure we can reach the side of the house. Reply here if anything changes."
+          "body": "Hi Lisa, Sam from Smith Roofing. Nothing to do. Just make sure we can reach the side of the house. See you Thursday."
         },
         {
           "at": "2026-12-01T09:48:00-05:00",
@@ -161,7 +176,7 @@
           "by": "Jordan",
           "channel": "facebook",
           "automatic": true,
-          "body": "Sorry to hear that, Dana. We can help. What's the ZIP code for the house?"
+          "body": "We can help! Send your zip code and best phone number and I'll set you up with a fast estimate."
         },
         {
           "at": "2026-12-01T11:44:00-05:00",
@@ -176,7 +191,7 @@
           "by": "Jordan",
           "channel": "facebook",
           "automatic": true,
-          "body": "I'm Jordan, the page admin's assistant for Smith Roofing. my job is to grab your info and pass it to our estimator."
+          "body": "I'm Jordan, the assistant for Smith Roofing. my job is to grab your info and pass it to our estimator."
         },
         {
           "at": "2026-12-01T11:47:00-05:00",
@@ -255,7 +270,7 @@
           "by": "Booking agent",
           "channel": "text",
           "automatic": true,
-          "body": "Hey Marcus, it's Sam with Smith Roofing. Got your request about the free inspection. I'll call you first thing tomorrow, after 8 AM, from (555) 010-0100 so it's not a random number. If there's a better time, just text it to me here."
+          "body": "Hey Marcus, it's Sam with Smith Roofing. Got your request about the free inspection. We're closed for the night, so I'll call you first thing tomorrow, after 8 AM, from (555) 010-0100 so it's not a random number. If there's a better time, just text it to me here."
         },
         {
           "at": "2026-12-01T08:20:00-05:00",
@@ -309,7 +324,7 @@
           "by": "Jordan",
           "channel": "facebook",
           "automatic": true,
-          "body": "Of course. I'm passing you to our team now. What's the best number to reach you?"
+          "body": "got it, I'm flagging this for a person on our team now. what's the best number to reach you?"
         },
         {
           "at": "2026-12-01T09:05:00-05:00",
@@ -337,9 +352,9 @@
       "stage": "quoted",
       "quote": "$6,450",
       "assigned": "Sam",
-      "next_step": "Nothing today. The follow-up agent texts him again Friday.",
+      "next_step": "Nothing today. Sam calls him Friday, the follow-up date Sam set.",
       "next_step_due": "Fri 4 Dec",
-      "agent_on": true,
+      "agent_on": false,
       "handed_to": null,
       "done_at": null,
       "messages": [
@@ -352,34 +367,26 @@
           "body": "Quote sent: flat roof over back porch, $6,450."
         },
         {
-          "at": "2026-11-23T10:00:00-05:00",
+          "at": "2026-11-20T15:01:00-05:00",
           "who": "agent",
-          "by": "Follow-up agent",
+          "by": "Sales agent",
           "channel": "text",
           "automatic": true,
-          "body": "Hi Ray, Sam from Smith Roofing. Did the porch roof quote make sense? Happy to answer anything."
+          "body": "Just sent the proposal for your porch roof. Can you give me a quick thumbs-up when it lands? That way I know the photos and options came through."
         },
         {
-          "at": "2026-11-23T18:40:00-05:00",
+          "at": "2026-11-20T18:40:00-05:00",
           "who": "them",
           "by": "Ray K.",
           "channel": "text",
           "body": "Still deciding, talking to my wife this week."
         },
         {
-          "at": "2026-11-23T18:45:00-05:00",
+          "at": "2026-11-20T18:45:00-05:00",
           "who": "team",
           "by": "Sam",
           "channel": "text",
           "body": "No rush, Ray. Here if you two have questions."
-        },
-        {
-          "at": "2026-11-30T10:00:00-05:00",
-          "who": "agent",
-          "by": "Follow-up agent",
-          "channel": "text",
-          "automatic": true,
-          "body": "Hi Ray, here are two flat roofs we finished nearby last month, so you can see the finish. Any questions?"
         }
       ]
     },
@@ -402,10 +409,10 @@
         {
           "at": "2026-12-01T09:00:00-05:00",
           "who": "agent",
-          "by": "Follow-up agent",
+          "by": "Sales agent",
           "channel": "text",
           "automatic": true,
-          "body": "Hi Greg, a reminder: Sam from Smith Roofing comes by tomorrow, Wed 2 Dec at 1:00 PM. Reply here if you need a new time."
+          "body": "Quick reminder: your free inspection is tomorrow at 1:00 PM. If anything changed, just reply here."
         },
         {
           "at": "2026-12-01T10:12:00-05:00",
@@ -445,7 +452,7 @@
           "by": "Reviews agent",
           "channel": "text",
           "automatic": true,
-          "body": "Hi Tom, it's Pat with Smith Roofing. Thanks again for having us out. How did the crew do on your skylights yesterday?"
+          "body": "hi Tom, it's Pat with Smith Roofing. thanks again for having us out. how did the crew do on your skylights yesterday?"
         },
         {
           "at": "2026-11-26T10:30:00-05:00",

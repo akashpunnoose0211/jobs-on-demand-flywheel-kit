@@ -1,7 +1,7 @@
 ---
 name: reviews-agent
 description: >
-  Installs The Reviews Agent (piece 6 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 3 of The 7-Day Installation Guide. Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. Use whenever the owner says 'install my reviews agent', 'set up review requests', 'ask customers for reviews automatically', 'review follow-up', 'referrals', or asks to do day 3 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Reviews Agent (piece 6 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 3 of The 7-Day Installation Guide. Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. No reply gets one second try, once a person approves it. Use whenever the owner says 'install my reviews agent', 'set up review requests', 'ask customers for reviews automatically', 'review follow-up', 'referrals', or asks to do day 3 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
 # Install The Reviews Agent

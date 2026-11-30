@@ -48,7 +48,7 @@ A few other things cost money as you use them. Prices change, so check each pric
 3. **Day 3:** the Reviews Agent.
 4. **Day 4:** the Booking Agent, messages, and your inbox page.
 5. **Day 5:** the Booking Agent, form leads, calls and the phone part.
-6. **Day 6:** the Follow-Up Agent.
+6. **Day 6:** the Sales Agent.
 7. **Day 7:** the Ads Agent, then go live.
 
 **The one wait you can't skip:** the business texting approval takes several days. That's why it starts in phase 1. While you wait, build everything, and test Facebook messages and the chat bot. Your AI keeps a list of the text tests and runs them the day approval comes through.
@@ -170,7 +170,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 - **What gets built:**
   - Its review fields and stages.
   - Finished jobs marked by themselves, where your job software allows.
-  - A next-business-day check-in after every finished job, sorted four ways.
+  - A next-business-day check-in after every finished job, sorted four ways. No reply gets one second try, once a person approves it.
   - The review ask and one reminder.
   - Your referral offer, and alerts A to H to the right people.
 - **What you do:**
@@ -197,7 +197,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 
 ### Day 5: The Booking Agent, form leads, calls and the phone part: **"finish my booking agent: form leads, calls and the phone part"** (about 2 hours)
 - **What gets built:**
-  - The first text. An ad-form lead is texted at once. A website-form lead is texted only if they ticked the texts box; otherwise your team calls them. Call and chat leads are asked once. After hours, the text promises a call first thing tomorrow, after your opening time.
+  - The first text. Every form lead gets the first text at once, from a website form or an ad form. Later texts go only to a lead who agreed to texts: sending the ad form is a yes, and a website-form lead agrees by ticking the texts box. Call and chat leads are asked once. After hours, the text promises a call first thing tomorrow, after your opening time.
   - Two call tasks, and the "Just tried you" text.
   - The "Still not called" alert.
   - The phone part of the Booking Agent. Every call rings your team first. When nobody picks up, or after hours, the phone agent answers in your business name. It gets the job, the address and a good time, books the visit if the calendar is open, and alerts the team. It never quotes a price. It is billed by the minute on top of the $97 plan; check the price page.
@@ -208,9 +208,9 @@ It goes first, so every lead from day 4 on is counted from its first message.
   - Test with your own form lead, and call your business number when nobody will pick up.
 - **Done when:** tests 10 to 12, 14, 16 and 19 to 30 in `agents/01-booking-agent.md` pass. Text tests run once texting is approved.
 
-### Day 6: The Follow-Up Agent: **"install my follow-up agent"** (about 3 hours)
+### Day 6: The Sales Agent: **"install my sales agent"** (about 3 hours)
 - **What gets built:**
-  - The quiet-lead follow-up: texts and an email on a set clock.
+  - The quiet-lead follow-up: texts and an email on a set clock. A quiet lead who left a phone number is followed up for three days, then gets four weekly texts, then is marked Ghosted.
   - The visit reminders.
   - The quote follow-up from the day a quote is sent, with its own pipeline. It chases each quote for about three months, then tells your team to call.
   - A stop the moment the homeowner replies, books or decides.
@@ -220,7 +220,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
   - Give your real financing, warranty and discount rules.
   - Give the most common pushback after a quote, and your answer.
   - Name the quote owner and a backup, and approve each message.
-- **Done when:** every test in `agents/02-follow-up-agent.md` passes, with waits shortened for testing and then put back. Text tests run once texting is approved.
+- **Done when:** every test in `agents/02-sales-agent.md` passes, with waits shortened for testing and then put back. Text tests run once texting is approved.
 
 ### Day 7: The Ads Agent: **"install my ads agent"** (about 4 hours)
 - **What gets built:**
