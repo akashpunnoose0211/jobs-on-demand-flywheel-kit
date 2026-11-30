@@ -1,5 +1,5 @@
 # Your Business Numbers Sheet
-**The Jobs-On-Demand Flywheel Kit · piece 3 of 14 · filled in on day 1, numbers set up on day 2**
+**The Jobs-On-Demand Flywheel Kit · guide 3 of 9 · filled in on day 1, numbers set up on day 2**
 
 > Every agent reads this sheet. Your AI (ChatGPT or Claude) asks you each line on day 1 and writes your answers here. Guesses are fine to start. Mark a guess `(guess)` and replace it with a real number within 30 days. Each agent's setup quiz adds its own answers here too.
 
@@ -125,12 +125,15 @@ Push alerts are short notices to your team's phones, never to a customer. Set th
 - The shared folder the crew saves job clips to: [CLIPS FOLDER]
 - Who cuts videos by hand when no editing tool can (it can be you): [EDITOR NAME]
 
-## The free bonus agents (The Marketing Audit Agents and The Competitor Spy Agents)
+## Agents 6 to 16 (the seven marketing agents and the four spies)
 - The biggest city near you: [METRO]
 - Your months with the most work: [BUSY MONTHS]
 - Who runs your Facebook and Instagram ad account (you, someone on your team, or an agency): [ACCOUNT RUNNER]
+- The most the Google Ads Agent may ever spend on Google ads in a month: $ [GOOGLE MONTHLY LIMIT]
 - Who on your team makes the fixes to your Google listing: [LISTING OWNER]
 - Who looks after your website, or "nobody": [WEB PERSON]
+- Who gets the Website Agent's alerts (usually you and [WEB PERSON]): [WEBSITE ALERT LIST]
+- For the Website Agent, if you sign in beside it: a weekly time you can sign in for 30 minutes: [SIGN-IN TIME]
 - Who reads new requests in the office: [OFFICE NAME]
 - Three rivals to watch, with their web addresses, or "find them": [RIVAL 1], [RIVAL 2], [RIVAL 3] (the spy prompts say [RIVAL] and [RIVAL WEB ADDRESS], or [THEIR WEB ADDRESS], for the one being looked at)
 

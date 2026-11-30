@@ -1,5 +1,5 @@
 # The Start Here Guide
-**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · version 1.5.0 · read this first**
+**The Jobs-On-Demand Flywheel Kit · guide 1 of 9 · version 1.6.0 · read this first**
 
 **What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
@@ -105,43 +105,66 @@ The flywheel has four stops: Leads, then Quotes, then Jobs, then Content, then b
 
 ---
 
-## The 14 pieces you bought, and where each one is
+## What you bought: 16 AI agents and 9 guides and cards, and where each one is
 
-| # | Piece | File | When you open it |
+**Agents 1 to 5, the flywheel.** You install these five on their days.
+
+| # | Agent | File | When you open it |
+|---|---|---|---|
+| 1 | The Booking Agent | `agents/01-booking-agent.md` | Days 4 and 5. Your AI opens it for you. |
+| 2 | The Sales Agent | `agents/02-sales-agent.md` | Day 6. |
+| 3 | The Reviews Agent | `agents/03-reviews-agent.md` | Day 3. |
+| 4 | The Ads Agent | `agents/04-ads-agent.md` | Day 7. |
+| 5 | The Data Agent | `agents/05-data-agent.md` | Day 2. |
+
+**Agents 6 to 16.** Each one is its own piece. Run them any time.
+
+Each one helps you replace a marketing vendor or agency with an agent that can audit your full setup, create your 30/60/90 plan, execute it and correct itself from new data.
+
+**The seven marketing agents.** Each one audits your setup, writes your plan, does the work inside the limits you set, and checks its own work every Monday.
+
+| # | Agent | What it does | File |
+|---|---|---|---|
+| 6 | The Google Ads Agent | Helps you replace your Google Ads agency with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/06-google-ads-agent.md` |
+| 7 | The Tracking Agent | Helps you replace your tracking and analytics vendor with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/07-tracking-agent.md` |
+| 8 | The SEO Agent | Helps you replace your SEO agency with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/08-seo-agent.md` |
+| 9 | The Google Listing Agent | Helps you replace whoever manages your Google listing with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/09-google-listing-agent.md` |
+| 10 | The Facebook Ads Agent | Helps you replace your Facebook and Instagram ads agency with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/10-facebook-ads-agent.md` |
+| 11 | The Website Agent | Helps you replace your website company with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/11-website-agent.md` |
+| 12 | The Reputation Agent | Helps you replace your reviews and referrals vendor with an agent that audits your full setup, creates your 30/60/90 plan, executes it and corrects itself from new data. | `agents/12-reputation-agent.md` |
+
+**The four spies.** They only look. Each one shows what your rivals are doing, beside you.
+
+| # | Agent | What it does | File |
+|---|---|---|---|
+| 13 | The Map Spy Agent | Shows who comes up first on the Google map for your main job, and which three rivals to watch, any time you ask. | `agents/13-map-spy-agent.md` |
+| 14 | The Reviews Spy Agent | Shows each rival's stars, new reviews and what their reviewers say, beside yours, any time you ask. | `agents/14-reviews-spy-agent.md` |
+| 15 | The Ads Spy Agent | Shows the Facebook, Instagram and Google ads each rival is running right now, any time you ask. | `agents/15-ads-spy-agent.md` |
+| 16 | The Website and Posts Spy Agent | Shows what each rival's website and posts do that yours don't, any time you ask. | `agents/16-website-and-posts-spy-agent.md` |
+
+Each file says what it needs from you and ends with a short guide on how to use it. Type "run my" and the agent's name to start one, for example **"run my Google Ads agent"** or **"run my map spy agent"**.
+
+**The 9 guides and cards.**
+
+| # | Guide or card | File | When you open it |
 |---|---|---|---|
 | 1 | The Start Here Guide | `START-HERE.md` | First. This page. |
 | 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` | Second. Then every day. |
 | 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` | Day 1, with your AI. Every agent reads it. |
-| 4 | The Booking Agent | `agents/01-booking-agent.md` | Days 4 and 5. Your AI opens it for you. |
-| 5 | The Sales Agent | `agents/02-sales-agent.md` | Day 6. |
-| 6 | The Reviews Agent | `agents/03-reviews-agent.md` | Day 3. |
-| 7 | The Ads Agent | `agents/04-ads-agent.md` | Day 7. |
-| 8 | The Data Agent | `agents/05-data-agent.md` | Day 2. |
-| 9 | The AI Beginner's Guide | `setup/SETUP-CLAUDE-CODE.md` | Before day 1, if you've never used ChatGPT or Claude on a computer. |
-| 10 | The Agent Software Beginner's Guide | `setup/SETUP-GOHIGHLEVEL.md` | Day 1, if you don't have GoHighLevel yet. |
-| 11 | Your Records Setup Guide | `setup/SETUP-SUPABASE.md` | Day 1. |
-| 12 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` | Day 1. Approval takes days, so start it first. |
-| 13 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` | When you go live. Print it for everyone on an alert list. |
-| 14 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` | When you go live. Keep it by your desk. |
-
-## Your two free bonuses
-
-Free with the kit, with no price. Run them any time.
-
-| Bonus | What it is | Files |
-|---|---|---|
-| The Marketing Audit Agents | Agents trained on all our tactical guides that tell you exactly what your strengths and weaknesses are and create your 30/60/90 roadmap to dominate your market. Seven agents, one for each part of your marketing. | `bonus/marketing-audit-01-google-search-ads.md` to `bonus/marketing-audit-07-reviews-and-referrals.md` |
-| The Competitor Spy Agents | Spy agents and prompts that you can run at any time so you can always keep track of what marketing your competitors are running. | `bonus/competitor-spy-agents.md` |
-
-The seven Marketing Audit Agents: Google search ads, analytics and tracking, search ranking, your Google listing and map, Facebook and Instagram ads, your website, and reviews and referrals. Each file says what it needs from you and ends with a short guide on how to use it.
+| 4 | The AI Beginner's Guide | `setup/SETUP-CLAUDE-CODE.md` | Before day 1, if you've never used ChatGPT or Claude on a computer. |
+| 5 | The Agent Software Beginner's Guide | `setup/SETUP-GOHIGHLEVEL.md` | Day 1, if you don't have GoHighLevel yet. |
+| 6 | Your Records Setup Guide | `setup/SETUP-SUPABASE.md` | Day 1. |
+| 7 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` | Day 1. Approval takes days, so start it first. |
+| 8 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` | When you go live. Print it for everyone on an alert list. |
+| 9 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` | When you go live. Keep it by your desk. |
 
 **Support files.** These are parts of a piece above, not extra pieces.
 
 | Where | Part of | What it is |
 |---|---|---|
-| `setup/LINK-YOUR-JOB-SOFTWARE.md` | Piece 11 | Links your job software to your records, both ways. Required, on day 1. |
-| `setup/YOUR-INBOX.md` and `inbox/` | Piece 11 | Your one inbox page: your GoHighLevel messages and your job software's messages in one place. Built on day 4. |
-| `numbers-screen/` | Piece 8 | Your numbers screen: every lead, visit and dollar at a glance. Built on day 2. |
+| `setup/LINK-YOUR-JOB-SOFTWARE.md` | Guide 6 | Links your job software to your records, both ways. Required, on day 1. |
+| `setup/YOUR-INBOX.md` and `inbox/` | Guide 6 | Your one inbox page: your GoHighLevel messages and your job software's messages in one place. Built on day 4. |
+| `numbers-screen/` | Agent 5 | Your numbers screen: every lead, visit and dollar at a glance. Built on day 2. |
 | `PROGRESS.md` | All | Your AI's checklist of what's done. It appears on day 1. Ask "what's next?" any time. |
 | `skills/`, `CLAUDE.md`, `AGENTS.md`, `.claude-plugin/`, `README.md` | All | Instructions your AI reads, so "start" just works. Leave them as they are. |
 
@@ -151,7 +174,7 @@ The seven Marketing Audit Agents: Google search ads, analytics and tracking, sea
 
 - **GoHighLevel**, the $97-a-month plan. It runs the agents. It is the only plan you need.
 - **Supabase**, free to start. It holds your records: every lead, visit, job and ad dollar in one place, so your numbers fill by themselves.
-- **ChatGPT or Claude, on a computer.** Claude works through Claude Code. ChatGPT works through its Codex app. A chat window in a browser or on a phone can't open the kit or reach your software. Piece 9 shows you how.
+- **ChatGPT or Claude, on a computer.** Claude works through Claude Code. ChatGPT works through its Codex app. A chat window in a browser or on a phone can't open the kit or reach your software. Guide 4 shows you how.
 - **Your job software** (Jobber, ServiceTitan, DripJobs or another). The kit asks what you run your jobs in, links it to your records, and skips what that software already does.
 - **Zapier**, a website that passes news between apps. It links your job software to your records, both ways. A busy shop will most likely need Zapier's paid plan.
 

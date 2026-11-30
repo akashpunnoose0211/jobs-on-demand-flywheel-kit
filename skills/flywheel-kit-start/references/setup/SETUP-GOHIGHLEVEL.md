@@ -1,5 +1,5 @@
 # The Agent Software Beginner's Guide
-**The Jobs-On-Demand Flywheel Kit · piece 10 of 14 · read this first if you don't have GoHighLevel yet**
+**The Jobs-On-Demand Flywheel Kit · guide 5 of 9 · read this first if you don't have GoHighLevel yet**
 
 > GoHighLevel is where your five agents live and run every day: your contacts, texts, calls, calendar, automations, chat bot, phone agent and team alerts, all in one account. You need only its $97-a-month plan. This guide covers phase 1 of the 7-Day Installation Guide (`INSTALL-GUIDE.md`, in the main kit folder) for GoHighLevel, in about an hour of your time. The texting approval in step 5 then takes a few days.
 

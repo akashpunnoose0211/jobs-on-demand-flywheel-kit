@@ -1,5 +1,5 @@
 # The Texting Approval Guide
-**The Jobs-On-Demand Flywheel Kit · piece 12 of 14 · start on day 1, the day you buy your GoHighLevel number**
+**The Jobs-On-Demand Flywheel Kit · guide 7 of 9 · start on day 1, the day you buy your GoHighLevel number**
 
 > Phone carriers block automatic texts from a business until that business registers. The registration is called A2P 10DLC ("app to person" texts from a regular 10-digit local number). GoHighLevel handles it in its **Trust Center**. Until it's approved, your booking, sales and reviews agents can't send a single text. You fill in two forms: your **brand** (who your business is) and your **campaign** (what texts you send and how people agreed to get them). Filling them in takes about an hour. Review can take a few hours or a couple of weeks, so start on day 1.
 
@@ -17,7 +17,7 @@
 ## Where each lead agrees to your texts
 Carriers approve you because you text only people who agreed. Each kind of lead agrees in one place:
 - **Your website form:** the optional texts box (template C). Every form lead gets the first text at once, ticked or not. A website lead who leaves the box unticked gets no later automatic text; your team calls instead. Your AI sets the agents to check the box before every later text.
-- **Your Facebook ad form:** one line in the form's intro (template H), with no tick box. Sending the form is the yes. The Ads Agent (piece 7, day 7) puts it there.
+- **Your Facebook ad form:** one line in the form's intro (template H), with no tick box. Sending the form is the yes. The Ads Agent (agent 4, day 7) puts it there.
 - **Anyone else** (a chat, a phone call): text them only after they say yes to texts. Your AI sets the agents to check.
 
 ## Step by step

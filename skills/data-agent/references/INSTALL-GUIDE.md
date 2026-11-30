@@ -1,5 +1,5 @@
 # The 7-Day Installation Guide
-**The Jobs-On-Demand Flywheel Kit · piece 2 of 14 · every step, from buying the software to all five agents live**
+**The Jobs-On-Demand Flywheel Kit · guide 2 of 9 · every step, from buying the software to all five agents live**
 
 > Install all five agents yourself in less than seven days. Four phases. Phase 1 buys and sets up your software. Phase 2 loads the kit, connects everything and links your job software. Phase 3 installs the five agents. Phase 4 goes live. You can hand this guide to your AI at any point and say "what's next?".
 

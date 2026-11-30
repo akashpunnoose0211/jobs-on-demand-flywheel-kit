@@ -1,6 +1,6 @@
 # The Team Action Card
 
-**The Jobs-On-Demand Flywheel Kit · piece 13 of 14 · for the sales rep, the office, the customer experience owner and the crew**
+**The Jobs-On-Demand Flywheel Kit · card 8 of 9 · for the sales rep, the office, the customer experience owner and the crew**
 
 > Five agents now answer, follow up, check in, make ads and keep the numbers. They never close a job. You do. This card says what to do when an alert lands, what to mark, and how to take over a lead.
 

@@ -1,5 +1,5 @@
 # The Ads Agent
-**The Jobs-On-Demand Flywheel Kit · piece 7 of 14 · Brand · agent 4 of 5 · installed on day 7**
+**The Jobs-On-Demand Flywheel Kit · agent 4 of 16 · Brand · installed on day 7**
 
 > Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve.
 
@@ -29,7 +29,7 @@ Answer each in a few words and paste the answers to your AI. It sets up the rest
 - The Booking Agent, or a person, ready to reply first to a chat or form lead. For call ads, a person who answers the business line during [PHONE HOURS].
 - At least one Google review you can screenshot, and real job photos for the first nine ads.
 - A free phone editing app is enough for [EDITOR NAME].
-- Your website's privacy policy page ([WEBSITE]/privacy). The Texting Approval Guide (piece 12) builds it.
+- Your website's privacy policy page ([WEBSITE]/privacy). The Texting Approval Guide (guide 7) builds it.
 - Your facts: company name, trade, [CITY], [SERVICE AREAS], [RADIUS] (miles you travel), and your offer (for example: a free estimate).
 - From MY-NUMBERS.md, "Alerts" and "Your ads": [ALERT CHANNEL], [CREW ALERT LIST], [ALERT HOURS], [MONTHLY AD BUDGET], [APPROVER NAME], [COST PER APPOINTMENT LINE], [MONEY PER AD A DAY], [DAYS BETWEEN RAISES], [CLIPS FOLDER] and [EDITOR NAME]. You write each one; the agent never picks them.
 - Seven short lines, if you have them. If not, the AI drafts them in step 4 from your problem bank and you approve them:
@@ -347,6 +347,8 @@ Save the finished video to [CLIPS FOLDER] as [FILE NAME].
 ```
 
 **New ad to approve.** To [APPROVER NAME], every new ad.
+
+If you also run the Facebook Ads Agent (agent 10), this rule stands for it too: every new ad waits for a yes. It publishes a new ad without a yes only when this agent is not installed.
 
 ```
 New ad ready:

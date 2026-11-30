@@ -1,5 +1,5 @@
 # The Owner Action Card
-**The Jobs-On-Demand Flywheel Kit · piece 14 of 14 · for the owner · one page**
+**The Jobs-On-Demand Flywheel Kit · card 9 of 9 · for the owner · one page**
 
 > Open your kit folder in your AI app (Claude Code, or ChatGPT's Codex app) and type one of the lines below. Your AI reads the kit's files and leads from there.
 
@@ -47,11 +47,12 @@ Reply **UNDO** to any "Ad spend change" alert to reverse it. If you named someon
 
 | File | What is in it |
 |---|---|
-| `START-HERE.md` | The Start Here Guide: all 14 pieces, the leak check, how it fits, and the five rules every agent follows. |
+| `START-HERE.md` | The Start Here Guide: all 16 AI agents and 9 guides and cards, the leak check, how it fits, and the five rules every agent follows. |
 | `INSTALL-GUIDE.md` | The 7-Day Installation Guide: what it costs, the seven days, everything you do yourself, and what to do when stuck. |
 | `MY-NUMBERS.md` | Your Business Numbers Sheet: your facts, alert lists, alert hours, ad budget and floors. Change them here. |
 | `PROGRESS.md` | Your AI's checklist: done, waiting on me, or blocked. |
 | `agents/01` to `05` | The five agents: every step, message, alert and test. |
+| `agents/06` to `16` | Agents 6 to 16: run them any time. |
 | `setup/` | The beginner guides (AI, GoHighLevel, records, texting approval), linking your job software, and your inbox page. |
 | `inbox/` | Your inbox page. |
 | `numbers-screen/` | Your numbers screen. |

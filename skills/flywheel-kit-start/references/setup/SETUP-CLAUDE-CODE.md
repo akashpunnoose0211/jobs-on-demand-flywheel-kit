@@ -1,5 +1,5 @@
 # The AI Beginner's Guide
-**The Jobs-On-Demand Flywheel Kit · piece 9 of 14 · read this first if you've never used ChatGPT or Claude on a computer**
+**The Jobs-On-Demand Flywheel Kit · guide 4 of 9 · read this first if you've never used ChatGPT or Claude on a computer**
 
 > Your AI helper installs the kit with you. Use ChatGPT or Claude. It works on your own computer: it reads the kit's files, asks you questions, builds what it can, and tells you exactly where to click for the rest. This guide gets you from nothing to "start" in about 20 minutes. No coding needed.
 

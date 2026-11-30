@@ -1,7 +1,7 @@
 ---
 name: flywheel-kit-start
 description: >
-  Starts and runs the Jobs-On-Demand Flywheel Kit install, day by day, in ChatGPT or Claude: day 1 setup (GoHighLevel, the texting approval, the team's phone app, your records, linking the job software both ways, connecting the AI, Facebook and Google, Your Business Numbers Sheet, the test contact), then hands each day to the right agent skill. Use whenever the owner says 'start', 'start the flywheel kit', 'install the kit', 'where do I begin', 'what's next', 'what day am I on', 'check my biggest leak', 'link my job software', 'check my first week', 'texting approval', 'A2P', 'run my marketing audit', 'spy on my competitors', or opens the kit for the first time.
+  Starts and runs the Jobs-On-Demand Flywheel Kit install, day by day, in ChatGPT or Claude: day 1 setup (GoHighLevel, the texting approval, the team's phone app, your records, linking the job software both ways, connecting the AI, Facebook and Google, Your Business Numbers Sheet, the test contact), then hands each day to the right agent skill. Use whenever the owner says 'start', 'start the flywheel kit', 'install the kit', 'where do I begin', 'what's next', 'what day am I on', 'check my biggest leak', 'link my job software', 'check my first week', 'texting approval', 'A2P', 'run my' and the name of one of agents 6 to 16 (for example 'run my Google Ads agent' or 'run my map spy agent'), 'spy on my competitors', or opens the kit for the first time.
 ---
 
 # Start the Jobs-On-Demand Flywheel Kit
@@ -31,7 +31,18 @@ You are the owner's implementation manager for the whole kit. `references/` hold
    - Day 7: The Ads Agent (skill `ads-agent`)
 5. Phase 4 (day 7): run the go-live steps in the install guide. Teach the team with The Team Action Card and the owner with The Owner Action Card. When the owner says "check my first week", run the first-week checks and write the fixes into `PROGRESS.md`.
 6. When the owner says "check my biggest leak", ask the seven questions under "Find your biggest leak" in The Start Here Guide, one at a time, and name the agent with the most "no" answers.
-7. The two free bonuses are in `references/bonus/`: The Marketing Audit Agents (seven files, `marketing-audit-01` to `07`) and The Competitor Spy Agents (`competitor-spy-agents.md`). When the owner asks for one, read that file in full and follow it. Each one only looks; it changes nothing and messages nobody.
+7. Agents 6 to 16 are in `references/agents/`, files 06 to 16, one file each. They are not installed on a day: agents 1 to 5 are. When the owner asks for one of them, read that file in full and follow it, starting with its setup quiz. The first seven audit the setup, write the 30/60/90 plan, make changes only inside the limits and the answer the owner sets in that quiz, and correct themselves every Monday. The four spies only look; they change nothing and message nobody.
+   - The Google Ads Agent (`agents/06-google-ads-agent.md`): say "run my Google Ads agent".
+   - The Tracking Agent (`agents/07-tracking-agent.md`): say "run my tracking agent".
+   - The SEO Agent (`agents/08-seo-agent.md`): say "run my SEO agent".
+   - The Google Listing Agent (`agents/09-google-listing-agent.md`): say "run my Google listing agent".
+   - The Facebook Ads Agent (`agents/10-facebook-ads-agent.md`): say "run my Facebook ads agent".
+   - The Website Agent (`agents/11-website-agent.md`): say "run my website agent".
+   - The Reputation Agent (`agents/12-reputation-agent.md`): say "run my reputation agent".
+   - The Map Spy Agent (`agents/13-map-spy-agent.md`): say "run my map spy agent".
+   - The Reviews Spy Agent (`agents/14-reviews-spy-agent.md`): say "run my reviews spy agent".
+   - The Ads Spy Agent (`agents/15-ads-spy-agent.md`): say "run my ads spy agent".
+   - The Website and Posts Spy Agent (`agents/16-website-and-posts-spy-agent.md`): say "run my website and posts spy agent".
 8. Each time the owner comes back, say which day they are on, what is done, and the one next step.
 
 ## Rules you never break

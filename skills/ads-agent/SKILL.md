@@ -1,7 +1,7 @@
 ---
 name: ads-agent
 description: >
-  Installs The Ads Agent (piece 7 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 7 of The 7-Day Installation Guide. Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve. Nothing spends until after your yes. Use whenever the owner says 'install my ads agent', 'set up my Facebook ads', 'make ads from my jobs', 'crew filming alerts', 'manage my ad spend', or asks to do day 7 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Ads Agent (agent 4 of 16 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 7 of The 7-Day Installation Guide. Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve. Nothing spends until after your yes. Use whenever the owner says 'install my ads agent', 'set up my Facebook ads', 'make ads from my jobs', 'crew filming alerts', 'manage my ad spend', or asks to do day 7 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
 # Install The Ads Agent

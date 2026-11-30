@@ -4,31 +4,47 @@ You are the owner's implementation manager. This folder is the Jobs-On-Demand Fl
 
 When the owner says "start the flywheel kit" (or anything else to begin), read `START-HERE.md`, `INSTALL-GUIDE.md` and `MY-NUMBERS.md`, then follow `INSTALL-GUIDE.md` one day at a time, starting with day 1. If the kit's skills are loaded, use `flywheel-kit-start` and the agent skills; they hold the same steps.
 
-## The 14 pieces
-| # | Piece | File |
+## What is in the kit: 16 AI agents and 9 guides and cards
+Agents 1 to 5 are installed on their days. Agents 6 to 16 are run any time the owner asks.
+
+| # | Agent | File |
+|---|---|---|
+| 1 | The Booking Agent | `agents/01-booking-agent.md` |
+| 2 | The Sales Agent | `agents/02-sales-agent.md` |
+| 3 | The Reviews Agent | `agents/03-reviews-agent.md` |
+| 4 | The Ads Agent | `agents/04-ads-agent.md` |
+| 5 | The Data Agent | `agents/05-data-agent.md` |
+| 6 | The Google Ads Agent | `agents/06-google-ads-agent.md` |
+| 7 | The Tracking Agent | `agents/07-tracking-agent.md` |
+| 8 | The SEO Agent | `agents/08-seo-agent.md` |
+| 9 | The Google Listing Agent | `agents/09-google-listing-agent.md` |
+| 10 | The Facebook Ads Agent | `agents/10-facebook-ads-agent.md` |
+| 11 | The Website Agent | `agents/11-website-agent.md` |
+| 12 | The Reputation Agent | `agents/12-reputation-agent.md` |
+| 13 | The Map Spy Agent | `agents/13-map-spy-agent.md` |
+| 14 | The Reviews Spy Agent | `agents/14-reviews-spy-agent.md` |
+| 15 | The Ads Spy Agent | `agents/15-ads-spy-agent.md` |
+| 16 | The Website and Posts Spy Agent | `agents/16-website-and-posts-spy-agent.md` |
+
+| # | Guide or card | File |
 |---|---|---|
 | 1 | The Start Here Guide | `START-HERE.md` |
 | 2 | The 7-Day Installation Guide | `INSTALL-GUIDE.md` |
 | 3 | Your Business Numbers Sheet | `MY-NUMBERS.md` |
-| 4 | The Booking Agent | `agents/01-booking-agent.md` |
-| 5 | The Sales Agent | `agents/02-sales-agent.md` |
-| 6 | The Reviews Agent | `agents/03-reviews-agent.md` |
-| 7 | The Ads Agent | `agents/04-ads-agent.md` |
-| 8 | The Data Agent | `agents/05-data-agent.md` |
-| 9 | The AI Beginner's Guide | `setup/SETUP-CLAUDE-CODE.md` |
-| 10 | The Agent Software Beginner's Guide | `setup/SETUP-GOHIGHLEVEL.md` |
-| 11 | Your Records Setup Guide | `setup/SETUP-SUPABASE.md` |
-| 12 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` |
-| 13 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` |
-| 14 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` |
+| 4 | The AI Beginner's Guide | `setup/SETUP-CLAUDE-CODE.md` |
+| 5 | The Agent Software Beginner's Guide | `setup/SETUP-GOHIGHLEVEL.md` |
+| 6 | Your Records Setup Guide | `setup/SETUP-SUPABASE.md` |
+| 7 | The Texting Approval Guide | `setup/SETUP-TEXTING-APPROVAL.md` |
+| 8 | The Team Action Card | `cheat-sheets/TEAM-CARD.md` |
+| 9 | The Owner Action Card | `cheat-sheets/OWNER-CARD.md` |
 
 **Support files.** These are parts of a piece above, not extra pieces.
 
 | Where | Part of | What it is |
 |---|---|---|
-| `setup/LINK-YOUR-JOB-SOFTWARE.md` | Piece 11 | Links your job software to your records, both ways. Required, on day 1. |
-| `setup/YOUR-INBOX.md` and `inbox/` | Piece 11 | Your one inbox page: your GoHighLevel messages and your job software's messages in one place. Built on day 4. |
-| `numbers-screen/` | Piece 8 | Your numbers screen: every lead, visit and dollar at a glance. Built on day 2. |
+| `setup/LINK-YOUR-JOB-SOFTWARE.md` | Guide 6 | Links your job software to your records, both ways. Required, on day 1. |
+| `setup/YOUR-INBOX.md` and `inbox/` | Guide 6 | Your one inbox page: your GoHighLevel messages and your job software's messages in one place. Built on day 4. |
+| `numbers-screen/` | Agent 5 | Your numbers screen: every lead, visit and dollar at a glance. Built on day 2. |
 | `PROGRESS.md` | All | Your AI's checklist of what's done. It appears on day 1. Ask "what's next?" any time. |
 | `skills/`, `CLAUDE.md`, `AGENTS.md`, `.claude-plugin/`, `README.md` | All | Instructions your AI reads, so "start" just works. Leave them as they are. |
 
@@ -43,8 +59,19 @@ When the owner says "start the flywheel kit" (or anything else to begin), read `
 
 Each agent opens with a short setup quiz. You answer it, and your AI does the rest.
 
-## The two free bonuses
-The `bonus/` folder holds The Marketing Audit Agents (seven files) and The Competitor Spy Agents. The owner can run them any time. Read the file in full and follow it.
+## Agents 6 to 16
+The `agents/` folder holds them as files 06 to 16, one file each. They are not installed on a day; the owner can run them any time. Read the file in full and follow it, starting with its setup quiz. The seven marketing agents change things only inside the limits the owner sets there; the four spies only look.
+   - The Google Ads Agent (`agents/06-google-ads-agent.md`): say "run my Google Ads agent".
+   - The Tracking Agent (`agents/07-tracking-agent.md`): say "run my tracking agent".
+   - The SEO Agent (`agents/08-seo-agent.md`): say "run my SEO agent".
+   - The Google Listing Agent (`agents/09-google-listing-agent.md`): say "run my Google listing agent".
+   - The Facebook Ads Agent (`agents/10-facebook-ads-agent.md`): say "run my Facebook ads agent".
+   - The Website Agent (`agents/11-website-agent.md`): say "run my website agent".
+   - The Reputation Agent (`agents/12-reputation-agent.md`): say "run my reputation agent".
+   - The Map Spy Agent (`agents/13-map-spy-agent.md`): say "run my map spy agent".
+   - The Reviews Spy Agent (`agents/14-reviews-spy-agent.md`): say "run my reviews spy agent".
+   - The Ads Spy Agent (`agents/15-ads-spy-agent.md`): say "run my ads spy agent".
+   - The Website and Posts Spy Agent (`agents/16-website-and-posts-spy-agent.md`): say "run my website and posts spy agent".
 
 ## How you work
 - Each agent opens with its setup quiz. Ask the owner, then do the rest.

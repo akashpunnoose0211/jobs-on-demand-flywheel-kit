@@ -1,5 +1,5 @@
 # Your Records Setup Guide
-**The Jobs-On-Demand Flywheel Kit · piece 11 of 14 · day 1**
+**The Jobs-On-Demand Flywheel Kit · guide 6 of 9 · day 1**
 
 > Your records are your own database: one place that holds every lead, visit, quote, signed job, payment and ad dollar, in tables like linked spreadsheets. Every agent reads them and the Data Agent keeps them. Your numbers screen, your weekly scoreboard and your alerts all come from them. They are a core part of the kit, set up on day 1.
 

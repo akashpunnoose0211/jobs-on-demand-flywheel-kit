@@ -37,7 +37,7 @@ The link runs through **Zapier**, a website that passes news from one app to ano
 ## Quick quiz: what do you run your jobs in?
 Your AI asks you these, then opens only your part.
 
-1. **Which software holds your jobs, quotes and invoices?** Jobber, ServiceTitan, DripJobs, something else, or none.
+1. **Which software holds your jobs, quotes and invoices?** Jobber, ServiceTitan, DripJobs, Housecall Pro, something else, or none.
 2. **Which plan are you on?** Look in its billing or account settings. Not sure? Your AI tells you where to look.
 3. **Are you the admin?** You need admin rights to make the link.
 4. **Do you have a Zapier account?** If not, you'll make one in step 1.
@@ -48,10 +48,11 @@ Your AI asks you these, then opens only your part.
 | Jobber | Part 1 |
 | ServiceTitan | Part 2 |
 | DripJobs | Part 3 |
-| Something else | Part 4 |
-| None, or a spreadsheet | Part 4, the last section |
+| Housecall Pro | Part 4 |
+| Something else | Part 5 |
+| None, or a spreadsheet | Part 5, the last section |
 
-Whatever your answer, read Part 5 if your software can only link one way.
+Whatever your answer, read Part 6 if your software can only link one way.
 
 ---
 
@@ -68,7 +69,7 @@ Whatever your answer, read Part 5 if your software can only link one way.
 ---
 
 ## Part 1: Jobber
-**Verdict: you can link Jobber both ways yourself.** Jobber allows Zapier on its Connect, Grow and Plus plans. On a lower plan, the link can't be switched on. Upgrade, or use Part 5.
+**Verdict: you can link Jobber both ways yourself.** Jobber allows Zapier on its Connect, Grow and Plus plans. On a lower plan, the link can't be switched on. Upgrade, or use Part 6.
 
 **Cost note:** your Jobber plan must include Zapier. Check Jobber's pricing page. Zapier's paid plan is likely needed too.
 
@@ -98,11 +99,11 @@ Whatever your answer, read Part 5 if your software can only link one way.
 ## Part 2: ServiceTitan
 **Verdict: ServiceTitan must open the door first. Then you can link it both ways yourself.** ServiceTitan allows Zapier only on The Works package, or an older legacy package. A ServiceTitan admin must ask for access with a form. ServiceTitan says adding you takes up to 2 business days. ServiceTitan provides this link "as is". It helps only with its own errors; Zapier helps with the Zaps.
 
-**Start the form on day 1 morning,** so the wait doesn't hold up your week. Until access comes through, use Part 5 and keep going.
+**Start the form on day 1 morning,** so the wait doesn't hold up your week. Until access comes through, use Part 6 and keep going.
 
 **Cost note:** ServiceTitan does not show The Works' price on its help pages. Ask your ServiceTitan account manager. Zapier's paid plan is likely needed too.
 
-1. `You` **Check your package.** Ask your ServiceTitan account manager, or look in your agreement. Not on The Works or a legacy package? Go to Part 5.
+1. `You` **Check your package.** Ask your ServiceTitan account manager, or look in your agreement. Not on The Works or a legacy package? Go to Part 6.
    Done when: you know your package.
 2. `You` **Ask for access.** Search ServiceTitan's help center for "ServiceTitan Zapier integration" and fill in the registration form it links. Include your Tenant ID. A ServiceTitan admin must fill it in. Questions go to integrations@servicetitan.com.
    Done when: ServiceTitan tells you your account is added.
@@ -131,7 +132,7 @@ Whatever your answer, read Part 5 if your software can only link one way.
 ---
 
 ## Part 3: DripJobs
-**Verdict: you can link DripJobs both ways yourself.** DripJobs includes Zapier on its Advanced plan and above. On a lower plan, upgrade, or use Part 5.
+**Verdict: you can link DripJobs both ways yourself.** DripJobs includes Zapier on its Advanced plan and above. On a lower plan, upgrade, or use Part 6.
 
 **Cost note:** check DripJobs' pricing page for the Advanced plan. DripJobs' own help says you need Zapier's paid plan to send leads in.
 
@@ -159,8 +160,47 @@ Whatever your answer, read Part 5 if your software can only link one way.
 
 ---
 
-## Part 4: Anything else
-Your AI checks your software the same way we checked the three above. It reads that software's own help pages and pricing page. It looks for, in this order:
+## Part 4: Housecall Pro
+**Verdict: on the MAX plan, you can link Housecall Pro both ways yourself. On a lower plan, only part of it links.** Housecall Pro's own Zapier app is small. It can only make a customer and tell you when a job is scheduled or completed. Quote sent, won, lost and paid come from Housecall Pro's Webhooks app (automatic notices). Housecall Pro's help says Webhooks and its API (developer interface) are only on the MAX plan. Neither needs Housecall Pro to approve you. Only an admin can make the API key.
+
+**Which plan has the Zapier app is not settled.** Housecall Pro's help says Essentials, Essentials + and MAX. Its pricing page names Zapier only under MAX. Your AI checks the Zapier app card in your Housecall Pro account before you start.
+
+**Cost note:** check Housecall Pro's pricing page for MAX. To catch Housecall Pro's notices, Zapier needs its "Webhooks by Zapier" app. Zapier's help says that is not on the free plan. Check zapier.com/pricing before you start.
+
+1. `You` **Check your plan.** In Housecall Pro, open your account or billing settings. Not on MAX? Do steps 2, 3 and 4 only, then use Part 6 for quote sent, won, lost and paid.
+   Done when: you know your plan.
+2. `You` **Switch on the Zapier app.** In Housecall Pro, open My Apps, then All Apps. Find Zapier, click View Details, and click the switch in the top right. Refresh the page: Housecall Pro shows a key for Zapier. Then in Zapier, Apps, Add connection, search "Housecall Pro", and paste that key when Zapier asks. Never paste it into a document.
+   Done when: Housecall Pro shows as connected in Zapier.
+3. `You + AI` **The way in: booked visit becomes a Housecall Pro customer, or a lead on MAX.**
+   - **Any plan with the Zapier app:** Zap: LeadConnector "Pipeline Stage Changed" (stage "Send to job software"), then Housecall Pro "Create Customer". Map name, phone, email, address and the booking notes. This makes a customer, not a job. Your office books the job from that customer.
+   - **On MAX, better:** send it to Housecall Pro's Job Inbox as a lead. In Housecall Pro, open My Apps, then Job Inbox, and switch on API Leads. Then My Apps, All Apps, API Key Management, Generate API Key. Pick Full access. Paste the key into Zapier when it asks; never into a document. The Zap: LeadConnector "Pipeline Stage Changed", then Webhooks by Zapier "POST" to Housecall Pro's "Create Lead". Your AI reads the exact address and fields at docs.housecallpro.com first.
+   - Housecall Pro's Zapier app has no "find" step. So a homeowner who books twice can show up twice in Housecall Pro. Your office checks for a double before booking the job.
+   Done when: the Zap is on, in test mode.
+4. `You + AI` **Finished, on any plan with the Zapier app.** Zap: Housecall Pro "New Completed Job", then LeadConnector "Add/Update Contact", matched by email, then phone. Adds `job: finished`, fills Job Completed At.
+   Done when: the Zap is on.
+5. `You + AI` **The way back on MAX: one Zap catches Housecall Pro's notices.** In Zapier, start a Zap with Webhooks by Zapier "Catch Hook" and copy the address it gives. In Housecall Pro, open My Apps, then All Apps, then the Webhooks app. Click the switch in the top right, paste the address, and click Save. Housecall Pro then shows a signing secret; save it in your password manager. Turn on only these notices: `estimate.sent`, `estimate.option.approval_status_changed` and `invoice.paid`.
+   Done when: the Webhooks app shows "Active" and a test notice reaches the Zap.
+6. `You + AI` **Split the notices, one branch per event,** each ending with LeadConnector "Add/Update Contact", matched by email, then phone.
+   - **Quote sent:** `estimate.sent`. Adds `job: quote sent`, fills Quote Sent At and Quote Amount.
+   - **Won or lost:** `estimate.option.approval_status_changed`. Approved adds `job: won`, fills Decision Status won, Signed Date and Signed Amount. Declined adds `job: lost` and fills Decision Status lost.
+   - **Paid:** `invoice.paid`. Adds `job: paid`, fills Paid At and Paid Amount.
+   Housecall Pro sends every notice to the one address you saved. So your AI splits them by the event name inside one Zap. It checks your Zapier plan allows that, or makes one Zap per event with a filter instead.
+   Housecall Pro's help does not show what each notice holds. Your AI reads a test notice for the amounts and the exact "approved" and "declined" words. No amount in it? The Zap uses Webhooks by Zapier "GET" with your API key to read the estimate or invoice. Your AI reads that address at docs.housecallpro.com.
+   Done when: all three branches are on.
+7. `AI` **Note the one Housecall Pro catch.** Housecall Pro says it can't build or fix links made with an API key. If the key is deleted, the link stops. Your AI writes the key's name in `PROGRESS.md`, never the key itself.
+
+**Test (on your test contact):**
+- Add `booked`. Pass: a new customer (or, on MAX, a lead in Job Inbox) for your test contact shows in Housecall Pro within a few minutes.
+- Send an estimate to yourself. Pass: Quote Sent At and Quote Amount fill in GoHighLevel.
+- Approve one option. Pass: Decision Status reads won, with the signed amount.
+- Complete the job. Pass: Job Completed At fills.
+- Mark a test invoice paid. Pass: Paid At and Paid Amount fill.
+- Run it all twice. Pass: still one contact, never two.
+
+---
+
+## Part 5: Anything else
+Your AI checks your software the same way we checked the four above. It reads that software's own help pages and pricing page. It looks for, in this order:
 
 1. **A Zapier app**, or a Make app (Make is another linking website). Which events start a Zap, and which actions it allows.
 2. **Its own connector** to GoHighLevel, in either app's marketplace. Use it only if it runs both ways. Check its price.
@@ -173,9 +213,9 @@ For each of the five events (booked visit in; quote sent, won, finished, paid ba
 - What plan does it need?
 - Does the software company have to approve it?
 
-Then it builds the best way it found, using the same fields, tags and tests as Parts 1 to 3. It writes what it found in `PROGRESS.md`, with the help page for each fact.
+Then it builds the best way it found, using the same fields, tags and tests as Parts 1 to 4. It writes what it found in `PROGRESS.md`, with the help page for each fact.
 
-**If nothing links both ways, the floor is a weekly export.** Every Monday morning, before the Monday numbers and the Data Agent's Monday review, someone downloads one file. It lists quotes sent, jobs won, jobs finished and payments for the week that just ended. Your AI reads it and fills the same fields. The way in uses Part 5.
+**If nothing links both ways, the floor is a weekly export.** Every Monday morning, before the Monday numbers and the Data Agent's Monday review, someone downloads one file. It lists quotes sent, jobs won, jobs finished and payments for the week that just ended. Your AI reads it and fills the same fields. The way in uses Part 6.
 
 **No job software at all?** Your GoHighLevel account is your job software. Your team marks quote sent, won, finished and paid right there, with the same fields. Nothing else to link.
 
@@ -183,14 +223,14 @@ Then it builds the best way it found, using the same fields, tags and tests as P
 
 ---
 
-## Part 5: If it can only go one way
+## Part 6: If it can only go one way
 Some software or plans can't do both ways. Here is what still works, plainly.
 
 **If the way in works, but not the way back:**
 - Still works: booking, the lead follow-up, visit reminders, ads and the numbers screen.
 - Gets weaker: quote chasing, review asks and cash counts. They wait on a person.
 - What you do: whoever sends a quote marks Quote Sent At in the GoHighLevel phone app that day. Whoever closes the sale marks it won that day. Otherwise the Sales Agent keeps chasing a homeowner who already signed.
-- The crew lead marks the job finished the day it's done. The Monday export (Part 4) fills paid.
+- The crew lead marks the job finished the day it's done. The Monday export (Part 5) fills paid.
 
 **If the way back works, but not the way in:**
 - Still works: quote chasing, review asks, cash counts and every number.
