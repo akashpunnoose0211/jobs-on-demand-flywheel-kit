@@ -212,7 +212,7 @@ from numbers.screen_ad_days a;
 
 -- ---------------------------------------------------------------------
 -- 4. The weekly scoreboard: one row per week per source group.
---    The Data Agent's Monday numbers, Friday review and alerts read this
+--    The Data Agent's Monday numbers, Monday review and alerts read this
 --    same view, so the screen and the alerts always agree.
 -- ---------------------------------------------------------------------
 create or replace view numbers.screen_weekly as

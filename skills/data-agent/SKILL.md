@@ -1,7 +1,7 @@
 ---
 name: data-agent
 description: >
-  Installs The Data Agent (piece 8 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 2 of The 7-Day Installation Guide. Tracks where every lead, appointment, and dollar came from, keeps your numbers screen and one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. Use whenever the owner says 'install my data agent', 'set up my numbers screen', 'set up my scoreboard', 'track where my jobs come from', 'Friday review', 'weekly numbers', or asks to do day 2 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Data Agent (piece 8 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 2 of The 7-Day Installation Guide. Tracks where every lead, appointment, and dollar came from, keeps your numbers screen and one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. Use whenever the owner says 'install my data agent', 'set up my numbers screen', 'set up my scoreboard', 'track where my jobs come from', 'Monday review', 'weekly numbers', or asks to do day 2 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
 # Install The Data Agent

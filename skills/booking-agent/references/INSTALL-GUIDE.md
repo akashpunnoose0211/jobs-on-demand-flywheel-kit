@@ -87,7 +87,7 @@ Your AI does most of the building. These are the things only you can do, all in 
 - **Keep the rhythm:**
   - A few minutes a day on the review lists.
   - About an hour a week on ads.
-  - 20 minutes every Friday on numbers.
+  - 20 minutes every Monday on last week's numbers.
 
 ---
 
@@ -158,12 +158,12 @@ It goes first, so every lead from day 4 on is counted from its first message.
   - Your numbers screen (the `numbers-screen/` folder): every lead, visit and dollar at a glance.
   - The weekly scoreboard and Monday numbers that work themselves out, with nobody typing.
   - The evening "no outcome yet" reminder.
-  - The Friday review, and the trend alerts to your phone, sent by themselves.
+  - The trend alerts to your phone, sent by themselves after the Monday numbers, and the Monday review.
 - **What you do:**
   - Answer the setup quiz.
   - Optional: buy one extra GoHighLevel tracking number per lead source you run. Without them, whoever answers asks how the caller heard of you.
   - Give your AI your Supabase secret key when it asks.
-  - Set a floor for each number you want watched, and pick your Friday review time.
+  - Set a floor for each number you want watched, and pick your Monday review time, after the Monday numbers.
 - **Done when:** every test in `agents/05-data-agent.md` passes, and your test contact shows up in your records and on your numbers screen. Text tests run once texting is approved.
 
 ### Day 3: The Reviews Agent: **"install my reviews agent"** (about 2 hours)
@@ -198,7 +198,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 ### Day 5: The Booking Agent, form leads, calls and the phone part: **"finish my booking agent: form leads, calls and the phone part"** (about 2 hours)
 - **What gets built:**
   - The first text. Every form lead gets the first text at once, from a website form or an ad form. Later texts go only to a lead who agreed to texts: sending the ad form is a yes, and a website-form lead agrees by ticking the texts box. Call and chat leads are asked once. After hours, the text promises a call first thing tomorrow, after your opening time.
-  - Two call tasks, and the "Just tried you" text.
+  - Two call tasks, and the "just tried you" text.
   - The "Still not called" alert.
   - The phone part of the Booking Agent. Every call rings your team first. When nobody picks up, or after hours, the phone agent answers in your business name. It gets the job, the address and a good time, books the visit if the calendar is open, and alerts the team. It never quotes a price. It is billed by the minute on top of the $97 plan; check the price page.
   - Optional: the missed-call alert for call ads.
@@ -210,7 +210,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 
 ### Day 6: The Sales Agent: **"install my sales agent"** (about 3 hours)
 - **What gets built:**
-  - The quiet-lead follow-up: texts and an email on a set clock. A quiet lead who left a phone number is followed up for three days, then gets four weekly texts, then is marked Ghosted.
+  - The quiet-lead follow-up: texts, an email and calls on a set clock. A quiet lead who left a phone number gets a text 1 day and 3 days after the first text, and a call on a person's list once a day on days 2 to 7. Then it gets four weekly texts, then is marked Ghosted.
   - The visit reminders.
   - The quote follow-up from the day a quote is sent, with its own pipeline. It chases each quote for about three months, then tells your team to call.
   - A stop the moment the homeowner replies, books or decides.
@@ -247,7 +247,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 21. `You` **Set the rhythm** (it's on the Owner Action Card, `cheat-sheets/OWNER-CARD.md`):
     - **Daily:** clear the review lists.
     - **Weekly:** an hour on ads.
-    - **Fridays:** 20 minutes on the review.
+    - **Mondays:** 20 minutes on the review, after the Monday numbers.
 
 **Done when:** a real lead runs from first message to a clean hand-off, its alert lands on the team's phones, and the ads are on or waiting only on your approver.
 
@@ -278,7 +278,7 @@ It goes first, so every lead from day 4 on is counted from its first message.
 | Your job software | Jobber, ServiceTitan, DripJobs or yours, linked both ways (`setup/LINK-YOUR-JOB-SOFTWARE.md`) |
 | Your inbox page | The page in the `inbox/` folder (`setup/YOUR-INBOX.md`) |
 | Your numbers screen | The page in the `numbers-screen/` folder |
-| The brain | The whole flywheel: all five agents and your records, working together |
+| The Brain | The middle of the wheel: your records. The whole thing is the flywheel. |
 
 Menus in GoHighLevel move. If a name isn't where this guide says, search for it inside GoHighLevel.
 

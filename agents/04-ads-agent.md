@@ -251,7 +251,7 @@ The line is [COST PER APPOINTMENT LINE].
 8. Never rebuild after one bad week. Never widen the area because calls
    dip. Pause ads; never delete one that has spent.
 Change nothing and send "Your call" when: an ad has no Booked count, fits
-no pile, or these rules and the data agent's Friday review disagree.
+no pile, or these rules and the data agent's Monday review disagree.
 Log every change (date, what, before, after, rule, numbers) and send
 "Ad spend change". On UNDO from [APPROVER NAME], reverse it and log that.
 
@@ -422,7 +422,7 @@ Run these before a customer sees anything. None spends real money: ads stay off,
 - After week one, a person picks the angle to film. Each month, a person decides what to test next and who goes on camera. The agent counts new ads and reminds.
 - A tool is missing: its way around, under "What you need", runs instead.
 - The Facebook key runs out: nothing changes until the owner gives the AI a new one.
-- The rules cannot decide (no Booked count, an ad that fits no pile, or the rules and the Friday review disagree): nothing changes until [APPROVER NAME] decides.
+- The rules cannot decide (no Booked count, an ad that fits no pile, or the rules and the Monday review disagree): nothing changes until [APPROVER NAME] decides.
 - A hard stop is hit (the starting budget, a raise or the month's spend would pass [MONTHLY AD BUDGET], or a new audience, area, offer, service or campaign is needed): the agent stops. The owner or [APPROVER NAME] decides.
 - [APPROVER NAME] replies UNDO: the agent reverses that change and logs it.
 - Payment, billing, spending limits, ad account ownership and admin rights stay with a person.

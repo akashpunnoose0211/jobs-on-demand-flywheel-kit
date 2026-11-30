@@ -1,7 +1,7 @@
 ---
 name: sales-agent
 description: >
-  Installs The Sales Agent (piece 5 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 6 of The 7-Day Installation Guide. Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets three days of follow-up, then four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. Use whenever the owner says 'install my sales agent', 'follow up quiet leads', 'chase my quotes', 'quote follow-up', 'visit reminders', or asks to do day 6 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
+  Installs The Sales Agent (piece 5 of 14 of the Jobs-On-Demand Flywheel Kit) inside the owner's GoHighLevel account, step by step and in draft, on day 6 of The 7-Day Installation Guide. Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets a text 1 day and 3 days after the first text, and a call on a person's list once a day on days 2 to 7. Then it gets four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. Use whenever the owner says 'install my sales agent', 'follow up quiet leads', 'chase my quotes', 'quote follow-up', 'visit reminders', or asks to do day 6 of the kit. Works in ChatGPT or Claude. Do NOT use for the other four agents; each has its own skill.
 ---
 
 # Install The Sales Agent

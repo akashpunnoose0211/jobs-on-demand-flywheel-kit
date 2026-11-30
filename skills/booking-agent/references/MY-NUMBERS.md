@@ -85,7 +85,7 @@ Push alerts are short notices to your team's phones, never to a customer. Set th
 - The hours alerts may go out (an alert outside these hours waits and goes out first thing): [ALERT HOURS]
 - The floor under each number you want watched (for example: booked appointments a week, at least ___). The Data Agent alerts you when a number drops past its floor:
 - The time, on the evening of each visit, the rep is reminded to record what happened (inside your alert hours): [OUTCOME CHECK TIME]
-- The time each Friday the Data Agent runs the weekly review: [REVIEW TIME]
+- The time each Monday the Data Agent runs the weekly review, after the Monday numbers: [REVIEW TIME]
 
 ## Quotes and follow-up (The Sales Agent)
 - Financing you really offer, or "none": [FINANCING YOU REALLY OFFER, OR "NONE"]

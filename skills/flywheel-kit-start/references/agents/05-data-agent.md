@@ -8,7 +8,7 @@
 - Records each lead's first source, never overwritten, so every visit, signed job and dollar counts back to the source and the exact ad.
 - Keeps your weekly scoreboard: your numbers screen, from ad spend and clicks to cash collected, week by week, against your targets, with a graphs tab.
 - Alerts [NUMBERS ALERT LIST] when a watched number gets worse two weeks in a row, or drops past the floor you set.
-- Sends you the Monday numbers and drafts a Friday review that calls each ad keep, fix, rotate or pause. You decide.
+- Sends you the Monday numbers, then drafts the Monday review that calls each ad keep, fix, rotate or pause. You decide.
 - Hands the Ads Agent (agent 4) the rows for each ad, which it uses to move ad spend.
 - Logs every decision and every failure, so the same mistake is not paid for twice.
 
@@ -24,7 +24,7 @@ Answer in a few words each and paste the answers to your AI. It saves them in Yo
 5. **Who types the signed amount if your job software can't send it?** ([SALES OWNER].)
 6. **Your weekly targets:** leads, booked appointments, signed jobs, cash collected and ad spend. Guesses are fine; mark them `(guess)`.
 7. **Which numbers should alert you, and at what floor?** Start with three: booked appointments, cost per booked appointment, and signed jobs with a named source. Who gets the alert ([NUMBERS ALERT LIST]), and when ([ALERT HOURS])?
-8. **When do you want the Monday numbers and the Friday review?** ([REVIEW TIME] for Friday.)
+8. **When on Monday do you want the Monday numbers and the Monday review?** ([REVIEW TIME] for the review, after the numbers.)
 
 ## What you need before you start
 - **Your records** and **your job software linked both ways**, both from day 1 (`setup/SETUP-SUPABASE.md`, `setup/LINK-YOUR-JOB-SOFTWARE.md`). The free Supabase plan is enough.
@@ -37,7 +37,7 @@ Answer in a few words each and paste the answers to your AI. It saves them in Yo
 Some rows on your numbers screen stay empty until the agent that fills them goes live on days 3 to 7. That is expected.
 
 ## How to install it
-Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"install my data agent"** (or use the paste prompt at the end of `INSTALL-GUIDE.md`). About 4 hours with your AI, then 20 minutes every Friday.
+Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"install my data agent"** (or use the paste prompt at the end of `INSTALL-GUIDE.md`). About 4 hours with your AI, then 20 minutes every Monday.
 
 ## Step by step
 
@@ -67,7 +67,7 @@ Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"insta
    | Quote Sent At, Quote Amount | Your job software link. If your software can't send it, the rep. | When the quote goes out |
    | Decision Status (won / lost), Signed Date, Signed Amount | Your job software link. If not, [SALES OWNER]. | The day the homeowner signs |
    | Job Completed At | Your job software link, where it allows. If not, the crew lead. | The day the job is finished |
-   | Paid At, Paid Amount | Your job software link. If not, the Friday export (see step 5). | When money comes in |
+   | Paid At, Paid Amount | Your job software link. If not, the Monday export (see step 5). | When money comes in |
    | Review Requested At | The Reviews Agent (agent 3) | When the review ask goes out |
 
    Done when: every field exists on your test contact, each has a named filler, and a test booking fills Visit Date.
@@ -87,7 +87,7 @@ Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"insta
    - `decision_log`, `failure_log`, `alert_log`: the three logs (steps 8, 11 and 12).
 
    Then AI builds a timed job (built into Supabase) every 15 minutes. It fetches only contacts changed in GoHighLevel since the last good run, with every step 3 field, and updates the same row, so there is never a duplicate.
-   - If your job software only sends a weekly export (`setup/LINK-YOUR-JOB-SOFTWARE.md`, Part 4), the AI reads it every Friday before the review and fills the same columns.
+   - If your job software only sends a weekly export (`setup/LINK-YOUR-JOB-SOFTWARE.md`, Part 4), the AI reads it every Monday morning, before the Monday numbers, and fills the same columns.
    Done when: you change your test contact's Visit Outcome and its row updates within one 15-minute cycle. A test payment shows as one row in `payments` with the right amount.
 
 6. `AI` **Connect your ad accounts.** A second job runs daily at 6 AM and pulls yesterday's spend and clicks per ad, from Facebook and Google Ads, into `ad_results`. The `source` column uses your First Source words (for example "Facebook ads").
@@ -104,10 +104,10 @@ Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"insta
 8. `You + AI` **Set the trend alerts.** You write a floor in Your Business Numbers Sheet for each number you want watched. AI copies the watch list into your records: each number, which way is worse, its floor and a named person.
    Done when: on three made-up weeks, a number that got worse twice gives the two-week alert, a number past its floor gives the floor alert, steady numbers give none, and each alert is in `alert_log`.
 
-9. `AI` **Send the trend alerts by themselves.** A third job runs every Friday before [REVIEW TIME], inside [ALERT HOURS]. It reads last week from the view the numbers screen uses (`numbers.screen_weekly`), checks the trend rule, sends each alert to [NUMBERS ALERT LIST] through [ALERT CHANNEL], and saves it in `alert_log`. If your alert tool can't send by itself, the alerts go at the top of the Friday draft.
+9. `AI` **Send the trend alerts by themselves.** A third job runs every Monday, after the Monday numbers and before [REVIEW TIME], inside [ALERT HOURS]. It reads last week from the view the numbers screen uses (`numbers.screen_weekly`), checks the trend rule, sends each alert to [NUMBERS ALERT LIST] through [ALERT CHANNEL], and saves it in `alert_log`. If your alert tool can't send by itself, the alerts go at the top of the Monday review draft.
    Done when: a made-up week that breaks the rule sends the alert to your phone with nobody typing, and it shows in `alert_log`.
 
-10. `You + AI` **Run the Friday review.** Every Friday at [REVIEW TIME], 20 minutes. AI reads last week, checks the alerts, and drafts a call for each live ad. You decide; every call goes in `decision_log`. Spend comes from each ad account's billing page; if billing and the ad report differ, the AI lists the gap. The Ads Agent reads each ad's Spend, Booked and Cost per booked appointment from the same view.
+10. `You + AI` **Run the Monday review.** Every Monday at [REVIEW TIME], after the Monday numbers, 20 minutes. AI reads last week, checks the alerts, and drafts a call for each live ad. You decide; every call goes in `decision_log`. Spend comes from each ad account's billing page; if billing and the ad report differ, the AI lists the gap. The Ads Agent reads each ad's Spend, Booked and Cost per booked appointment from the same view.
     Done when: a made-up week with three ads gives a draft with a keep, fix, rotate, pause or "not tested yet" call on each, with a one-sentence reason, logged in `decision_log`.
 
 11. `AI` **Start the Decision Log.** Columns: date, ad or change, call, reason, who decided.
@@ -119,10 +119,10 @@ Day 2 of The 7-Day Installation Guide. Answer the setup quiz, then type **"insta
 13. `You` **Set the safety rules.** Everyone gets their own logins; nobody shares a password; every key lives in the password manager. Supabase's free plan has no automatic backups, so your AI schedules a weekly export from day one. Name one person who owns this agent.
     Done when: the weekly backup shows as scheduled, no shared passwords exist, and one owner is named in writing.
 
-**Checks for your first month.** These need real weeks, so they don't hold up your install. Your AI puts them on your Friday list:
-- Two real Fridays in a row with every live ad called and logged.
+**Checks for your first month.** These need real weeks, so they don't hold up your install. Your AI puts them on your Monday list:
+- Two real Mondays in a row with every live ad called and logged.
 - Pick any job sold after tracking went live, and name the exact ad behind it in under 60 seconds.
-- After four Fridays, the AI drafts Friday's calls from the last four reviews, and you only judge the close calls.
+- After four Mondays, the AI drafts Monday's calls from the last four reviews, and you only judge the close calls.
 
 ## Set up your numbers screen
 Your numbers screen is the `numbers-screen/` folder in your kit: one page, two tabs.
@@ -143,14 +143,14 @@ Open `numbers-screen/index.html` to see it with made-up numbers marked "EXAMPLE 
    Done when: you and your numbers owner can each open it.
 
 ## The agent's instructions
-Save these as the standing instructions for the AI you use every Monday and Friday (a saved project or a custom assistant). That assistant is the Data Agent.
+Save these as the standing instructions for the AI you use every Monday (a saved project or a custom assistant). That assistant is the Data Agent.
 
 ```
 You are the Data Agent for [BUSINESS NAME], a [TRADE] business in [SERVICE AREA].
 
 Your job: keep the records of where every lead, visit and dollar came
 from, keep the weekly scoreboard, alert [NUMBERS ALERT LIST] when a
-watched number gets worse, and draft the Friday review. You never
+watched number gets worse, and draft the Monday review. You never
 message customers.
 
 THE STEPS, FROM SPEND TO CASH
@@ -177,7 +177,7 @@ Each event counts in the week it happened: booked in the week it was
 booked, showed in the week of the visit, signed in the week it was
 signed, cash in the week it came in. A week runs Monday to Sunday, the
 same weeks as the numbers screen. A visit with no outcome counts under
-No Outcome Yet, never as held. The Friday review reads the last full
+No Outcome Yet, never as held. The Monday review reads the last full
 week and the 12 weeks before it.
 
 THE NUMBERS (per source, per paid ad, per week)
@@ -211,7 +211,7 @@ RULES
   and ask [OWNER NAME]. The Ads Agent moves ad spend by its own rules,
   from the rows for each ad. You give it those rows. You never move money.
 
-THE TREND ALERTS (every Friday, after last week's rows are in)
+THE TREND ALERTS (every Monday, after the Monday numbers, before the review)
 Watch list: the numbers in the watch list in the records. Until
 [OWNER NAME] changes it, watch these three: booked appointments by
 source, cost per booked appointment by paid source, and signed jobs with
@@ -225,7 +225,7 @@ Send an alert when either is true:
   week was worse than the one before it.
 - Past the floor: last week is worse than its floor.
 When a number rests on only a few leads or visits, say so in the
-Friday draft. One job can swing it.
+Monday review draft. One job can swing it.
 [OWNER NAME] can change the watch list, the floors, or the two-week
 rule. Use what the records say today.
 Each alert names the number, the source, the two values and the one
@@ -239,8 +239,9 @@ If visits behind that number have no outcome yet, the one thing to
 check is recording them.
 Send alerts only inside [ALERT HOURS]. Log every alert in the alert log.
 
-THE FRIDAY REVIEW
-Every Friday at [REVIEW TIME], read last week. Check the trend alerts.
+THE MONDAY REVIEW
+Every Monday at [REVIEW TIME], after the Monday numbers, read last
+week. Check the trend alerts.
 Then call each live ad, by the same rule the Ads Agent uses.
 The line is [COST PER APPOINTMENT LINE]. Read the last 21 days.
 - NOT TESTED YET: live under 21 days, or spent less than the line. In
@@ -278,9 +279,9 @@ a root cause this week.
 ```
 
 ## Every message it sends
-Nothing goes to customers. If [ALERT CHANNEL] is a text, alerts use the business texting line the other agents set up. Your AI writes the Monday and Friday messages from your records.
+Nothing goes to customers. If [ALERT CHANNEL] is a text, alerts use the business texting line the other agents set up. Your AI writes both Monday messages from your records: the numbers first, then the review draft.
 
-**1. Monday numbers.** Every Monday morning, to [OWNER NAME]: last week's full numbers, and the alerts sent on Friday.
+**1. Monday numbers.** Every Monday morning, to [OWNER NAME]: last week's full numbers, and how many numbers alerts are coming. The alerts follow, before the review.
 
 ```
 Monday numbers, week of [DATE]. The week before in brackets.
@@ -297,10 +298,10 @@ Cost per booked appointment: [AMOUNT] ([LAST WEEK])
 Numbers alerts this week: [NUMBER, OR "NONE"]
 ```
 
-**2. Friday review draft.** Every Friday at [REVIEW TIME], to [OWNER NAME].
+**2. Monday review draft.** Every Monday at [REVIEW TIME], after the Monday numbers, to [OWNER NAME].
 
 ```
-Friday review draft, week of [DATE]. Nothing has been changed.
+Monday review draft, week of [DATE]. Nothing has been changed.
 Numbers alerts: [EACH ALERT, OR "NONE"]
 [AD NAME]: [KEEP / FIX / ROTATE / PAUSE / NOT TESTED YET]. [ONE-SENTENCE REASON]
 [AD NAME]: [KEEP / FIX / ROTATE / PAUSE / NOT TESTED YET]. [ONE-SENTENCE REASON]
@@ -375,14 +376,14 @@ Use only made-up test leads on your own test contact (or copies), each with a di
 | Load a made-up week with steady numbers | No alert |
 | Change a floor, then re-check the same week | The alert follows the new floor |
 | Give Show rate a test floor, leave one test visit with no outcome, and load a week under that floor | The alert's one thing to check is recording that visit |
-| Load made-up rows for three ads after 21 days: one booked 3 under the line, one spent 3 times the line with none, one spent under the line | The Friday draft calls them keep, pause and not tested yet, the same piles the Ads Agent's practice run gives |
+| Load made-up rows for three ads after 21 days: one booked 3 under the line, one spent 3 times the line with none, one spent under the line | The Monday review draft calls them keep, pause and not tested yet, the same piles the Ads Agent's practice run gives |
 | Hand one test lead from the Booking Agent to a person | One Failure Log row, with who took over and was the lead saved filled |
 | Check the safety rules | Backup scheduled, no shared passwords, one named owner |
 
 Delete the made-up weeks from your records when the tests pass.
 
 ## When a person takes over
-- **Every Friday call.** The agent drafts; [OWNER NAME] decides. Pausing ads and moving spend is the Ads Agent's job, by its own rules.
+- **Every Monday call.** The agent drafts; [OWNER NAME] decides. Pausing ads and moving spend is the Ads Agent's job, by its own rules.
 - **What happened at a visit.** Only the rep records it. The agent reminds, never fills it in.
 - **The signed amount and payments.** They come from your job software. If one differs from the invoice, a person decides which is right.
 - **A numbers alert.** The person on [NUMBERS ALERT LIST] checks the data first, then picks the fix. Never blame a person over a number nobody has checked.

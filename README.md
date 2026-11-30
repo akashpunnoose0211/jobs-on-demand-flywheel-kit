@@ -1,6 +1,6 @@
 # The Jobs-On-Demand Flywheel Kit
 
-Version 1.4.0.
+Version 1.5.0.
 
 **What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
@@ -63,7 +63,7 @@ Then type **"start the flywheel kit"**.
 **2. Link (ChatGPT or Claude).** Paste this link into Claude Code or the Codex app and say "save the skills in this repo":
 
 ```
-https://github.com/akashpunnoose0211/jobs-on-demand-flywheel-kit/tree/v1.4.0/skills
+https://github.com/akashpunnoose0211/jobs-on-demand-flywheel-kit/tree/v1.5.0/skills
 ```
 
 Then type **"start the flywheel kit"**.

@@ -279,19 +279,19 @@ If the job was not finished the day before (a Friday job checked on Monday), cha
 
 **3. Review ask.** Only after a happy answer, or after a person confirms a problem is fixed.
 
-> Glad everything landed the way it should. Would you mind sharing an honest review and adding a photo if you're comfortable? It helps nearby homeowners understand what the work actually looks like: [DIRECT REVIEW LINK]
+> glad everything landed the way it should. would you mind sharing an honest review and adding a photo if you're comfortable? it helps nearby homeowners understand what the work actually looks like: [DIRECT REVIEW LINK]
 
 **4. Review reminder.** Once, 4 days after the ask, and only if no review is logged.
 
-> Quick reminder in case the review link got buried: [DIRECT REVIEW LINK]. No pressure. An honest review helps us improve and helps neighbors know what to expect.
+> quick reminder in case the review link got buried: [DIRECT REVIEW LINK]. no pressure. an honest review helps us improve and helps neighbors know what to expect.
 
 **5. Referral offer.** To happy customers only, the morning after the review ask, as its own message, or said in person. Skipped if you have no referral reward.
 
-> If a neighbor asks who did the work, here's the referral link/card. If they [APPROVED TRIGGER], we'll send you [APPROVED REWARD]. It is separate from reviews. There's nothing you need to post.
+> if a neighbor asks who did the work, here's the referral link/card. if they [APPROVED TRIGGER], we'll send you [APPROVED REWARD]. it is separate from reviews. there's nothing you need to post.
 
 **6. Past-customer reminder.** Only to an approved group, on that group's date. Example:
 
-> Hi [FIRST NAME], it's [COMPANY]. We completed your [PROJECT] around this time last year. We're checking nearby homes for [RELEVANT SEASONAL CONDITION]. Want us to include yours, or would you rather not receive these reminders?
+> hi [FIRST NAME], it's [COMPANY]. we completed your [PROJECT] around this time last year. we're checking nearby homes for [RELEVANT SEASONAL CONDITION]. want us to include yours, or would you rather not receive these reminders?
 
 ### Alerts to your team
 These go through [ALERT CHANNEL], never to a customer. Your AI may adjust the wording. Blanks come from the record. [REPLY] is the customer's own words. "Mark it done" means: close the task once you have done what the alert says.

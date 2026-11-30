@@ -37,12 +37,14 @@ The Booking Agent's phone part answers calls when nobody on the team picks up, o
 
 | Alert | Who gets it | What it means | Do this |
 |---|---|---|---|
-| **Follow-up call due** | Sales alert list | A scheduled follow-up call, or a no-show call, is due. | Call now from the business line. Mark it done. |
+| **Follow-up call due** | Sales alert list | A follow-up call is due: a quiet lead's second call, one of their daily calls on days 2 to 7, a scheduled follow-up call, or a no-show call. | Call now from the business line. Mark it done: "called" or "no answer". |
 | **Text due** | Sales alert list | A quiet lead's 1-day text or week-1 text needs real open times. This covers leads who left a phone number and leads who messaged you. | Pick real open times and send the text from the task. |
 | **Quiet lead replied** | Sales alert list | A quiet lead wrote back. The automatic texts stopped. | Reply by hand, from the business number. If the lead is stuck or upset, run the takeover play. |
 | **Quote reply** | Sales alert list | A homeowner with an open quote wrote back. The quote texts stopped. | Reply by hand, from the business number. If the lead is stuck or upset, run the takeover play. |
 | **Quote follow-up ended** ("Quote follow-up ended, no decision:") | Sales alert list | The quote was chased for about three months. Still no decision. | Call them today, then set won, lost with a reason, or a next date. |
 | **Booked homeowner replied** | Sales alert list | A booked homeowner replied with more than a plain yes. Reminders stopped. | Reply by hand. Send any later reminder by hand. |
+
+A quiet lead who left a phone number gets a call from a person once a day on days 2 to 7 (1 to 6 days after the first text). Six calls in all, each with its own "Follow-up call due" alert. A "no answer" on these calls sends no text. If the lead replies, books or opts out, the rest stop.
 
 ### Reviews agent (agent 3)
 
@@ -91,9 +93,9 @@ This is the kit's one takeover play, for every agent. Save the lead first and fi
 
 The two takeover texts, typed by a person:
 
-> **Details still missing:** "Hey [FIRST NAME], jumping in here so we can make sure this gets handled correctly. Can you send me the best phone number and zip code for the property?"
+> **Details still missing:** "hey [FIRST NAME], jumping in here so we can make sure this gets handled correctly. can you send me the best phone number and zip code for the property?"
 
-> **Details already given:** "Got it, thanks. I have [JOB TYPE] in [CITY OR ZIP]. I'm getting this to the right person so they can help with the next step."
+> **Details already given:** "got it, thanks. i have [JOB TYPE] in [CITY OR ZIP]. i'm getting this to the right person so they can help with the next step."
 
 Fill in every line of the Failure Log row:
 
@@ -128,7 +130,7 @@ The same failure three times means fix the setup, not the lead.
 | A review shows up | **Review Completed:** yes | A person | When you see it |
 | A new caller you don't know | First source, picked from the list | Whoever answers | On the first call |
 
-Why it matters: "no-show" starts the rescue texts, "moved" restarts the reminders, and Quote Sent At starts the quote texts. Job Completed At starts the next-day check-in. The Friday numbers count only what you marked.
+Why it matters: "no-show" starts the rescue texts, "moved" restarts the reminders, and Quote Sent At starts the quote texts. Job Completed At starts the next-day check-in. The Monday numbers count only what you marked.
 
 **Lost reasons. Pick one, and never write only "bad lead".**
 
@@ -148,7 +150,7 @@ Oak Street Concrete lifts sunken slabs. Any trade works the same way. Maria is t
 
 Pat gets, at once:
 
-> Hey Pat, it's Maria with Oak Street Concrete. Got your request about the free estimate. I'm going to call you in the next couple minutes from (555) 010-2000 so it's not a random number. If now's bad, just text me a better time.
+> hey Pat, it's Maria with Oak Street Concrete. got your request about the free estimate. i'm going to call you in the next couple minutes from (555) 010-2000 so it's not a random number. if now's bad, just text me a better time.
 
 The team gets:
 
@@ -159,25 +161,25 @@ The team gets:
 > Call now: (555) 010-4477.\
 > Called? Mark it done.
 
-**9:14 AM. The call.** Maria calls from the business line. Pat picks up. Maria marks the call task done as "called", so no "Still not called" alert goes out. Had Pat not answered, Maria would mark "no answer", and Pat would get a "Just tried you!" text 5 minutes later.
+**9:14 AM. The call.** Maria calls from the business line. Pat picks up. Maria marks the call task done as "called", so no "Still not called" alert goes out. Had Pat not answered, Maria would mark "no answer", and Pat would get a "just tried you!" text 5 minutes later.
 
 **9:20 AM. The booking.** Maria books a free estimate for Wednesday at 4:00 PM. The calendar adds the tag `booked` and fills Visit Date. The lead follow-up stops and the reminders start.
 
 **9:25 AM. The reminders start.** Pat gets:
 
-> Hi Pat, it's Oak Street Concrete. You're booked for your free estimate on Wednesday at 4:00 PM. Does that time still work?
+> hi Pat, it's Oak Street Concrete. you're booked for your free estimate on Wednesday at 4:00 PM. does that time still work?
 
 Pat replies "yes". A plain yes keeps the reminders going, and no alert goes out. Any other reply would stop them and send the team "Booked homeowner replied".
 
 Pat also gets, on schedule:
 
-> **2 days before:** "Before your free estimate, here's a recent job we finished nearby. We'll look at the sunken driveway slab and walk you through the next step." (with one before-and-after photo)
+> **2 days before:** "before your free estimate, here's a recent job we finished nearby. we'll look at the sunken driveway slab and walk you through the next step." (with one before-and-after photo)
 
-> **Tuesday:** "Quick reminder: your free estimate is tomorrow at 4:00 PM. If anything changed, just reply here."
+> **Tuesday:** "quick reminder: your free estimate is tomorrow at 4:00 PM. if anything changed, just reply here."
 
-> **Wednesday morning:** "Your free estimate is today at 4:00 PM. If anything changed, reply here and we'll find a new time."
+> **Wednesday morning:** "your free estimate is today at 4:00 PM. if anything changed, reply here and we'll find a new time."
 
-> **Wednesday, 3:00 PM:** "See you in about an hour. Keep an eye out for (555) 010-2000."
+> **Wednesday, 3:00 PM:** "see you in about an hour. keep an eye out for (555) 010-2000."
 
 **Wednesday, 4:00 PM. The visit.** Maria visits and sets Visit Outcome to held the same day. That ends the reminders. If she forgot, she would get this at the evening check time:
 
@@ -188,7 +190,7 @@ Pat also gets, on schedule:
 
 **Wednesday, 5:15 PM. The quote.** Maria sends the proposal and fills Quote Sent At and Quote Amount. The quote texts start. Pat gets, right away:
 
-> Just sent the proposal for driveway lifting. Can you give me a quick thumbs-up when it lands? That way I know the photos and options came through.
+> just sent the proposal for driveway lifting. can you give me a quick thumbs-up when it lands? that way i know the photos and options came through.
 
 Pat replies "Got it, thanks!" Any reply stops the automatic quote texts. The team gets:
 

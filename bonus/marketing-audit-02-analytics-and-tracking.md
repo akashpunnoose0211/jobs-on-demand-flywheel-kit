@@ -172,8 +172,8 @@ Book a call, and we install the fixes for you.
 | Period | Fixes that go here when they are weak | Who | Kit help |
 |---|---|---|---|
 | First 30 days | One source list, with "Google" split (check 10). Lock the first source (11). Ask every caller (12). One key event per sent request, the rest plain events (7). A test request each month (3, 7). Tag your listing links (4). Write one meaning per number (19). | Office manager. Your web person for the key event. | The Data Agent (agent 5), step 1, sets up the First Source field and its list. |
-| Days 31 to 60 | A tracking number per channel, all ringing the office line (2). Click details on every contact (13). A page on your own site in front of any outside booking page (3). Spend from billing every month (15). Split bills by channel (16). | You buy the numbers. Your web person and whoever runs your ads. | The Data Agent, steps 2 and 3 (ad names and the lead record), and step 10 (billing in the Friday review). |
-| Days 61 to 90 | Send qualified appointments and signed jobs back to the ad accounts (18). Match the counts each week. Ask outside dashboards for appointments and revenue (17). Run the 60-second test again (6). | Whoever runs your ads. You, for the agency ask. | The Data Agent's weekly scoreboard and Friday review. |
+| Days 31 to 60 | A tracking number per channel, all ringing the office line (2). Click details on every contact (13). A page on your own site in front of any outside booking page (3). Spend from billing every month (15). Split bills by channel (16). | You buy the numbers. Your web person and whoever runs your ads. | The Data Agent, steps 2 and 3 (ad names and the lead record), and step 10 (billing in the Monday review). |
+| Days 61 to 90 | Send qualified appointments and signed jobs back to the ad accounts (18). Match the counts each week. Ask outside dashboards for appointments and revenue (17). Run the 60-second test again (6). | Whoever runs your ads. You, for the agency ask. | The Data Agent's weekly scoreboard and Monday review. |
 
 A fix that is already at the mark is left out. If check 6 fails, nothing in "What the numbers say" moves a budget yet.
 

@@ -175,7 +175,7 @@ For each of the five events (booked visit in; quote sent, won, finished, paid ba
 
 Then it builds the best way it found, using the same fields, tags and tests as Parts 1 to 3. It writes what it found in `PROGRESS.md`, with the help page for each fact.
 
-**If nothing links both ways, the floor is a weekly export.** Every Friday, before the Data Agent's review, someone downloads one file. It lists quotes sent, jobs won, jobs finished and payments for the week. Your AI reads it and fills the same fields. The way in uses Part 5.
+**If nothing links both ways, the floor is a weekly export.** Every Monday morning, before the Monday numbers and the Data Agent's Monday review, someone downloads one file. It lists quotes sent, jobs won, jobs finished and payments for the week that just ended. Your AI reads it and fills the same fields. The way in uses Part 5.
 
 **No job software at all?** Your GoHighLevel account is your job software. Your team marks quote sent, won, finished and paid right there, with the same fields. Nothing else to link.
 
@@ -190,7 +190,7 @@ Some software or plans can't do both ways. Here is what still works, plainly.
 - Still works: booking, the lead follow-up, visit reminders, ads and the numbers screen.
 - Gets weaker: quote chasing, review asks and cash counts. They wait on a person.
 - What you do: whoever sends a quote marks Quote Sent At in the GoHighLevel phone app that day. Whoever closes the sale marks it won that day. Otherwise the Sales Agent keeps chasing a homeowner who already signed.
-- The crew lead marks the job finished the day it's done. The Friday export (Part 4) fills paid.
+- The crew lead marks the job finished the day it's done. The Monday export (Part 4) fills paid.
 
 **If the way back works, but not the way in:**
 - Still works: quote chasing, review asks, cash counts and every number.
@@ -198,7 +198,7 @@ Some software or plans can't do both ways. Here is what still works, plainly.
 - Your AI adds "Enter it in your job software" to that alert, with a "Mark it done" button.
 
 **If neither way works yet** (for example, while ServiceTitan's access is pending):
-- Use both fixes above. Re-check every Friday, and switch to the full link the day it's possible.
+- Use both fixes above. Re-check every Monday, and switch to the full link the day it's possible.
 
 **Test:** run your test contact through one booked visit and one won quote, using the hand steps. Pass: every field fills by the end of the day, and no quote text goes out after the win.
 

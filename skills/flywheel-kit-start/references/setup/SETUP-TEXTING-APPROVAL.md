@@ -104,15 +104,15 @@ Privacy Policy ([WEBSITE]/privacy) · Terms ([WEBSITE]/terms)
 **E. Sample messages (copy them from your agents)**
 Reviewers compare your samples with the texts you really send. These are the kit's own messages, from the agent files, with your business name and the opt-out line added. Your AI copies them again from the agent files on the day you submit, so they match the words your agents really use.
 ```
-Booking reply (booking agent): Hey [FIRST NAME], it's [REP NAME] with [BUSINESS NAME]. Got your request about the [VISIT NAME]. I'm going to call you in the next couple minutes from [BUSINESS PHONE] so it's not a random number. If now's bad, just text me a better time. Reply STOP to opt out.
+Booking reply (booking agent): hey [FIRST NAME], it's [REP NAME] with [BUSINESS NAME]. got your request about the [VISIT NAME]. i'm going to call you in the next couple minutes from [BUSINESS PHONE] so it's not a random number. if now's bad, just text me a better time. Reply STOP to opt out.
 
-Visit confirmation (sales agent): Hi [FIRST NAME], it's [BUSINESS NAME]. You're booked for your [VISIT NAME] on [DATE] at [TIME]. Does that time still work? Reply STOP to opt out.
+Visit confirmation (sales agent): hi [FIRST NAME], it's [BUSINESS NAME]. you're booked for your [VISIT NAME] on [DATE] at [TIME]. does that time still work? Reply STOP to opt out.
 
-Quiet lead follow-up (sales agent): [BUSINESS NAME]: Still want me to take a look at [THE PROBLEM THEY DESCRIBED]? I've got [DAY] morning or [DAY] afternoon open. Reply STOP to opt out.
+Quiet lead follow-up (sales agent): [BUSINESS NAME]: still want me to take a look at [THE PROBLEM THEY DESCRIBED]? i've got [DAY] morning or [DAY] afternoon open. Reply STOP to opt out.
 
 After-job check-in (reviews agent): hi [FIRST NAME], it's [NAME] with [COMPANY]. thanks again for having us out. how did the crew do on your [PROJECT] yesterday? Reply STOP to opt out.
 
-Review ask (reviews agent): [BUSINESS NAME]: Glad everything landed the way it should. Would you mind sharing an honest review? [DIRECT REVIEW LINK] Reply STOP to opt out.
+Review ask (reviews agent): [BUSINESS NAME]: glad everything landed the way it should. would you mind sharing an honest review and adding a photo if you're comfortable? it helps nearby homeowners understand what the work actually looks like: [DIRECT REVIEW LINK] Reply STOP to opt out.
 
 Offer (only if you send offers): [BUSINESS NAME]: [OFFER] for past customers through [DATE]. Reply BOOK to grab a spot. Reply STOP to opt out.
 ```

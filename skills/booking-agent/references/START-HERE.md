@@ -1,5 +1,5 @@
 # The Start Here Guide
-**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · version 1.4.0 · read this first**
+**The Jobs-On-Demand Flywheel Kit · piece 1 of 14 · version 1.5.0 · read this first**
 
 **What this is:** five AI agents you install in your own business, with the scripts each one uses and the steps to set it up. Install all five agents yourself in less than seven days. Your own AI helper (ChatGPT or Claude) does most of the work beside you.
 
@@ -90,7 +90,7 @@ The flywheel has four stops: Leads, then Quotes, then Jobs, then Content, then b
 
 - **Leads to Quotes, the Booking Agent:** replies fast, answers calls nobody picks up, and books the visit.
 - **Quotes to Jobs, the Sales Agent:** follows up quiet leads and chases every quote.
-- **Jobs to Content, the Reviews Agent:** checks in after every finished job, then asks happy customers for reviews and referrals.
+- **Jobs to Content, the Reviews Agent:** checks in after every finished job, then asks happy customers for reviews and referrals. Every finished job makes content: a review, a referral, photos of the work. The Ads Agent turns that content into ads.
 - **Content to Leads, the Ads Agent:** tells your team what to film, and turns finished jobs into new ads.
 - **In the middle, the Brain (your records):** every lead, visit, job and dollar.
 - **The four two-way arrows, the Data Agent:** carries what each agent does in to the Brain and what the Brain knows back out, and keeps your numbers screen and one weekly scoreboard.
@@ -98,7 +98,7 @@ The flywheel has four stops: Leads, then Quotes, then Jobs, then Content, then b
 | Part | Agent | What it does |
 |---|---|---|
 | Sales | The Booking Agent | Replies to every new message and form lead in seconds, day or night, and texts every form lead at once. Answers your phone when nobody on your team picks up (the phone part, built in as standard), gets the job details and books an open time. Sends push alerts to sales team to call new leads. |
-| Sales | The Sales Agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets three days of follow-up, then four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. |
+| Sales | The Sales Agent | Follows up every quiet lead and sends push alerts to sales team to follow up with every lead. A quiet lead who left a phone number gets a text 1 day and 3 days after the first text, and a call on a person's list once a day on days 2 to 7. Then it gets four weekly texts, then is marked Ghosted. It chases every sent quote for about three months, then tells your team to call. |
 | Brand | The Reviews Agent | Checks in after every finished job, then asks happy customers for a review, and sends push alerts to sales team to follow up with every customer for a review. No reply gets one second try, once a person approves it. |
 | Brand | The Ads Agent | Tells your team what to film, and helps turn the clips into videos and ads. Then it gets the ads ready for you to approve. Nothing spends until after your yes. |
 | Data | The Data Agent | Tracks where every lead, appointment, and dollar came from, keeps your numbers screen and one weekly scoreboard of everything that matters, and sends push alerts when metrics are trending down. |
